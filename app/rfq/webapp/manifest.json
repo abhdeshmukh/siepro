@@ -1,0 +1,403 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "rfq",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:lrop",
+      "version": "1.17.3",
+      "toolsId": "625bb02d-7f58-44ec-b470-2df25144052b"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/rfq/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "rfq-inbound": {
+          "signature": {
+            "parameters": {
+              "prNumber": {
+                "required": false
+              },
+              "lineItemID": {
+                "required": false
+              }
+            },
+            "additionalParameters": "allowed"
+          },
+          "semanticObject": "rfqcreation",
+          "action": "manage",
+          "title": "{{appTitle}}",
+          "icon": "sap-icon://request"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.135.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.fe.templates": {},
+        "sap.fe.macros": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "rfq.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "@i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "uri": "i18n/i18n.properties"
+      }
+    },
+    "resources": {
+      "css": []
+    },
+    "routing": {
+      "config": {},
+      "routes": [
+        {
+          "pattern": ":?query:",
+          "name": "RfqRequestList",
+          "target": "RfqRequestList"
+        },
+        {
+          "pattern": "RfqRequest({key}):?query:",
+          "name": "RfqRequestObjectPage",
+          "target": "RfqRequestObjectPage"
+        },
+        {
+          "name": "RfqRequest_toRFQItemObjectPage",
+          "pattern": "RfqRequest({key})/toRFQItem({toRFQItemKey}):?query:",
+          "target": "RfqRequest_toRFQItemObjectPage"
+        },
+        {
+          "name": "RfqRequest_toBiddersObjectPage",
+          "pattern": "RfqRequest({key})/toBidders({toBiddersKey}):?query:",
+          "target": "RfqRequest_toBiddersObjectPage"
+        },
+        {
+          "name": "RfqRequest_toSupplierQuotationObjectPage",
+          "pattern": "RfqRequest({key})/toSupplierQuotation({toSupplierQuotationKey}):?query:",
+          "target": "RfqRequest_toSupplierQuotationObjectPage"
+        }
+      ],
+      "targets": {
+        "RfqRequestList": {
+          "type": "Component",
+          "id": "RfqRequestList",
+          "name": "sap.fe.templates.ListReport",
+          "options": {
+            "settings": {
+              "contextPath": "/RfqRequest",
+              "variantManagement": "Page",
+              "navigation": {
+                "RfqRequest": {
+                  "detail": {
+                    "route": "RfqRequestObjectPage"
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "GridTable",
+                    "selectionMode": "Single"
+                  },
+                  "columns": {
+                    "DataField::TargetAmount": {
+                      "width": "150px"
+                    },
+                    "DataField::RequestForQuotation": {
+                      "width": "200px"
+                    },
+                    "DataField::PurchasingOrganization": {
+                      "width": "175px"
+                    },
+                    "DataField::RFQLifecycleStatus": {
+                      "width": "150px"
+                    },
+                    "DataField::PurchasingGroup": {
+                      "width": "150px"
+                    },
+                    "DataField::createdAt": {
+                      "width": "125px"
+                    },
+                    "DataField::RequestForQuotation_Text": {
+                      "width": "200px"
+                    },
+                    "DataField::ApplyBy": {
+                      "width": "150px"
+                    }
+                  }
+                },
+                "/NegotiationItem/@com.sap.vocabularies.UI.v1.LineItem#tableView": {
+                  "actions": {
+                    "DataFieldForIntentBasedNavigation::manage": {
+                      "enableOnSelect": "single"
+                    },
+                    "View": {
+                      "press": "rfq.ext.controller.View.onView",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "{i18n>viewRfq}"
+                    }
+                  },
+                  "tableSettings": {
+                    "type": "ResponsiveTable",
+                    "selectionMode": "Single"
+                  }
+                }
+              },
+              "views": {
+                "paths": [
+                  {
+                    "key": "tableView",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#tableView"
+                  },
+                  {
+                    "key": "tableView1",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#tableView",
+                    "entitySet": "NegotiationItem"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "RfqRequestObjectPage": {
+          "type": "Component",
+          "id": "RfqRequestObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "editableHeaderContent": false,
+              "contextPath": "/RfqRequest",
+              "content": {
+                "body": {
+                  "sections": {
+                    "Attachment": {
+                      "template": "rfq.ext.fragment.Attachment",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "Notes"
+                      },
+                      "title": "{i18n>attachments}"
+                    }
+                  }
+                },
+                "header": {
+                  "actions": {
+                    "Historyid": {
+                      "press": "rfq.ext.controller.History.History",
+                      "visible": true,
+                      "enabled": "{= !${ui>/isEditable}}",
+                      "text": "{i18n>history}",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "DataFieldForAction::RfqService.EntityContainer::Complete"
+                      }
+                    }
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "toNotes/@com.sap.vocabularies.UI.v1.LineItem#Notes": {
+                  "columns": {
+                    "DataField::text": {
+                      "width": "1000px"
+                    }
+                  },
+                  "tableSettings": {
+                    "creationMode": {
+                      "name": "NewPage"
+                    }
+                  }
+                },
+                "toBidders/@com.sap.vocabularies.UI.v1.LineItem#Bidders": {
+                  "tableSettings": {
+                    "selectionMode": "Single",
+                    "type": "ResponsiveTable"
+                  },
+                  "actions": {
+                    "CreateQ": {
+                      "id": "CreateQ",
+                      "press": "rfq.ext.controller.CreateQuotation.onCreate",
+                      "visible": true,
+                      "enabled": "rfq.ext.controller.CreateQuotation.enableQuotation",
+                      "requiresSelection": true,
+                      "text": "Create Quotation"
+                    },
+                    "Supplier": {
+                      "press": "rfq.ext.controller.CreateQuotation.onCreate",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "Supplier",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "CreateQ"
+                      }
+                    },
+                    "DataFieldForIntentBasedNavigation::create": {
+                      "enableOnSelect": "single"
+                    }
+                  }
+                },
+                "toSupplierQuotation/@com.sap.vocabularies.UI.v1.LineItem#Quotations": {
+                  "actions": {
+                    "Negotiation": {
+                      "press": "rfq.ext.controller.Negotiation.onNegotiation",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "Negotiation"
+                    }
+                  }
+                }
+              },
+              "navigation": {
+                "toRFQItem": {
+                  "detail": {
+                    "route": "RfqRequest_toRFQItemObjectPage"
+                  }
+                },
+                "toBidders": {
+                  "detail": {
+                    "route": "RfqRequest_toBiddersObjectPage"
+                  }
+                },
+                "toSupplierQuotation": {
+                  "detail": {
+                    "route": "RfqRequest_toSupplierQuotationObjectPage"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "RfqRequest_toRFQItemObjectPage": {
+          "type": "Component",
+          "id": "RfqRequest_toRFQItemObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "navigation": {},
+              "contextPath": "/RfqRequest/toRFQItem",
+              "content": {
+                "body": {
+                  "sections": {
+                    "Attachment": {
+                      "template": "rfq.ext.fragment.Attachment",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "Notes"
+                      },
+                      "title": "{i18n>attachments}"
+                    }
+                  }
+                },
+                "header": {
+                  "visible": true
+                }
+              },
+              "editableHeaderContent": false,
+              "variantManagement": "None"
+            }
+          }
+        },
+        "RfqRequest_toBiddersObjectPage": {
+          "type": "Component",
+          "id": "RfqRequest_toBiddersObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "navigation": {},
+              "contextPath": "/RfqRequest/toBidders",
+              "content": {
+                "header": {
+                  "visible": false
+                }
+              },
+              "editableHeaderContent": false
+            }
+          }
+        },
+        "RfqRequest_toSupplierQuotationObjectPage": {
+          "type": "Component",
+          "id": "RfqRequest_toSupplierQuotationObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "navigation": {},
+              "contextPath": "/RfqRequest/toSupplierQuotation"
+            }
+          }
+        }
+      }
+    },
+    "extends": {
+      "extensions": {
+        "sap.ui.controllerExtensions": {}
+      }
+    }
+  },
+  "sap.fiori": {
+    "registrationIds": [],
+    "archeType": "transactional"
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "sieproapps"
+  }
+}

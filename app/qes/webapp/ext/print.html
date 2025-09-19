@@ -1,0 +1,883 @@
+<!doctype html>
+<html>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    html,
+    body {
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .print-container {
+      padding: 10px;
+      margin: 0;
+    }
+
+    .customLogo {
+      width: 200px;
+      /* Adjust logo size */
+      height: auto;
+      margin-bottom: 30px;
+      /* Maintain aspect ratio */
+    }
+
+    table {
+      width: fit-content;
+      display: inline-block;
+      border-collapse: collapse;
+      border-radius: 10px;
+      border: 1px solid black;
+    }
+
+    tr,
+    td {
+      border: 1px solid black;
+    }
+
+    th,
+    td {
+      padding: 10px;
+      word-wrap: break-word;
+      text-align: left;
+    }
+
+    th label {
+      color: #40e0d0;
+      font-weight: bold;
+    }
+
+    label {
+      font-weight: 600;
+    }
+  </style>
+
+  <body>
+    <div class="print-container">
+      <div class="print-header">
+        <image
+          id="_IDlogo"
+          src="image/siemenslogo.png"
+          alt="Logo"
+          class="customLogo"
+        />
+      </div>
+      <table id="qes_basic_details">
+        <thead>
+          <tr>
+            <th colspan="4"><label> DOCUMENT NO</label></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <br />
+
+      <table id="qes_basic_details2">
+        <thead>
+          <tr>
+            <th colspan="4">
+              <label style="color: #40e0d0; font-weight: bold">
+                Initiator Details</label
+              >
+            </th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <br />
+      <table id="qes_form_details">
+        <thead>
+          <tr>
+            <th colspan="4"><label> QES Form</label></th>
+          </tr>
+          <tr>
+            <th colspan="4">QES Details</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <br />
+      <table id="vendorTable">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+      <br />
+      <table id="additionalCostTable">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+      <br />
+      <table id="otherTable">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+      <br />
+      <table style="width: 85%">
+        <tr>
+          <td style="width: 900px; padding: 10px">
+            <label style="color: #40e0d0; font-weight: bold"
+              >UPLOAD Attachments</label
+            >
+          </td>
+          <td style="width: 900px; padding: 10px">
+            <label style="color: #40e0d0; font-weight: bold"
+              >Past Purchase Attachments</label
+            >
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="uploadAttachment" style="cursor: pointer">
+              <i class="fas fa-arrow-alt-circle-down"></i>
+            </label>
+            <input
+              type="file"
+              id="uploadAttachment"
+              accept="application/pdf"
+              style="display: none"
+            />
+          </td>
+          <td>
+            <label for="pastPurchaseAttachment" style="cursor: pointer">
+            </label>
+            <input
+              type="file"
+              id="pastPurchaseAttachment"
+              accept="application/pdf"
+              style="display: none"
+            />
+          </td>
+        </tr>
+      </table>
+      <br />
+
+      <table id="negotiationDetailsTable">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+      <br />
+
+      <table style="width: 85%">
+        <tr>
+          <td style="width: 1800px; padding: 10px">
+            <label style="color: #40e0d0; font-weight: bold">COMMENTS</label>
+          </td>
+        </tr>
+        <tr>
+          <td>Approved</td>
+        </tr>
+      </table>
+      <br />
+      <table id="approvalDetails" style="width: 85%">
+        <tr>
+          <th colspan="4" style="width: 1800px; padding: 10px">
+            <label style="color: #40e0d0; font-weight: bold"
+              >Approval Details</label
+            >
+          </th>
+        </tr>
+        <tr style="background-color: #e0e0e0">
+          <th style="border-right: none">Approver Type</th>
+          <th style="border-right: none">Approver Selection</th>
+          <th style="border-right: none">Remarks</th>
+          <th style="border-right: none">Selected Approver's Delegatee</th>
+        </tr>
+      </table>
+      <br />
+      <table id="appselect" style="width: 85%">
+        <tr>
+          <th colspan="5" style="width: 1800px; padding: 10px">
+            <label style="color: #40e0d0; font-weight: bold"
+              >Approval Section</label
+            >
+          </th>
+        </tr>
+        <tr style="background-color: #e0e0e0">
+          <th style="border-right: none">Name</th>
+          <th style="border-right: none">Role</th>
+          <th style="border-right: none">Completed on</th>
+          <th style="border-right: none">Comment</th>
+          <th style="border-right: none">Status</th>
+        </tr>
+      </table>
+      <br />
+    </div>
+    <script>
+      const qesApproval1 = [
+        {
+          approverType: "Technical",
+          approverSelection: "John Doe",
+          remarks: "Approved after review",
+          delegatee: "Jane Smith",
+        },
+        {
+          approverType: "Commercial",
+          approverSelection: "Sarah Lee",
+          remarks: "Pending budget confirmation",
+          delegatee: "Tom Brown",
+        },
+        {
+          approverType: "Legal",
+          approverSelection: "Michael Chan",
+          remarks: "Approved with conditions",
+          delegatee: "Priya Patel",
+        },
+      ];
+
+      const qesDetails1 = [
+        {
+          InternationalFrieght: "25000",
+          CustomsDuty: "15000",
+          CustomsClearenceCharge: "Navi Mumbai Warehouse",
+          Packing: "Green Energy Plant",
+          GoodsAndServiceChargesMaterials: "200.20",
+          GoodsAndServiceChargesServices: "220.20",
+          AnyOtherLevy: "444",
+          DomesticFriegt: "555",
+          TotalPrice: "200",
+          OtherCostRemark: "test",
+        },
+        {
+          InternationalFrieght: "30000",
+          CustomsDuty: "18000",
+          CustomsClearenceCharge: "Chennai Port",
+          Packing: "Digital Control System",
+          AnyOtherLevy: "222",
+          DomesticFriegt: "333",
+          TotalPrice: "200",
+          OtherCostRemark: "test",
+          Transitinsurance: "TEST",
+        },
+        {
+          InternationalFrieght: "1250",
+          CustomsDuty: "480",
+          CustomsClearenceCharge: "110",
+          Packing: "155",
+          AnyOtherLevy: "222",
+          DomesticFriegt: "333",
+          TotalPrice: "200",
+          OtherCostRemark: "test",
+          Transitinsurance: "TEST",
+          TotalPricePostLoading: "290",
+        },
+      ];
+
+      const qesDetails2 = [
+        {
+          ReductionAchieved: "12%",
+          PriceFirm: "Firm",
+
+          RemarkForCost: "Optimized through negotiation",
+          SupplierApprovedBySiemensCustomer: "Monocrystalline Panels - Tier 1",
+          SplitOrderValue: "Per Watt",
+          RemarkForVendorRecommendation: "Yes",
+          PoNumber: "Commercials finalized and approved",
+        },
+        {
+          ReductionAchieved: "8%",
+          PriceFirm: "Variable",
+          RemarkForCost: "Custom specs increased base cost",
+          SupplierApprovedBySiemensCustomer: "MODBUS Ready PLC",
+          SplitOrderValue: "Per Unit",
+          RemarkForVendorRecommendation: "No",
+          PoNumber: "Under commercial review",
+        },
+        {
+          ReductionAchieved: "15%",
+          PriceFirm: "Variable1",
+          RemarkForCost: "Custom specs increased base cos1t",
+          SupplierApprovedBySiemensCustomer: "MODBUS Ready PL1C",
+          SplitOrderValue: "Per Unit",
+          RemarkForVendorRecommendation: "No",
+          PoNumber: "Under commercial review",
+        },
+      ];
+
+      // Function to generate table rows dynamically
+      function generateTableRows(qesDetails) {
+        this.createQesDetailsTable(qesDetails);
+        this.createQesInitiatorTable(qesDetails);
+        this.createQesFormDetails(qesDetails);
+        this.createVendorTable(qesDetails.toQesVendorDetails);
+        this.createNegotiationDetails(qesDetails.toNegotationDetails);
+        // this.createApprovalDetails(qesDetails.toQesApprovalDetails);
+        this.createApprovalDetails(qesApproval1);
+        // this.createAdditionalCostTable(qesDetails.toQesVendorDetails);
+        // this.createOtherDetailsTable(qesDetails.toQesVendorDetails);
+        this.createAdditionalCostTable(qesDetails1);
+        this.createOtherDetailsTable(qesDetails2);
+      }
+
+      function getQueryParam(name) {
+        const urlParams = new URLSearchParams(window.location.search);
+        return urlParams.get(name);
+      }
+      const QESNumber = getQueryParam("QESNumber");
+
+      if (QESNumber) {
+        // Call fetchQesDetails using the QESNumber retrieved from the URL
+        fetchQesDetails(QESNumber);
+      } else {
+        console.error("QESNumber not found in URL");
+      }
+      //Api call to get QES details
+      async function fetchQesDetails(qesNumber) {
+        const isActiveEntity = true;
+        const url = `/odata/v4/qes/QesDetails(QesNumber='${encodeURIComponent(qesNumber)}',IsActiveEntity=${isActiveEntity})?$expand=toQesVendorDetails($expand=toVendorAdditionalDetails,toVendorOtherDetails),toNegotationDetails,toQesApprovalDetails `;
+
+        const response = await fetch(url); // Replace with your API endpoint
+        const data = await response.json();
+        if (data?.error) {
+          console.log("Error for loading QES details");
+        } else {
+          // generate each tables for print
+          generateTableRows(data);
+        }
+      }
+
+      function createQesDetailsTable(qesDetails) {
+        const tbody = document.querySelector("#qes_basic_details tbody");
+        tbody.innerHTML = "";
+        rowHTML = `
+       <tr>
+     <td><label>QES For</label></td>
+      <td>${qesDetails.QesFor}</td>
+    <td><label>WorkflowName</label></td>
+    <td>${qesDetails.WorkflowName}</td></tr><tr>
+        <td><label>QES No</label></td>
+        <td>${qesDetails.QesNumber}</td>
+        <td><label>Planned Date of Purchase Order release</label></td>
+        <td>${qesDetails.PlannedDateOfPurchaseOrderRelease}</td>
+      </tr> <tr>
+        <td><label>Nature of QES</label></td>
+        <td>${qesDetails.NatureOfQes}</td>
+        <td></td>
+        <td></td>
+ `;
+        tbody.innerHTML = rowHTML;
+      }
+
+      function createQesInitiatorTable(qesDetails) {
+        const tbody = document.querySelector("#qes_basic_details2 tbody");
+        tbody.innerHTML = "";
+        rowHTML = `
+       <tr>
+          <td><label>Employee No</label></td>
+          <td>${qesDetails.EmployeeNo}</td>
+          <td><label>Employee Department</label></td>
+          <td>${qesDetails.Employeedepartmentlabel}</td>
+        </tr>
+        <tr>
+          <td><label>Opr.Co/Strg.Co/Ctry.Co./POC</label></td>
+          <td>${qesDetails.QesBasicDetails_OprCoOrStrgCoOrPOC}</td>
+          <td></td>
+          <td></td>
+        </tr>
+
+ `;
+        tbody.innerHTML = rowHTML;
+      }
+      function createQesFormDetails(qesDetails) {
+        const tbody = document.querySelector("#qes_form_details tbody");
+        tbody.innerHTML = "";
+        rowHTML = `
+        <tr>
+        <th>Opr.Co/Strg.Co/Ctry.Co./POC</th>
+        <td>${qesDetails.QesBasicDetails_OprCoOrStrgCoOrPOC}</td>
+        <th>BU</th>
+        <td>${qesDetails.QesBasicDetails_BU}</td>
+      </tr>
+      <tr>
+        <th>Segment Level</th>
+        <td>${qesDetails.QesBasicDetails_BU}</td>
+        <th>SL India Location</th>
+        <td>${qesDetails.QesBasicDetails_SlIndiaLocation}</td>
+      </tr>
+      <tr>
+        <th>Delivery Location</th>
+        <td>${qesDetails.QesBasicDetails_DeliveryLocation}</td>
+        <th>Delivery State</th>
+        <td>${qesDetails.QesBasicDetails_DeliveryState}</td>
+      </tr>
+      <tr>
+        <th>Project Name</th>
+        <td>${qesDetails.QesBasicDetails_project_name}</td>
+        <th>Project Status</th>
+        <td>${qesDetails.QesBasicDetails_project_status}</td>
+      </tr>
+      <tr>
+        <th>Project ID</th>
+        <td>${qesDetails.QesBasicDetails_ProjectId}</td>
+        <th>Procurement Type</th>
+        <td>${qesDetails.QesBasicDetails_procurementType}</td>
+      </tr>
+      <tr>
+        <th>Commodity</th>
+                <td>${qesDetails.QesBasicDetails_Commodity}</td>
+        <th>Reason for single source</th>
+              <td>${qesDetails.QesBasicDetails_ReasonForSingleSource}</td>
+      </tr>
+      <tr>
+        <th>ESN Number</th>
+               <td>${qesDetails.QesBasicDetails_EsnNumber}</td>
+        <th>Purchase Volume(PVO) Basis</th>
+               <td>${qesDetails.QesBasicDetails_PurchaseVolumeBasis}</td>
+      </tr>
+      <tr>
+        <th>Product Required</th>
+        <td>${qesDetails.QesBasicDetails_ProductRequired}</td>
+        <th>Product Specification </th>
+        <td>${qesDetails.QesBasicDetails_ProductSpecification}</td>
+      </tr>
+      <tr>
+        <th>Other ESN Number</th>
+        <td>${qesDetails.QesBasicDetails_OtherEsnNumber}</td>
+      </tr>
+      </tr>
+      <tr>
+        <th>BU SCMP</th>
+        <td>${qesDetails.QesBasicDetails_BuScmp}</td>
+        <th>Group Technical</th>
+        <td>${qesDetails.QesBasicDetails_GroupTechnical}</td>
+      </tr>
+      <tr>
+        <th>Project Commercial</th>
+        <td>${qesDetails.QesBasicDetails_ProjectCommercial}</td>
+        <th>Group Commercial</th>
+        <td>${qesDetails.QesBasicDetails_GroupCommercial}</td>
+      </tr>
+      <tr>
+        <th>Is it a Stock Purchase</th>
+        <td>${qesDetails.QesBasicDetails_isStockPrice}</td>
+        <th>Vendor Specified Category</th>
+        <td>${qesDetails.vendor_specified_category}</td>
+      </tr>
+      <tr>
+        <th>Cost Collector Type</th>
+        <td>${qesDetails.QesBasicDetails_CostCollectorType}</td>
+        <th>Sales/Service Order Number</th>
+        <td>${qesDetails.QesBasicDetails_OrderNo}</td>
+      </tr>
+      <tr>
+        <th>WBS Element</th>
+        <td>${qesDetails.QesBasicDetails_WBSElemen}</td>
+        <th>Investment Order/ Other reference</th>
+        <td>${qesDetails.QesBasicDetails_InvestmentOrder}</td>
+      </tr>
+      <tr>
+        <th>Considered Cost(Order Booking Cost in SAP)(INR)</th>
+        <td>${qesDetails.QesBasicDetails_ConsideredCost}</td>
+        <th>PIP Achieved</th>
+        <td>${qesDetails.QesBasicDetails_PipAchived}</td>
+      </tr>
+      <tr>
+        <th>PIP Considering NCC</th>
+        <td>${qesDetails.QesBasicDetails_NccCost}</td>
+        <th>Net of savings Considering NCC</th>
+        <td>${qesDetails.QesBasicDetails_NetOfSaving}</td>
+      </tr>
+      <tr>
+        <th>Fin year of negotiations</th>
+        <td>${qesDetails.QesBasicDetails_FinancialYearOfNegotiation}</td>
+
+      </tr>`;
+        tbody.innerHTML = rowHTML;
+      }
+      function createVendorTable(vendorDetails) {
+        const table = document.querySelector("#vendorTable");
+        const thead = table.querySelector("thead");
+        const tbody = table.querySelector("tbody");
+
+        // Clear previous content
+        thead.innerHTML = "";
+        tbody.innerHTML = "";
+
+        const siemensRequiredValue = "";
+
+        const fields = [
+          { label: "Vendor Code", key: "VendorCode" },
+          { label: "IsNewVendor", key: "IsNewVendor" },
+          { label: "SupplierName", key: "SupplierName" },
+          { label: "Vendor City", key: "VendorCity" },
+          { label: "Vendor Country", key: "VendorCountry" },
+          { label: "EHS Category", key: "" },
+          { label: "Vendor ContactPerson", key: "VendorContactPerson" },
+          { label: "Vendor ContactNo", key: "VendorContactNo" },
+          { label: "Original Currency", key: "OriginalCurrency" },
+          { label: "Conversion Factor", key: "ConversionFactor" },
+          {
+            label: "Goods Origin State/Port of Loading",
+            key: "GoodsOriginState",
+          },
+          {
+            label: "Technical Specification Compiled",
+            key: "TechnialSpecificationComplled",
+          },
+          {
+            label: "Final Quotation Reference",
+            key: "FinalQuotationReference",
+          },
+          { label: "Quotation Date", key: "QuotationDate" },
+          { label: "Delivery Period", key: " " },
+          { label: "Penalty", key: "Penalty" },
+          { label: "Liquidated Damages(LD)", key: "LiquidatedDamages" },
+          { label: "Warrenty", key: "Warranty" },
+          {
+            label: "Bank Guarantee-Advance-Contract",
+            key: "ContractPerfomance",
+          },
+          {
+            label: "Bank Guarantee-Advance-Performance",
+            key: "ContractPerfomance",
+          },
+          { label: "Vendor Terms of Payment", key: "VendorTermsOfPayment" },
+          {
+            label: "Vendor Quoted Payment Terms",
+            key: "VendorQTermsOfPayment",
+          },
+          { label: "Final Terms of Payment", key: "FinalTermsOfPayment" },
+          {
+            label: "Remarks for Commercial Payment Terms",
+            key: "RemarksForCommercialTerms",
+          },
+          { label: "Advance %", key: "AdvancePercentage" },
+          { label: "Advance", key: "Advance" },
+          {
+            label: "Original Quoted Price(INR)-Material/Supply",
+            key: "OriginalQPriceMaterial",
+          },
+          { label: "Other Cost +/-", key: "OtherCost" },
+          {
+            label: "Reduction Achieved with Reference to Quoted Price%",
+            key: "ReductionAchievedWithRefToQuotPriceTotal",
+          },
+          {
+            label: "Discounted/Negotiated Price(INR)-Material/Supply",
+            key: "DiscountedOrNegotiatedPriceMaterial",
+          },
+          {
+            label: "Discounted/Negotiated Price(INR)-Service",
+            key: "DiscountedOrNegotiatedPriceService",
+          },
+          {
+            label: "Discounted/Negotiated Price(INR)-Total",
+            key: "DiscountedOrNegotiatedPriceServiceTotal",
+          },
+        ];
+        const totalColumns = 2 + vendorDetails.length;
+
+        // Header Rows
+        const topRow = `<tr style="color:turquoise; font-weight: bold;">
+                    <th colspan="${totalColumns}" style="text-align:left">Vendor Form</th>
+                  </tr>`;
+        const secondRow = `<tr><th colspan="${totalColumns}" style="text-align:left">Vendor Details</th></tr>`;
+
+        let headerRow = "<tr><th></th><th>Siemens Requirement</th>";
+        vendorDetails.forEach((_, index) => {
+          headerRow += `<th>Vendor ${index + 1}</th>`;
+        });
+        headerRow += "</tr>";
+
+        thead.innerHTML = topRow + secondRow + headerRow;
+
+        fields.forEach((field) => {
+          let row = `<tr><td>${field.label}</td><td>${siemensRequiredValue}</td>`;
+          vendorDetails.forEach((vendor) => {
+            row += `<td>${vendor[field.key] ?? "N/A"}</td>`;
+          });
+          row += "</tr>";
+          tbody.innerHTML += row;
+        });
+      }
+
+      function createAdditionalCostTable(data) {
+        const table = document.getElementById("additionalCostTable");
+        const thead = table.querySelector("thead");
+        const tbody = table.querySelector("tbody");
+
+        // Clear any previous table content
+        thead.innerHTML = "";
+        tbody.innerHTML = "";
+
+        const fields = [
+          { label: "International Freight (INR)", key: "InternationalFrieght" },
+          { label: "Customs Duty (INR)", key: "CustomsDuty" },
+          {
+            label: "Customs Clearance Charge (INR)",
+            key: "CustomsClearenceCharge",
+          },
+          { label: "Packing (INR)", key: "Packing" },
+          {
+            label: "Goods and Service Tax (GST) on Material",
+            key: "GoodsAndServiceChargesMaterials",
+          },
+          { label: "Any Other Levy (+/-)", key: "AnyOtherLevy" },
+          { label: "Domestic Freight", key: "DomesticFriegt" },
+          { label: "Transit Insurance (INR) %", key: "Transitinsurance" },
+          { label: "Total Price (INR)", key: "TotalPrice" },
+          {
+            label: "Loading due to Difference in Commercials Term",
+            key: "OtherCostRemark",
+          },
+          { label: "Transform Loss (INR)", key: "transformLoss" },
+          { label: "Other Cost (+/-)", key: "OtherCostAmount" },
+          {
+            label: "Total Price Post Loading (INR)",
+            key: "TotalPricePostLoading",
+          },
+          { label: "Excluded Amount", key: "ExcludedAmount" },
+          {
+            label: "Evaluated Total Price (cost to company) (INR)",
+            key: "EvaluvationTotalPrice",
+          },
+        ];
+
+        const totalColumns = data.length + 2; // 1 for labels column + Siemens + vendors
+
+        // === HEADER ROW 1: "Additional Cost" title ===
+        const titleRow = document.createElement("tr");
+        const titleTh = document.createElement("th");
+        titleTh.colSpan = totalColumns;
+        titleTh.innerText = "Additional Cost";
+        titleTh.style.textAlign = "left";
+        titleRow.appendChild(titleTh);
+        thead.appendChild(titleRow);
+
+        // === HEADER ROW 2: Siemens + Vendor names ===
+        const headerRow1 = document.createElement("tr");
+        headerRow1.appendChild(document.createElement("th")); // empty top-left cell
+
+        const siemensTd = document.createElement("td");
+        siemensTd.innerText = "Siemens Requirement";
+        siemensTd.style.fontWeight = "bold";
+        headerRow1.appendChild(siemensTd);
+
+        // Dynamically add vendor columns
+        data.forEach((_, index) => {
+          const td = document.createElement("td");
+          td.innerText = `Vendor ${index + 1}`;
+          headerRow1.appendChild(td);
+        });
+        thead.appendChild(headerRow1);
+
+        // === HEADER ROW 3: Additional Cost(INR) Exclude for each vendor ===
+        const headerRow2 = document.createElement("tr");
+        headerRow2.appendChild(document.createElement("th")); // empty again for label column
+
+        const siemensDetail = document.createElement("td");
+        siemensDetail.innerText = "Additional Cost(INR) Exclude";
+        headerRow2.appendChild(siemensDetail);
+
+        data.forEach(() => {
+          const td = document.createElement("td");
+          td.innerText = "Additional Cost(INR) Exclude";
+          headerRow2.appendChild(td);
+        });
+        thead.appendChild(headerRow2);
+
+        // === DATA ROWS ===
+        fields.forEach((field) => {
+          const row = document.createElement("tr");
+
+          // First column = static label
+          const labelTd = document.createElement("td");
+          labelTd.innerText = field.label;
+          labelTd.style.fontWeight = "bold";
+          row.appendChild(labelTd);
+
+          // Siemens requirement value (leave blank or use N/A)
+          const siemensTd = document.createElement("td");
+          siemensTd.innerText = "N/A"; // Leave blank or use N/A for Siemens Requirement
+          row.appendChild(siemensTd);
+
+          // Values for each vendor (based on data)
+          data.forEach((vendorData, index) => {
+            const td = document.createElement("td");
+            td.innerText = vendorData[field.key] ?? "N/A";
+            row.appendChild(td);
+          });
+
+          tbody.appendChild(row);
+        });
+      }
+      function createOtherDetailsTable(data) {
+        const table = document.getElementById("otherTable");
+        const thead = table.querySelector("thead");
+        const tbody = table.querySelector("tbody");
+
+        // Clear any previous table content
+        thead.innerHTML = "";
+        tbody.innerHTML = "";
+
+        const fields = [
+          {
+            label: "Reduction Achieved with Reference To Considered Cost",
+            key: "ReductionAchieved",
+          },
+          { label: "Price Firm/Variable", key: "PriceFirm" },
+          { label: "Saving Price", key: " " },
+          { label: "Saving Due to SCM Action", key: "" },
+          { label: "Saving Due to ENG Action", key: "" },
+          { label: "Saving Due to Process Action/Other Functions", key: "" },
+          { label: "Remarks for Cost/Price", key: "RemarkForCost" },
+          {
+            label: "Supplier Approved by Siemens Customer",
+            key: "SupplierApprovedBySiemensCustomer",
+          },
+          { label: "Supplier Comparison Factor", key: "" },
+          { label: "Evaluated Cost Considering SCF Factor", key: " " },
+          { label: "SCF As per EHS Evaluation Score(EHS)", key: " " },
+          { label: "Evaluation Total Price After SCF", key: " " },
+          { label: "Vendor Price Level", key: "VendorPriceLevel" },
+          { label: "Vendor Recommended", key: "VendorRecommended" },
+          { label: "Split Order Value", key: "SplitOrderValue" },
+          {
+            label: "Remark For Vendor Recommendation",
+            key: "RemarkForVendorRecommendation",
+          },
+          { label: "P.O", key: "PoNumber" },
+          {
+            label: "Discussed and Agreed by Commodity Manage",
+            key: "evaluatedTotalPrice",
+          },
+          { label: "Attachments", key: "" },
+        ];
+
+        const totalColumns = data.length + 2; // 1 for labels column + Siemens + vendors
+
+        // === HEADER ROW 1: "Additional Cost" title ===
+        const titleRow = document.createElement("tr");
+        const titleTh = document.createElement("th");
+        titleTh.colSpan = totalColumns;
+        titleTh.innerText = "Other Details";
+        titleTh.style.textAlign = "left";
+        titleRow.appendChild(titleTh);
+        thead.appendChild(titleRow);
+
+        // === HEADER ROW 2: Siemens + Vendor names ===
+        const headerRow1 = document.createElement("tr");
+        headerRow1.appendChild(document.createElement("th")); // empty top-left cell
+
+        const siemensTd = document.createElement("td");
+        siemensTd.innerText = "Siemens Requirement";
+        headerRow1.appendChild(siemensTd);
+
+        // Dynamically add vendor columns
+        data.forEach((_, index) => {
+          const td = document.createElement("td");
+          td.innerText = `Vendor ${index + 1}`;
+          headerRow1.appendChild(td);
+        });
+        thead.appendChild(headerRow1);
+
+        // === DATA ROWS ===
+        fields.forEach((field) => {
+          const row = document.createElement("tr");
+
+          // First column = static label
+          const labelTd = document.createElement("td");
+          labelTd.innerText = field.label;
+          labelTd.style.fontWeight = "bold";
+          row.appendChild(labelTd);
+
+          // Siemens requirement value (leave blank or use N/A)
+          const siemensTd = document.createElement("td");
+          siemensTd.innerText = "N/A"; // Leave blank or use N/A for Siemens Requirement
+          row.appendChild(siemensTd);
+
+          // Values for each vendor (based on data)
+          data.forEach((vendorData, index) => {
+            const td = document.createElement("td");
+            td.innerText = vendorData[field.key] ?? "N/A";
+            row.appendChild(td);
+          });
+
+          tbody.appendChild(row);
+        });
+      }
+      function createNegotiationDetails(qesStage) {
+        const tableContainer = document.querySelector(
+          "#negotiationDetailsTable",
+        );
+
+        // Clear existing content
+        tableContainer.innerHTML = "";
+
+        // Create table head and body
+        const thead = document.createElement("thead");
+        const tbody = document.createElement("tbody");
+
+        // Header row: "Stage Wise Negotiation Details"
+        const fullColSpan = qesStage.length + 1;
+        thead.innerHTML = `
+    <tr>
+      <th colspan="${fullColSpan}" style="text-align: center; color: turquoise; font-weight: bold;">
+        Stage Wise Negotiation Details
+      </th>
+    </tr>
+  `;
+
+        // Helper to build rows
+        function buildRow(label, key, options = {}) {
+          const { turquoise = false } = options;
+          let row = `<tr>`;
+          row += `<td style="font-weight: bold; ${turquoise ? "color: turquoise;" : ""}">${label}</td>`;
+          qesStage.forEach((stage, idx) => {
+            const value =
+              key === "__stage__" ? `Stage ${idx + 1}` : stage[key] || "";
+            row += `<td style="${turquoise ? "color: turquoise; font-weight: bold;" : ""}">${value}</td>`;
+          });
+          row += `</tr>`;
+          return row;
+        }
+
+        // All rows in correct order
+        let allRows = "";
+        allRows += buildRow("Vendor Number For Specification", "vendorNumber");
+        allRows += buildRow("Supplier's Name", "SupplierName");
+        allRows += buildRow("Stage", "__stage__", { turquoise: true }); // Stage row goes here
+        allRows += buildRow("Revised Price", "RevisedPrice");
+        allRows += buildRow("Basis", "Basis");
+        allRows += buildRow("Date of Negotiations", "DateOfNegotiation");
+        allRows += buildRow("Siemens Participants", "SiemensParticipants");
+        allRows += buildRow("Vendor Participants", "VendorParticipants");
+        allRows += buildRow("Negotiation Through", "NegotiationThrough");
+        allRows += buildRow("Remarks", "Remarks");
+
+        tbody.innerHTML = allRows;
+
+        // Append to the table
+        tableContainer.appendChild(thead);
+        tableContainer.appendChild(tbody);
+      }
+
+      function createApprovalDetails(qesApproval) {
+        const table = document.getElementById("approvalDetails");
+
+        // Remove all rows except the first two (headers)
+        while (table.rows.length > 2) {
+          table.deleteRow(2);
+        }
+
+        // Add new rows dynamically from qesApproval
+        qesApproval.forEach((approval) => {
+          const row = table.insertRow(-1);
+
+          const approverTypeCell = row.insertCell(0);
+          const approverSelectionCell = row.insertCell(1);
+          const remarksCell = row.insertCell(2);
+          const delegateeCell = row.insertCell(3);
+
+          approverTypeCell.innerText = approval.approverType || "";
+          approverSelectionCell.innerText = approval.approverSelection || "";
+          remarksCell.innerText = approval.remarks || "";
+          delegateeCell.innerText = approval.delegatee || "";
+        });
+      }
+
+      window.onload = fetchQesDetails;
+    </script>
+  </body>
+</html>

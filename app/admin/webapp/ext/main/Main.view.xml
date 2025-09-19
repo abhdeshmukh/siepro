@@ -1,0 +1,584 @@
+<mvc:View
+  xmlns:table="sap.fe.macros.table"
+  xmlns:core="sap.ui.core"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:macros="sap.fe.macros"
+  xmlns:macrosTable="sap.fe.macros.table"
+  xmlns:html="http://www.w3.org/1999/xhtml"
+  controllerName="admin.ext.main.Main"
+>
+  <!-- Page Definition -->
+  <Page id="Main" title="{i18n>MainTitle}">
+    <!-- Custom Header -->
+    <customHeader>
+      <Bar id="_IDGenBar1">
+        <!-- Left Content: Company Logo -->
+        <contentLeft>
+          <Image
+            id="_IDGenImage"
+            src="image/siemenslogo.png"
+            alt="Logo"
+            class="customLogo"
+          />
+        </contentLeft>
+
+        <!-- Middle Content: Title and Subtitle -->
+        <contentMiddle>
+          <HBox
+            id="_IDGenHBox"
+            class="titleBox"
+            alignItems="Center"
+            justifyContent="Center"
+          >
+            <Text id="_IDGenText" text="SiePro" class="mainTitle" />
+            <Text
+              id="_IDGenText1"
+              text=" - Siemens Procurement"
+              class="subTitle"
+            />
+          </HBox>
+        </contentMiddle>
+      </Bar>
+    </customHeader>
+
+    <!-- Page Content -->
+    <content>
+      <IconTabBar id="_IDGenIconTabBar">
+        <items>
+          <!-- User Info Tab -->
+          <IconTabFilter id="_IDGenIconTabFilter" text="User Info">
+            <VBox id="_IDGenVBox12">
+              <macros:Table
+                id="idUserInfoTable"
+                metaPath="/UserInfo/@com.sap.vocabularies.UI.v1.LineItem"
+                header="{i18n>user}"
+                headerVisible="true"
+                isSearchable="true"
+                personalization="Sort,Column,Filter"
+                selectionMode="ForceSingle"
+                class="customTable"
+                type="GridTable"
+                selectionChange=".onSelectionChange"
+              >
+               <macros:actions>
+                <macrosTable:Action
+                    id="EditIFAButton"
+                    key="EditIFAAction"
+                    text="Edit Supplier IFA"
+                    press=".onIFAButtonPress"
+                    requiresSelection="true"
+                    placement="After"
+                    enabled="false"
+                  />
+  
+          
+                  <macrosTable:Action
+                    id="actionID"
+                    key="customAction"
+                    text="Upload Users"
+                    press=".onAddUploadUserButtonPress($event,'UserInfo')"
+                    requiresSelection="false"
+                    placement="After"
+                  />
+                </macros:actions>
+              </macros:Table>
+            </VBox>
+          </IconTabFilter>
+
+          <!-- Master Data Tab -->
+          <IconTabFilter id="_IDGenIconTabFilter1" text="Master Data">
+            <IconTabBar id="_IDGenIconTabBar1">
+              <items>
+                <!-- Division Tab -->
+                <IconTabFilter id="_IDGenIconTabFilterDivision" text="Division">
+                  <VBox id="_IDGenVBox">
+                    <macros:Table
+                      id="idDivisionTable"
+                      metaPath="/PurchaseOrganizations/@com.sap.vocabularies.UI.v1.LineItem#Division"
+                      header="Division"
+                      headerVisible="true"
+                      isSearchable="true"
+                      personalization="Sort,Column,Filter"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadDivisionButton"
+                          text="Upload Division"
+                          press=".onUploadButtonPress($event,'PurchaseOrganizations')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                                    </VBox>
+                                </IconTabFilter>
+                  <IconTabFilter
+                  id="_IDGenIconTabFilterPlant"
+                  text="Plant Code"
+                >
+                                    <VBox id="_IDGenVBox1">
+                                        <macros:Table
+                      id="idPlantCodeTable"
+                      metaPath="/Plants/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Plant Code"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadPlantCodeButton"
+                          text="Upload Plant Code"
+                          press=".onUploadButtonPress($event,'Plants')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                                    </VBox>
+                                </IconTabFilter>
+                                <IconTabFilter
+                  id="_IDGenIconTabFilterCompanyCode"
+                  text="Company Code"
+                >
+                                    <VBox id="_IDGenVBox2">
+                                        <macros:Table
+                      id="idCompanyCodeTable"
+                      metaPath="/CompanyCodes/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Company Code"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadCompanyCodeButton"
+                          text="Upload Company Code"
+                          press=".onUploadButtonPress($event, 'CompanyCodes')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                                    </VBox>
+                                </IconTabFilter>
+                                <IconTabFilter
+                  id="_IDGenIconTabFilterESN"
+                  text="ESN"
+                >
+                                    <VBox id="_IDGenVBox3">
+                                        <macros:Table
+                      id="idEsnTable"
+                      metaPath="/EsnData/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="ESN"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadESNButton"
+                          text="Upload ESN"
+                          press=".onUploadButtonPress($event, 'EsnData')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+                <!-- GL Account Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterGLAccount"
+                  text="GL Account"
+                >
+                  <VBox id="_IDGenVBox4">
+                    <macros:Table
+                      id="idGLAccountTable"
+                      metaPath="/GLAccounts/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="GL Account"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadGLAccountButton"
+                          text="Upload GL Account"
+                          press=".onUploadButtonPress($event, 'GLAccounts')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+                <!-- Cost Center Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterCostCenter"
+                  text="Cost Center"
+                >
+                  <VBox id="_IDGenVBox5">
+                    <macros:Table
+                      id="idCostCenterTable"
+                      metaPath="/CostCenters/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="{i18n&gt;costCenter}"
+                    >
+                                <macros:actions>
+                              <table:Action
+                          id="idUploadCostCenterButton"
+                          text="Upload Cost Center"
+                          press=".onUploadButtonPress($event, 'CostCenters')"
+                        /> </macros:actions>
+                              </macros:Table>    
+                                    </VBox>
+                                </IconTabFilter>
+                                <IconTabFilter
+                  id="_IDGenIconTabFilterPackingCodes"
+                  text="Packing Codes"
+                >
+                                    <VBox id="_IDGenVBox7">
+                                        <macros:Table
+                      id="idPackingCodesTable"
+                      metaPath="/PackingCodes/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Packing Codes"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadPackingCodesButton"
+                          text="Upload Packing Codes"
+                          press=".onUploadButtonPress($event, 'PackingCodes')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+                <!-- Partner Codes Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterPartnerCodes"
+                  text="Partner Codes"
+                >
+                  <VBox id="_IDGenVBox6">
+                    <macros:Table
+                      id="idPartnerCodesTable"
+                      metaPath="/PartnerCodes/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Partner Codes"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadPartnerCodesButton"
+                          text="Upload Partner Codes"
+                          press=".onUploadButtonPress($event, 'PartnerCodes')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                <!-- Payment Terms Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterPaymentTerms"
+                  text="Payment Terms"
+                >
+                  <VBox id="_IDGenVBox8">
+                    <macros:Table
+                      id="idPaymentTermsTable"
+                      metaPath="/PaymentTerms/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Payment Terms"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadPaymentTerms"
+                          text="Upload Payment Terms"
+                          press=".onUploadButtonPress($event, 'PaymentTerms')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+                <!---Conf Control Tab-->
+                                <IconTabFilter
+                  id="_IDGenIconTabFilterConfControl"
+                  text="Conf Control"
+                >
+                  <VBox id="_IDGenVBoxConfControl">
+                    <macros:Table
+                      id="idConfControlTable"
+                      metaPath="/ConfControl/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Conf Control"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadConfControl"
+                          text="Upload Conf Control"
+                          press=".onUploadButtonPress($event, 'ConfControl')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+                <!---YA Partners Tab-->
+                                                <IconTabFilter
+                  id="_IDGenIconTabFilterYAPartners"
+                  text="YA Partners"
+                >
+                  <VBox id="_IDGenVBoxYAPartner">
+                    <macros:Table
+                      id="idYAPartnersTable"
+                      metaPath="/YAPartners/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="YA Partners"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadYAPartner"
+                          text="Upload YA Partners"
+                          press=".onUploadButtonPress($event, 'YAPartners')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+
+                                <!---Shipping Codes Tab-->
+
+                                                                                <IconTabFilter
+                  id="_IDGenIconTabFilterShippingCodes"
+                  text="Shipping Codes"
+                >
+                  <VBox id="_IDGenVBoxShippingCodes">
+                    <macros:Table
+                      id="idShippingCodesTable"
+                      metaPath="/ShippingCodes/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Shipping Codes"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadShippingCodes"
+                          text="Upload ShippingCodes"
+                          press=".onUploadButtonPress($event, 'ShippingCodes')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+                                                <!---EHS Tab-->
+                            <IconTabFilter
+                  id="_IDGenIconTabFilterEHS"
+                  text="EHS"
+                >                       
+                                     <VBox id="_IDGenVBoxEHS">
+                    <macros:Table
+                      id="idEHSTable"
+                      metaPath="/EHS/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="EHS"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadShippingEHS"
+                          text="Upload EHS"
+                          press=".onUploadButtonPress($event, 'EHS')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>    
+
+                            <!---PO Threshold Tab-->
+                    <IconTabFilter
+                  id="_IDGenIconTabFilterPOThreshold"
+                  text="PO Threshold"
+                >                       
+                                     <VBox id="_IDGenVBoxPOThreshold">
+                    <macros:Table
+                      id="idPOThresholdTable"
+                      metaPath="/POThreshold/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="PO Threshold"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadPOThreshold"
+                          text="Upload PO Threshold"
+                          press=".onUploadButtonPress($event, 'POThreshold')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>    
+                <!-- Tax Codes Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterTaxCodes"
+                  text="Tax Codes"
+                >
+                  <VBox id="_IDGenVBoxTaxCodes">
+                    <macros:Table
+                      id="idTaxCodesTable"
+                      metaPath="/TaxCodes/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Tax Codes"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadTaxCodes"
+                          text="Upload Tax Codes"
+                          press=".onUploadButtonPress($event, 'TaxCodes')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                <!-- GBK Tab -->
+                <IconTabFilter id="_IDGenIconTabFilterGBK" text="GBK">
+                  <VBox id="_IDGenVBoxGBK">
+                    <macros:Table
+                      id="idGBKTable"
+                      metaPath="/GBK/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="GBK"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadGBK"
+                          text="Upload GBK"
+                          press=".onUploadButtonPress($event, 'GBK')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                <!-- DocumentTypes Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterDocumentTypes"
+                  text="Doc Types"
+                >
+                  <VBox id="_IDGenVBoxDocumentTypes">
+                    <macros:Table
+                      id="idDocumentTypesTable"
+                      metaPath="/DocumentTypes/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Doc Types"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadDocumentTypes"
+                          text="Upload Document Types"
+                          press=".onUploadButtonPress($event, 'DocumentTypes')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                <!-- ConditionTypes Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterConditionTypes"
+                  text="Condition Types"
+                >
+                  <VBox id="_IDGenVBoxConditionTypes">
+                    <macros:Table
+                      id="idConditionTypesTable"
+                      metaPath="/ConditionTypes/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Condition Types"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadConditionTypes"
+                          text="Upload Condition Types"
+                          press=".onUploadButtonPress($event, 'ConditionTypes')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                <!-- ServiceMaterials Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterServiceMaterials"
+                  text="Service Materials"
+                >
+                  <VBox id="_IDGenVBoxServiceMaterials">
+                    <macros:Table
+                      id="idServiceMaterialsTable"
+                      metaPath="/ServiceMaterials/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Service Materials"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadServiceMaterials"
+                          text="Upload Service Materials"
+                          press=".onUploadButtonPress($event, 'ServiceMaterials')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                <!-- ESN Service Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterESNService"
+                  text="ESN Service"
+                >
+                  <VBox id="_IDGenVBoxESNService">
+                    <macros:Table
+                      id="idESNServiceTable"
+                      metaPath="/ESNService/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="ESN Service Table"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadESNService"
+                          text="Upload ESN Service"
+                          press=".onUploadButtonPress($event, 'ESNService')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                                <!-- POConfirmationVendor Tab -->
+                <IconTabFilter
+                  id="_IDGenIconTabFilterPOConfirmationVendor"
+                  text="PO Confirmation Vendor"
+                >
+                  <VBox id="_IDGenVBoxPOConfirmationVendor">
+                    <macros:Table
+                      id="idServicePOConfirmationVendorTable"
+                      metaPath="/POConfirmationVendor/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="PO Confirmation Vendor"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadPOConfirmationVendor"
+                          text="Upload PO Confirmation Vendor"
+                          press=".onUploadButtonPress($event, 'POConfirmationVendor')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+
+                <!-- QES Matrix Tab -->
+
+                <IconTabFilter
+                  id="_IDGenIconTabFilterQESMatrix"
+                  text="QES Matrix"
+                >
+                                  <VBox id="_IDGenVBoxQESMatrix">
+                    <macros:Table
+                      id="idQESMatrixTable"
+                      metaPath="/QESMatrix/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="ESN Service Table"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadQESMatrix"
+                          text="Upload QES Matrix"
+                          press=".onUploadButtonPress($event, 'QESMatrix')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+                                <!-- Clauses Tab -->
+                <IconTabFilter id="_IDGenIconTabFilterClauses" text="Clauses">
+                  <VBox id="_IDGenVBoxClauses">
+                    <macros:Table
+                      id="idServiceClausesTable"
+                      metaPath="/Clauses/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+                      header="Clauses"
+                    >
+                      <macros:actions>
+                        <table:Action
+                          id="idUploadClauses"
+                          text="Upload Clauses"
+                          press=".onUploadButtonPress($event, 'Clauses')"
+                        />
+                      </macros:actions>
+                    </macros:Table>
+                  </VBox>
+                </IconTabFilter>
+              </items>
+            </IconTabBar>
+          </IconTabFilter>
+        </items>
+      </IconTabBar>
+    </content>
+  </Page>
+</mvc:View>

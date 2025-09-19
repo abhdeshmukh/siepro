@@ -1,0 +1,46 @@
+### get all cost centers
+GET http://localhost:4004/odata/v4/admin/CostCenters   
+
+### Test adding a cost center
+POST http://localhost:4004/odata/v4/admin/addCostCenter   
+Content-Type: application/json
+
+{
+  "code": "CostC11",
+  "description": "DescCC11"
+}
+
+### Test updating a cost center
+POST http://localhost:4004/odata/v4/admin/addCostCenter   
+Content-Type: application/json
+
+{
+  "code": "CostC11",
+  "description": "DescCC12"
+}
+
+### Test adding a cost center with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addCostCenter
+Content-Type: application/json
+
+{
+  "code": "CostCenter1000000000",
+  "description": "DescCC11"
+}
+
+### Try adding a cost center with no payload
+POST http://localhost:4004/odata/v4/admin/addCostCenter
+Content-Type: application/json
+
+{
+  
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addCostCenter
+Content-Type: application/json
+
+{
+  "code": "CostCenter 10!",
+  "description": "DescCC11"
+}

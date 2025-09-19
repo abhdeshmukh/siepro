@@ -1,0 +1,46 @@
+### List al PackingCodes
+GET http://localhost:4004/odata/v4/admin/PackingCodes
+
+### Test adding a PackingCode
+POST http://localhost:4004/odata/v4/admin/addPackingCodes
+Content-Type: application/json
+
+{
+  "code": "Packing11",
+  "description": "Packing11"
+}
+
+### Test updating a PackingCode
+POST http://localhost:4004/odata/v4/admin/addPackingCodes
+Content-Type: application/json
+
+{
+  "code": "Packing11",
+  "description": "Packing12"
+}
+
+### Test adding a PackingCode with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addPackingCodes
+Content-Type: application/json
+
+{
+  "code": "Packing1000000000",
+  "description": "Packing1000000000"
+}
+
+### Try adding a PackingCode with no payload
+POST http://localhost:4004/odata/v4/admin/addPackingCodes
+Content-Type: application/json
+
+{
+  
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addPackingCodes   
+Content-Type: application/json
+
+{
+  "code": "Packing 10!",
+  "description": "Packing 10!"
+}

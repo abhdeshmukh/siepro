@@ -1,0 +1,47 @@
+### Get all plants
+GET http://localhost:4004/odata/v4/admin/Plants
+
+### Test adding a plant
+POST http://localhost:4004/odata/v4/admin/addPlants
+Content-Type: application/json
+
+{
+  "code": "Plant11",
+  "isEnableOnBehalf": true
+}
+
+### Test adding an existing plant
+POST http://localhost:4004/odata/v4/admin/addPlants
+Content-Type: application/json
+
+{
+  "code": "Plant1",
+  "isEnableOnBehalf": false
+}
+
+### Test adding Plant with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addPlants
+Content-Type: application/json
+
+{
+  "code": "Plant1000000000",
+  "isEnableOnBehalf": false
+}
+
+### Try adding a plant with no payload
+POST http://localhost:4004/odata/v4/admin/addPlants
+Content-Type: application/json
+
+{
+  "code": "Plant10",
+  "isEnableOnBehalf": ""
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addPlants
+Content-Type: application/json
+
+{
+  "code": "Plant 10!",
+  "isEnableOnBehalf": false
+}

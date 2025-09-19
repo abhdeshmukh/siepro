@@ -1,0 +1,130 @@
+<!doctype html>
+<html>
+  <head>
+    <style type="text/css">
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 13px;
+        color: #000;
+        margin: 0;
+        padding: 20px;
+      }
+
+      p {
+        margin: 10px 0;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        font-size: 12px;
+      }
+
+      th,
+      td {
+        border: 1px solid #999;
+        padding: 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        background-color: #e6f0ff;
+        font-weight: bold;
+      }
+
+      a {
+        color: #0066cc;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .footer {
+        margin-top: 40px;
+        font-style: italic;
+      }
+
+      .section {
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <p>Dear {{data.buyer_name}},</p>
+
+    <p>
+      You have received a response for your Request for Quotation from the
+      vendor <strong>{{data.vendor_name}}</strong>.
+    </p>
+
+    <p>
+      <strong>RFQ Template Name:</strong> {{data.template_name}}<br />
+      <strong>Deadline:</strong> {{data.deadline}}
+    </p>
+
+    <div class="section">
+      <table>
+        <thead>
+          <tr>
+            <th>Material/Service Code</th>
+            <th>Material Group</th>
+            <th>Description</th>
+            <th>UOM</th>
+            <th>Quantity</th>
+            <th>Quoted Price</th>
+            <th>Tax</th>
+            <th>Lead Time</th>
+            <th>Delivery Date</th>
+            <th>Package Charge In</th>
+            <th>Package Charge</th>
+            <th>Freight Charge In</th>
+            <th>Freight Charge</th>
+            <th>Tax Applicable</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each data.material}}
+          <tr>
+            <td>{{this.material_code}}</td>
+            <td>{{this.matl_group}}</td>
+            <td>{{this.item_desc}}</td>
+            <td>{{this.uom}}</td>
+            <td>{{this.quantity}}</td>
+            <td>{{this.quoted_price}}</td>
+            <td>{{this.tax}}</td>
+            <td>{{this.lead_time}}</td>
+            <td>{{this.delivery_date}}</td>
+            <td>{{this.package_charge_type}}</td>
+            <td>{{this.package_charge}}</td>
+            <td>{{this.freight_charge_type}}</td>
+            <td>{{this.freight_charges}}</td>
+            <td>{{this.vendor_tax_applicable}}</td>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <p>
+        Application link:
+        <a href="{{data.application_link}}" target="_blank"
+          >Click here to view the RFQ</a
+        >
+      </p>
+    </div>
+
+    <div class="footer">
+      <p>
+        Kind regards,<br />
+        Siemens India<br />
+        Procurement Services
+      </p>
+    </div>
+  </body>
+</html>

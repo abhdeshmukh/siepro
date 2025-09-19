@@ -1,0 +1,3 @@
+
+###List all QES
+GET http://localhost:4004/odata/v4/qes/QesDetails(QesNumber='1',IsActiveEntity=true)?$expand=toQesVendorDetails($expand=toVendorAdditionalDetails,toVendorOtherDetails),toNegotationDetails

@@ -1,0 +1,4 @@
+ID,PostalCode,State,DeliveryAddressName,DeliveryAddressName1,StreetOrHouseNo,District,City,Country,Region,DeliveryAddressTitle,toUserInfo_GID,toUserInfo_IsActive,createdAt,createdBy,modifiedAt,modifiedBy
+ADDR001,10115,Berlin,Siemens Ltd,Company HQ,Street 12,Mitte,Berlin,DE,BE,003,G123456,true,2024-11-12T10:00:00Z,admin,2025-04-01T12:30:00Z,admin
+ADDR002,20095,Hamburg,Jane Finance,Company Branch,Street 99,Altstadt,Hamburg,DE,HH,Ms. Jane,G654321,true,2024-11-13T11:00:00Z,admin,2025-04-02T13:45:00Z,admin
+ADDR003,70173,Baden-Württemberg,Tom IT,IT Center,Hauptstraße 5,Stuttgart,Stuttgart,DE,BW,Mr. Tom,G111222,false,2024-11-14T09:15:00Z,admin,2025-04-03T14:10:00Z,admin

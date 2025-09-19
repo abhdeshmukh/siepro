@@ -1,0 +1,257 @@
+<mvc:View
+  xmlns="sap.m"
+  xmlns:cards="sap.f.cards"
+  xmlns:core="sap.ui.core"
+  xmlns:f="sap.f"
+  xmlns:l="sap.ui.layout"
+  xmlns:mvc="sap.ui.core.mvc"
+  controllerName="comparerfq.controller.Comparison"
+  height="100%"
+>
+    <f:DynamicPage id="_IDGenDynamicPage1" class="sapUiComparisonContainer">
+        <f:title>
+            <f:DynamicPageTitle
+        id="dynamic-page"
+        stateChange="onStateChange"
+        backgroundDesign="Transparent"
+      >
+                <f:heading>
+                    <Title id="_IDGenTitle1" text="{i18n>compareQuotations}" />
+                </f:heading>
+                <f:snappedContent>
+                    <Carousel
+            height="auto"
+            class="sapUiSmallMarginBottom"
+            id="carousel-snapped"
+            pageChanged="onPageChanged"
+            pageIndicatorPlacement="Top"
+            showPageIndicator="{= !${settings>/isDesktop} }"
+            pages="{ path: 'products>/Products' }"
+          >
+                        <customLayout>
+                            <CarouselLayout
+                id="_IDGenCarouselLayout"
+                visiblePagesCount="{settings>/pagesCount}"
+              />
+                        </customLayout>
+                        <f:Card id="_IDGenCard" class="sapUiTinyMarginTop">
+                            <f:header>
+                                <cards:Header
+                  id="_IDGenHeader"
+                  title="{products>Supplier}"
+                  subtitle="{products>SupplierName}"
+                />
+                            </f:header>
+                        </f:Card>
+                    </Carousel>
+                </f:snappedContent>
+            </f:DynamicPageTitle>
+        </f:title>
+
+        <f:header>
+            <f:DynamicPageHeader
+        id="_IDGenDynamicPageHeader"
+        backgroundDesign="Transparent"
+      >
+                <Carousel
+          height="auto"
+          class="sapUiSmallMarginBottom"
+          id="carousel-expanded"
+          pageChanged="onPageChanged"
+          pageIndicatorPlacement="Top"
+          showPageIndicator="{= !${settings>/isDesktop} }"
+          pages="{ path: 'products>/Products' }"
+        >
+                    <customLayout>
+                        <CarouselLayout
+              id="_IDGenCarouselLayout1"
+              visiblePagesCount="{settings>/pagesCount}"
+            />
+                    </customLayout>
+
+                    <f:Card id="_IDGenCard1" class="sapUiTinyMarginTop">
+                        <f:header>
+                            <cards:Header
+                id="_IDGenHeader1"
+                title="{products>Supplier}"
+                subtitle="{products>SupplierName}"
+              />
+                        </f:header>
+                        <f:content>
+                            <l:VerticalLayout
+                id="_IDGenVerticalLayout"
+                width="100%"
+              >
+                                <l:BlockLayout id="_IDGenBlockLayout">
+                                    <l:BlockLayoutRow id="_IDGenBlockLayoutRow">
+                                        <l:BlockLayoutCell
+                      id="_IDGenBlockLayoutCell"
+                    >
+                                            <HBox id="_IDGenHBox">
+                                                <Label
+                          id="_IDGenLabel"
+                          text="{i18n>addressId}"
+                        />
+                                            </HBox>
+                                            <HBox
+                        id="_IDGenHBox1"
+                        class="sapUiSmallMarginBottom"
+                      >
+                                                <Text
+                          id="_IDGenText4"
+                          text="{products>AddressID}"
+                        />
+                                            </HBox>
+                                            <HBox id="_IDGenHBox2">
+                                                <Label
+                          id="_IDGenLabel1"
+                          text="{i18n>country}"
+                        />
+                                            </HBox>
+                                            <HBox
+                        id="_IDGenHBox3"
+                        class="sapUiSmallMarginBottom"
+                      >
+                                                <Text
+                          id="_IDGenText5"
+                          text="{products>Country}"
+                        />
+                                            </HBox>
+                                            <HBox id="_IDGenHBox4">
+                                                <Label
+                          id="_IDGenLabel2"
+                          text="{i18n>currencyCode}"
+                        />
+                                            </HBox>
+                                            <HBox
+                        id="_IDGenHBox5"
+                        class="sapUiSmallMarginBottom"
+                      >
+                                                <Text
+                          id="_IDGenText6"
+                          text="{products>DocumentCurrency_code}"
+                        />
+                                            </HBox>
+                                        </l:BlockLayoutCell>
+                                        <l:BlockLayoutCell
+                      id="_IDGenBlockLayoutCell1"
+                    >
+                                            <HBox id="_IDGenHBox6">
+                                                <Label
+                          id="_IDGenLabel3"
+                          text="{i18n>purchasingGroup}"
+                        />
+                                            </HBox>
+                                            <HBox
+                        id="_IDGenHBox7"
+                        class="sapUiSmallMarginBottom"
+                      >
+                                                <Text
+                          id="_IDGenText7"
+                          text="{products>PurchasingGroup}"
+                        />
+                                            </HBox>
+                                            <HBox id="_IDGenHBox8">
+                                                <Label
+                          id="_IDGenLabel4"
+                          text="{i18n>purchasingOrg}"
+                        />
+                                            </HBox>
+                                            <HBox
+                        id="_IDGenHBox9"
+                        class="sapUiSmallMarginBottom"
+                      >
+                                                <Text
+                          id="_IDGenText8"
+                          text="{products>PurchasingOrganization}"
+                        />
+                                            </HBox>
+                                            <HBox id="_IDGenHBox10">
+                                                <Label
+                          id="_IDGenLabel5"
+                          text="{i18n>status}"
+                        />
+                                            </HBox>
+                                            <HBox
+                        id="_IDGenHBox11"
+                        class="sapUiSmallMarginBottom"
+                      >
+                                                <Text
+                          id="_IDGenText9"
+                          text="{products>QtnLifecycleStatus_Text}"
+                        />
+                                            </HBox>
+                                        </l:BlockLayoutCell>
+                                    </l:BlockLayoutRow>
+                                </l:BlockLayout>
+                            </l:VerticalLayout>
+                        </f:content>
+                    </f:Card>
+                </Carousel>
+            </f:DynamicPageHeader>
+        </f:header>
+
+        <f:content>
+            <List
+        id="listItems"
+        backgroundDesign="Transparent"
+        class="sapUiSmallMarginBottom"
+        items="{ path: 'products>/Props' }"
+      >
+                <items>
+                    <CustomListItem
+            id="_IDGenCustomListItem"
+            class="sapUiComparisonContent"
+          >
+                        <Panel
+              id="_IDGenPanel"
+              expandable="true"
+              expanded="false"
+              headerText="{products>key}"
+              height="2.75rem"
+              expand="onPanelExpanded"
+            />
+                        <HBox
+              id="_IDGenHBox12"
+              class="sapUiTinyMarginTop sapUiMediumMarginBottom"
+              alignItems="Start"
+              backgroundDesign="Solid"
+              items="{ path: 'products>values', templateShareable : true }"
+            >
+                            <items>
+                                <VBox
+                  id="_IDGenVBox"
+                  class="sapUiComparisonItem"
+                >
+                                    <layoutData>
+                                        <FlexItemData
+                      id="_IDGenFlexItemData"
+                      growFactor="1"
+                      baseSize="0"
+                    />
+                                    </layoutData>
+                                    <HBox id="_IDGenHBox13">
+                                        <FormattedText
+                      id="_IDGenFormattedText"
+                      htmlText="{products>text}"
+                    />
+                                    </HBox>
+                                    <HBox
+                    id="_IDGenHBox14"
+                    class="sapUiSmallMarginTop"
+                    visible="false"
+                  >
+                                        <Text
+                      id="_IDGenText10"
+                      text="{products>description}"
+                    />
+                                    </HBox>
+                                </VBox>
+                            </items>
+                        </HBox>
+                    </CustomListItem>
+                </items>
+            </List>
+        </f:content>
+    </f:DynamicPage>
+</mvc:View>

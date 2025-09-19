@@ -1,0 +1,46 @@
+### list all payment terms
+GET http://localhost:4004/odata/v4/admin/PaymentTerms
+
+### Test adding a payment term
+POST http://localhost:4004/odata/v4/admin/addPaymentTerms
+Content-Type: application/json
+
+{
+  "code": "Payment11",
+  "description": "Payment11"
+}
+
+### Test updating a payment term
+POST http://localhost:4004/odata/v4/admin/addPaymentTerms
+Content-Type: application/json
+
+{
+  "code": "Payment11",
+  "description": "Payment12"
+}
+
+### Test adding a payment term with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addPaymentTerms
+Content-Type: application/json
+
+{
+  "code": "Payment1000000000",
+  "description": "Payment1000000000"
+}
+
+### Try adding a payment term with no payload
+POST http://localhost:4004/odata/v4/admin/addPaymentTerms
+Content-Type: application/json
+
+{
+  
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addPaymentTerms
+Content-Type: application/json
+
+{
+  "code": "Payment 10!",
+  "description": "Payment 10!"
+}

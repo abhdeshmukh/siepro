@@ -1,0 +1,46 @@
+###List all GLAccounts
+GET http://localhost:4004/odata/v4/admin/GLAccounts
+
+### Test adding a GLAccount
+POST http://localhost:4004/odata/v4/admin/addGLAccounts
+Content-Type: application/json
+
+{
+  "code": "GLA11",
+  "description": "GLAccount11"
+}
+
+### Test updating a GLAccount
+POST http://localhost:4004/odata/v4/admin/addGLAccounts
+Content-Type: application/json
+
+{
+  "code": "GLA11",
+  "description": "GLAccount10"
+}
+
+### Test adding a GLAccount with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addGLAccounts 
+Content-Type: application/json
+
+{
+  "code": "GLAccount1000000000",
+  "description": "GLAccount1000000000"
+}
+
+### Try adding a GLAccount with no payload
+POST http://localhost:4004/odata/v4/admin/addGLAccounts
+Content-Type: application/json
+
+{
+  
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addGLAccounts
+Content-Type: application/json
+
+{
+  "code": "GLAccount 10!",
+  "description": "GLAccount 10!"
+}

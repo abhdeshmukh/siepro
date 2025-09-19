@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+      }
+      th {
+        background-color: #f2f2f2;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Dear {{Buyer}},</p>
+
+    <p>You have received Order Acknowledgement from vendor {{Supplier}}.</p>
+
+    <p>PO No: #{{PoId}}</p>
+
+    <table>
+      <tr>
+        <th>Indicator</th>
+        <th>Material</th>
+        <th>HSN/SAC</th>
+        <th>Confirmed Delivery Date</th>
+        <th>Confirmed Quantity</th>
+        <th>Price</th>
+        <th>Unit of Measure</th>
+        <th>Currency</th>
+      </tr>
+
+      <tr>
+        <td>{{Indicator}}</td>
+        <td>{{Material}}</td>
+        <td>{{HSNSAC}}</td>
+        <td>{{ConfirmedDeliDate}}</td>
+        <td>{{ConfirmedQuantity}}</td>
+        <td>{{Price}}</td>
+        <td>{{UnitOfMeasure}}</td>
+        <td>{{Currency}}</td>
+      </tr>
+    </table>
+
+    <p>Application link: <a href="#">Click here</a>.</p>
+
+    <p>
+      Kind regards,<br />
+      Siemens India Procurement Services
+    </p>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+ID,PrNumber,PrItem,PrDate,PurchasingOrganization,PurchasingGroup,Recipient,RegisteredEmail1,RegisteredEmail2,BillTo,Status,SecondaryBuyerId,TotalCost,TotalEffectiveCost,ForwardedBy,ForwardedByEmail,EccnNumber,Remarks,CompanyCode_CompanyCode
+1,1,Item Example,2025-01-01,PO1,PG1,Recipient1,test@email.com,test@email.com,BillToTest,APPROVED,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC01
+2,2,Item Example,2025-01-01,PO1,PG1,Recipient3,test@email.com,test@email.com,BillToTest,DRAFT,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC02
+3,3,Item Example,2025-01-01,PO1,PG2,Recipient1,test@email.com,test@email.com,BillToTest,REJECTED,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC03
+4,4,Item Example,2025-01-01,PO1,PG2,Recipient4,test@email.com,test@email.com,BillToTest,DRAFT,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC04
+5,5,Item Example,2025-01-01,PO2,PG4,Recipient2,test@email.com,test@email.com,BillToTest,REJECTED,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC05
+6,6,Item Example,2025-01-01,PO2,PG4,Recipient4,test@email.com,test@email.com,BillToTest,SUBMITTED FOR REVIEW,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC06
+7,7,Item Example,2025-01-01,PO2,PG4,Recipient1,test@email.com,test@email.com,BillToTest,REJECTED,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC03
+8,8,Item Example,2025-01-01,PO2,PG3,Recipient3,test@email.com,test@email.com,BillToTest,SUBMITTED FOR REVIEW,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC05
+9,9,Item Example,2025-01-01,PO3,PG3,Recipient2,test@email.com,test@email.com,BillToTest,APPROVED,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC02
+0,0,Item Example,2025-01-01,PO3,PG3,Recipient1,test@email.com,test@email.com,BillToTest,DRAFT,1,100,120,FwdTest,Fwd@email.com,123,Test Remark,CC06

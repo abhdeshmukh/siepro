@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+      }
+      th {
+        background-color: #f2f2f2;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Hi {{name}},</p>
+
+    <p>
+      Please provide us the Delivery confirmation for {{PoId}}. We are still
+      awaiting a response.
+    </p>
+
+    <p>Application link: <a href="#">Click here</a>.</p>
+
+    <table>
+      <tr>
+        <th>PO Number</th>
+        <th>PO Item Number</th>
+        <th>Delivery Date</th>
+        <th>Quantity</th>
+        <th>Value</th>
+        <th>Currency</th>
+      </tr>
+      <tr>
+        <td>{{DocumentID}}</td>
+        <td>{{POItemNumber}}</td>
+        <td>{{DeliveryDate}}</td>
+        <td>{{Quantity}}</td>
+        <td>{{Price}}</td>
+        <td>{{Currency}}</td>
+      </tr>
+    </table>
+
+    <p>
+      Kind regards,<br />
+      Siemens India Procurement Services
+    </p>
+  </body>
+</html>

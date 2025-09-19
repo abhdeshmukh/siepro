@@ -1,0 +1,235 @@
+### Esn Data Import
+POST http://localhost:4004/odata/v4/admin/EsnMaster
+Content-Type: application/json
+
+      {
+                "esn": "esn1",
+                "label": "Esn testing",
+                "synonyms": "esn"
+            }
+   
+
+###List all ESN
+GET http://localhost:4004/odata/v4/admin/EsnMaster
+
+### Get all divisions
+GET http://localhost:4004/odata/v4/admin/PurchaseOrganizations
+
+### Test adding a division with action
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "PO130",
+  "threshold": 40000
+}
+
+### Test adding a division that already exists with action, expected to update thresholds
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "PO130",
+  "threshold": 10000
+}
+
+### Test adding a division with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "Division110",
+  "threshold": 10000
+}
+
+### Trigger threshold error
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "Div10",
+  "threshold": -10000
+}
+
+### Trigger name error for not being alphanumeric
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "Div 10!",
+  "threshold": 10000
+}
+
+### Trigger no payload error
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name":"Div1"
+}
+
+### Test adding a plant
+POST http://localhost:4004/odata/v4/admin/addPlants
+Content-Type: application/json
+
+{
+  "code": "Plant1",
+  "isEnableOnBehalf": true
+}
+
+### Test adding an existing plant
+POST http://localhost:4004/odata/v4/admin/addPlants
+Content-Type: application/json
+
+{
+  "code": "Plant1",
+  "isEnableOnBehalf": false
+}
+
+### Test adding a company code
+POST http://localhost:4004/odata/v4/admin/addCompany
+Content-Type: application/json
+
+{
+  "code": "Comp1"
+}
+
+### Test adding an existing company code
+POST http://localhost:4004/odata/v4/admin/addCompany
+Content-Type: application/json
+
+{
+  "code": "Comp1"
+}
+
+### Test adding an ESN
+POST http://localhost:4004/odata/v4/admin/addESN
+Content-Type: application/json
+
+{
+  "esn": "ESN1",
+  "label": "ESN Label",
+  "synonyms": "ESN Synonym"
+}
+
+### Test adding an existing ESN
+POST http://localhost:4004/odata/v4/admin/addESN
+Content-Type: application/json
+
+{
+  "esn": "ESN1",
+  "label": "Updated ESN Label",
+  "synonyms": "Updated ESN Synonym"
+}
+
+### Test adding a GL account
+POST http://localhost:4004/odata/v4/admin/addGLAccounts
+Content-Type: application/json
+
+{
+  "code": "GL1",
+  "description": "GL Account Description"
+}
+
+### Test adding an existing GL account
+POST http://localhost:4004/odata/v4/admin/addGLAccounts
+Content-Type: application/json
+
+{
+  "code": "GL1",
+  "description": "Updated GL Account Description"
+}
+
+### Test adding a cost center
+POST http://localhost:4004/odata/v4/admin/addCostCenter
+Content-Type: application/json
+
+{
+  "code": "CC1",
+  "description": "Cost Center Description"
+}
+
+### Test adding an existing cost center
+POST http://localhost:4004/odata/v4/admin/addCostCenter
+Content-Type: application/json
+
+{
+  "code": "CC1",
+  "description": "Updated Cost Center Description"
+}
+
+### Test adding a partner code
+POST http://localhost:4004/odata/v4/admin/addPartnerCodes
+Content-Type: application/json
+
+{
+  "code": "PC1",
+  "description": "Partner Code Description"
+}
+
+### Test adding an existing partner code
+POST http://localhost:4004/odata/v4/admin/addPartnerCodes
+Content-Type: application/json
+
+{
+  "code": "PC1",
+  "description": "Updated Partner Code Description"
+}
+
+### Test adding a packing code
+POST http://localhost:4004/odata/v4/admin/addPackingCodes
+Content-Type: application/json
+
+{
+  "code": "PK1",
+  "description": "Packing Code Description"
+}
+
+### Test adding an existing packing code
+POST http://localhost:4004/odata/v4/admin/addPackingCodes
+Content-Type: application/json
+
+{
+  "code": "PK1",
+  "description": "Updated Packing Code Description"
+}
+
+### Test adding a payment term
+POST http://localhost:4004/odata/v4/admin/addPaymentTerms
+Content-Type: application/json
+
+{
+  "code": "PT1",
+  "description": "Payment Term Description"
+}
+
+### Test adding an existing payment term
+POST http://localhost:4004/odata/v4/admin/addPaymentTerms
+Content-Type: application/json
+
+{
+  "code": "PT1",
+  "description": "Updated Payment Term Description"
+}
+
+### Test adding an existing payment term
+GET http://localhost:44271/odata/v4/rfq/RfqRequest(ID='10001',IsActiveEntity=true)/toSupplierQuotation
+####### 
+GET http://localhost:4004/odata/v4/purchase-request/PurchaseRequestDetails(ID='1',IsActiveEntity=false)
+####
+GET http://localhost:4004/odata/v4/purchase-request/LineItemWisePurchaseRequest
+
+###
+
+POST http://localhost:4004/odata/v4/rfq/createSupplierQuotation
+Content-Type: application/json
+
+{
+  "RequestForQuotation_ID":"1"
+}
+
+##############
+GET http://localhost:4004/odata/v4/rfq/RfqRequest(ID=123e4567-e89b-12d3-a456-426614174000,IsActiveEntity=true)/toRFQItem
+##############
+GET http://localhost:4004/odata/v4/rfq/SupplierQuotation
+

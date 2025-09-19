@@ -1,0 +1,256 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "managequotation",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:lrop",
+      "version": "1.17.4",
+      "toolsId": "b6f9570c-8363-4c5f-9696-22bceb92d622"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/rfq/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "supplierQuotation-manage": {
+          "semanticObject": "SupplierQuotation",
+          "action": "create",
+          "title": "{{supplierQuotation-manage.flpTitle}}",
+          "subTitle": "{{supplierQuotation-manage.flpSubtitle}}",
+          "signature": {
+            "parameters": {
+              "RequestForQuotation_ID": {
+                "required": false
+              }
+            },
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.135.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.fe.templates": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "managequotation.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "@i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "uri": "i18n/i18n.properties"
+      }
+    },
+    "resources": {
+      "css": []
+    },
+    "routing": {
+      "config": {},
+      "routes": [
+        {
+          "pattern": ":?query:",
+          "name": "SupplierQuotationList",
+          "target": "SupplierQuotationList"
+        },
+        {
+          "pattern": "SupplierQuotation-create",
+          "name": "SupplierQuotationCreate",
+          "target": "SupplierQuotationObjectPage"
+        },
+        {
+          "pattern": "SupplierQuotation({key}):?query:",
+          "name": "SupplierQuotationObjectPage",
+          "target": "SupplierQuotationObjectPage"
+        },
+        {
+          "name": "SupplierQuotation_toQuotationItemObjectPage",
+          "pattern": "SupplierQuotation({key})/toQuotationItem({toQuotationItemKey}):?query:",
+          "target": "SupplierQuotation_toQuotationItemObjectPage"
+        }
+      ],
+      "targets": {
+        "SupplierQuotationList": {
+          "type": "Component",
+          "id": "SupplierQuotationList",
+          "name": "sap.fe.templates.ListReport",
+          "options": {
+            "settings": {
+              "contextPath": "/SupplierQuotation",
+              "variantManagement": "Page",
+              "navigation": {
+                "SupplierQuotation": {
+                  "detail": {
+                    "route": "SupplierQuotationObjectPage"
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "GridTable"
+                  },
+                  "actions": {
+                    "Submit": {
+                      "press": "managequotation.ext.controller.Button.onSubmit",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "{i18n>submit}"
+                    },
+                    "Award": {
+                      "press": "managequotation.ext.controller.Button.onAward",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "{i18n>award}",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "Submit"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "SupplierQuotationObjectPage": {
+          "type": "Component",
+          "id": "SupplierQuotationObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "allowDeepLinking": true,
+              "initialLoadBehavior": "create",
+              "editableHeaderContent": false,
+              "contextPath": "/SupplierQuotation",
+              "content": {
+                "body": {
+                  "sections": {
+                    "Attachments": {
+                      "template": "managequotation.ext.fragment.Attachments",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "Notes1"
+                      },
+                      "title": "Attachments"
+                    }
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "toQuotationItem/@com.sap.vocabularies.UI.v1.LineItem#Items1": {
+                  "tableSettings": {
+                    "type": "GridTable"
+                  }
+                },
+                "toQuotationItem/@com.sap.vocabularies.UI.v1.LineItem#Notes1": {
+                  "tableSettings": {
+                    "type": "GridTable"
+                  }
+                },
+                "toQuotationNotes/@com.sap.vocabularies.UI.v1.LineItem#Notes": {
+                  "tableSettings": {
+                    "type": "GridTable"
+                  }
+                }
+              },
+              "navigation": {
+                "toQuotationItem": {
+                  "detail": {
+                    "route": "SupplierQuotation_toQuotationItemObjectPage"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "SupplierQuotation_toQuotationItemObjectPage": {
+          "type": "Component",
+          "id": "SupplierQuotation_toQuotationItemObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "navigation": {},
+              "contextPath": "/SupplierQuotation/toQuotationItem",
+              "sectionLayout": "Tabs",
+              "editableHeaderContent": false,
+              "content": {
+                "header": {
+                  "visible": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "extends": {
+      "extensions": {
+        "sap.ui.controllerExtensions": {}
+      }
+    }
+  },
+  "sap.fiori": {
+    "registrationIds": [],
+    "archeType": "transactional"
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "sieproapps"
+  }
+}

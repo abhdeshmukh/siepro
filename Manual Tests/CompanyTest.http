@@ -1,0 +1,44 @@
+### Get all companies
+GET http://localhost:4004/odata/v4/admin/CompanyCodes
+
+### Test adding a company
+
+POST http://localhost:4004/odata/v4/admin/addCompany    
+Content-Type: application/json
+
+{
+  "code": "Company11"
+}
+
+### Test Updating a existing company
+
+POST http://localhost:4004/odata/v4/admin/addCompany    
+Content-Type: application/json
+
+{
+  "code": "Company11"
+}
+
+### Test adding a company with name with more characters than allowed   
+POST http://localhost:4004/odata/v4/admin/addCompany
+Content-Type: application/json
+
+{
+  "code": "Company1000000000"
+}
+
+### Try adding a company with no payload
+POST http://localhost:4004/odata/v4/admin/addCompany
+Content-Type: application/json
+
+{
+  
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addCompany
+Content-Type: application/json
+
+{
+  "code": "Company 10!"
+}

@@ -1,0 +1,4 @@
+ID,Supplier,Address,Country,Email,name,PurchaseOrganization,PhoneNumber,MobileNumber,RFQItem,toBidder_ID,BidderResponseStatus
+b001e001-1111-aaaa-0001-abcdef123456,SUP001,"123 Main Street","Germany","supplier1@example.com","ABC Supplies GmbH","PO1","+49-89-123456","+49-170-1234567",RFQ1,123e4567-e89b-12d3-a456-426614174000,Declined - Declined to participate
+b002e002-2222-bbbb-0002-abcdef123457,SUP002,"456 Elm Avenue","France","supplier2@example.com","DEF Fournitures SARL","PO2","+33-1-23456789","+33-6-12345678",RFQ1,123e4567-e89b-12d3-a456-426614174001,Sent-RFQ Quotation sent
+b003e003-3333-cccc-0003-abcdef123458,SUP003,"789 Maple Blvd","Italy","supplier3@example.com","GHI Forniture SpA","PO3","+39-06-9876543","+39-320-9876543",RFQ1,123e4567-e89b-12d3-a456-426614174001,Sent-RFQ Quotation sent

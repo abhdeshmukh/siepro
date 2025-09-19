@@ -1,0 +1,51 @@
+###List all ESN
+GET http://localhost:4004/odata/v4/admin/EsnData
+
+### Test adding a ESN
+POST http://localhost:4004/odata/v4/admin/addESN
+Content-Type: application/json
+
+{
+  "code" :  "ESN11",
+  "label": "ESN11",
+  "synonyms": "ESN11"
+}
+
+### Test Updating a ESN
+POST http://localhost:4004/odata/v4/admin/addESN
+Content-Type: application/json
+
+{
+  "code" :  "ESN11",
+  "label": "ESN12",
+  "synonyms": "ESN1111"
+}
+
+### Test adding a A ESN  with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addESN   
+Content-Type: application/json
+
+{
+  "esn": "ESN1000000000",
+  "label": "ESN1000000000",
+  "synonyms": "ESN1000000000"
+}
+
+
+### Try adding a ESN with no payload
+POST http://localhost:4004/odata/v4/admin/addESN
+Content-Type: application/json
+
+{
+  
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addESN    
+Content-Type: application/json
+
+{
+  "esn": "ESN 10!",
+  "label": "ESN 10!",
+  "synonyms": "ESN 10!"
+}

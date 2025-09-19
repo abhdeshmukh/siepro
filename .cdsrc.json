@@ -1,0 +1,35 @@
+{
+  "requires": {
+    "db": {
+      "[hybrid]": {
+        "kind": "hana"
+      },
+      "[production]": {
+        "kind": "hana"
+      }
+    },
+    "auth": {
+      "[development]": {
+        "strategy": "mock",
+        "users": {
+          "john": {
+            "roles": ["SIE_PRO_APP_USER"]
+          },
+          "testing": {
+            "roles": ["SIE_PRO_APP_USER"]
+          }
+        }
+      }
+    },
+    "xsuaa-api": {
+      "kind": "rest",
+      "credentials": {
+        "destination": "siepro-xsuaa-api",
+        "forwardAuthToken": true
+      }
+    }
+  },
+  "uaa": {
+    "kind": "xsuaa"
+  }
+}

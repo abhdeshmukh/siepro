@@ -1,0 +1,4 @@
+.customErrorToast .sapMMessageToast {
+  background-color: #f44336; /* Red color for error */
+  color: white; /* White text */
+}

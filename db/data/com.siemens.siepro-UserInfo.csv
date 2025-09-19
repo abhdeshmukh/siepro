@@ -1,0 +1,3 @@
+GID,IsActive,ID,Department,MobileNumber,Location,EmailAddress,Domain,toBuyerAdditionalInfo_DirectOrIndirect,toBuyerAdditionalInfo_ThresholdFrom,toBuyerAdditionalInfo_ThresholdTo,toBuyerAdditionalInfo_ProductCategory,toBuyerAdditionalInfo_Commodity,ExcelFileUploadFields_BusinessRoles,ExcelFileUploadFields_Plants,ExcelFileUploadFields_CompanyCodes,ExcelFileUploadFields_PurchaseOrganizations,ExcelFileUploadFields_EsnData
+12345,true,john,,,,test@email.com,,,,,,,,,,,,
+1235,true,notjohn,,,,,,,,,,,,,,,,

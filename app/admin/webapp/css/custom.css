@@ -1,0 +1,53 @@
+/* Logo styling */
+.customLogo {
+  width: 60px;
+  /* Adjust logo size */
+  height: auto;
+  /* Maintain aspect ratio */
+}
+
+/* Centering the title box in the header */
+.titleBox {
+  display: flex;
+  justify-content: center;
+  /* Center content horizontally */
+  align-items: center;
+  /* Align content vertically */
+  text-align: center;
+  gap: 5px;
+  /* Space between "SiePro" and "Siemens Procurement" */
+  width: 92%;
+  /* Ensure it takes the full width for proper centering */
+}
+
+/* "SiePro" title styling */
+.mainTitle {
+  font-size: 1.25rem;
+  /* Bigger font size for "SiePro" */
+  font-weight: bold;
+  /* Bold text */
+  color: #008577;
+  /* Siemens green */
+}
+
+/* "Siemens Procurement" subtitle styling */
+.subTitle {
+  font-size: 1rem;
+  /* Slightly smaller font size */
+  font-weight: normal;
+  /* Normal text weight */
+  color: #666;
+  /* Lighter text color */
+}
+
+/* Ensure Bar content alignment is consistent */
+.sapMBar .sapMBarMiddle {
+  display: flex;
+  justify-content: center;
+  /* Center the content of the Bar */
+  align-items: center;
+  /* Vertically align items */
+  height: 40px;
+  /* Standard header height */
+  box-sizing: border-box;
+}

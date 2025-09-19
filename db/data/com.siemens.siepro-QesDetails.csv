@@ -1,0 +1,11 @@
+QesNumber,WorkflowName,QesStatus,QesFor,QesType,PlannedDateOfPurchaseOrderRelease,NatureOfQes,NatureOfService
+fda1ef24-bd3e-46ef-8b3c-2bb038f8b93e,Test1,Complete,Factory,New,,Material,
+489fab1f-835b-4f5a-b34d-4c5915b83590,Test2,Complete,Factory,New,,Service,A-Contractor
+b1105c40-d0bf-4e1d-9e7c-336956f424a4,Test3,Complete,Project,New,,Material,
+2a90bef4-d4c1-451f-a7f5-46a80b103da7,Test4,Updated,Factory,New,,Service,A-Contractor
+becc30ea-3783-4f20-aa00-6c51c72dfb1d,Test5,Cancelled,Project,New,,Material,
+fda1ef24-bd3e-46ef-8b3c-2bb038f8b931,Test1,Complete,Project,New,,Material,
+489fab1f-835b-4f5a-b34d-4c5915b83591,Test2,Complete,Project,New,,Service,B-Service Partner
+b1105c40-d0bf-4e1d-9e7c-336956f424a1,Test3,Complete,Factory,New,,Material,
+2a90bef4-d4c1-451f-a7f5-46a80b103da1,Test4,Updated,Factory,New,,MaterialandServices,B-Service Partner
+becc30ea-3783-4f20-aa00-6c51c72dfb11,Test5,Cancelled,IndirectMaterials,New,,Material,

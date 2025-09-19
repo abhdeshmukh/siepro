@@ -1,0 +1,46 @@
+### List all PartnerCodes
+GET http://localhost:4004/odata/v4/admin/PartnerCodes   
+
+### Test adding a PartnerCode
+POST http://localhost:4004/odata/v4/admin/addPartnerCodes   
+Content-Type: application/json
+
+{
+  "code": "Partner11",
+  "description": "Partner11"
+}
+
+### Test updating a PartnerCode
+POST http://localhost:4004/odata/v4/admin/addPartnerCodes   
+Content-Type: application/json
+
+{
+  "code": "Partner11",
+  "description": "Partner12"
+}
+
+### test adding a PartnerCode with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addPartnerCodes
+Content-Type: application/json
+
+{
+  "code": "Partner1000000000",
+  "description": "Partner1000000000"
+}
+
+### Try adding a PartnerCode with no payload
+POST http://localhost:4004/odata/v4/admin/addPartnerCodes
+Content-Type: application/json
+
+{
+  
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addPartnerCodes
+Content-Type: application/json
+
+{
+  "code": "Partner 10!",
+  "description": "Partner 10!"
+}

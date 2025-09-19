@@ -1,0 +1,18 @@
+{
+  "configurations": [
+    {
+      "command": "npm start",
+      "name": "Run npm start",
+      "request": "launch",
+      "type": "node-terminal"
+    },
+    {
+      "command": "npm run hybrid",
+      "name": "Hybrid Testing",
+      "request": "launch",
+      "type": "node-terminal"
+    }
+  ],
+  "compounds": [],
+  "version": "0.2.0"
+}

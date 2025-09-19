@@ -1,0 +1,7 @@
+{
+  "SAP HANA Database Explorer.ShowXsAdvancedConnections": true,
+  "eslint.validate": ["cds", "csn", "csv", "csv (semicolon)", "tsv", "tab"],
+  "editor.formatOnSave": true,
+  "SAP HANA Database Explorer.Objects Definition For SQL Generation Retention Time": 7,
+  "SAP HANA Database Explorer.Use Objects Definition For SQL Generation": false
+}

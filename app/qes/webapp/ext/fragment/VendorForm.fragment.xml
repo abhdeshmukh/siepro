@@ -1,0 +1,26 @@
+<core:FragmentDefinition
+  xmlns:core="sap.ui.core"
+  xmlns="sap.m"
+  xmlns:macros="sap.fe.macros"
+>
+    <VBox>
+        <macros:Table
+      id="Table"
+      metaPath="toQesVendorDetails/@com.sap.vocabularies.UI.v1.LineItem#tableMacro"
+      header="{i18n>vendorDetails}"
+      type="GridTable"
+    />
+        <macros:Table
+      id="Table1"
+      metaPath="toQesVendorDetails/@com.sap.vocabularies.UI.v1.LineItem#tableMacro3"
+      header="{i18n>additionalDetails}"
+      type="GridTable"
+    />
+        <macros:Table
+      id="Table2"
+      metaPath="toQesVendorDetails/@com.sap.vocabularies.UI.v1.LineItem#tableMacro4"
+      header="{i18n>otherDetails}"
+      type="GridTable"
+    />
+    </VBox>
+</core:FragmentDefinition>

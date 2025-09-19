@@ -1,0 +1,6 @@
+PaymentTermskey,DayLimit,Description,paymentTermExplanation,CashDiscount1Days,CashDiscount1Percent,CashDiscount2Days,CashDiscount2Percent,NetPaymentDays
+PT01,30,Net 30 days,Payment due in 30 days,10,2.00,20,1.00,30
+PT02,60,Net 60 days,Payment due in 60 days,15,1.50,30,1.00,60
+PT03,45,Net 45 days,Payment due in 45 days,10,2.00,25,1.50,45
+PT04,15,Fast payment,Payment due in 15 days,5,3.00,10,2.00,15
+PT05,90,Extended terms,Long-term credit,30,1.00,60,0.50,90

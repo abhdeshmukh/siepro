@@ -1,0 +1,297 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "purchaserequest",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:lrop",
+      "version": "1.17.3",
+      "toolsId": "f449b040-d5a8-492c-b90f-41e00b2c3c9c"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/purchase-request/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "purchaserequest-inbound": {
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          },
+          "semanticObject": "purchaserequest",
+          "action": "manage",
+          "title": "{{appTitle}}",
+          "icon": "sap-icon://cart"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "dependencies": {
+      "minUI5Version": "1.134.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.fe.templates": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "purchaserequest.i18n.i18n"
+        }
+      },
+      "backendModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "settings": {
+          "data": {
+            "isOnBehalfSelected": false
+          }
+        }
+      },
+      "mockModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/mockData.json",
+        "settings": {
+          "defaultBindingMode": "TwoWay"
+        }
+      },
+      "mockModel2": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/reportingManager.json",
+        "settings": {
+          "defaultBindingMode": "TwoWay"
+        }
+      },
+      "materialMaster": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/materialMaster.json",
+        "settings": {
+          "defaultBindingMode": "TwoWay"
+        }
+      },
+      "accountDetails": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/accountDetails.json",
+        "settings": {
+          "defaultBindingMode": "TwoWay"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "@i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "uri": "i18n/i18n.properties"
+      }
+    },
+    "resources": {
+      "css": []
+    },
+    "routing": {
+      "config": {},
+      "routes": [
+        {
+          "pattern": ":?query:",
+          "name": "PurchaseRequestDetailsList",
+          "target": "PurchaseRequestDetailsList"
+        },
+        {
+          "pattern": "PurchaseRequestDetails({key}):?query:",
+          "name": "PurchaseRequestDetailsObjectPage",
+          "target": "PurchaseRequestDetailsObjectPage"
+        },
+        {
+          "name": "PurchaseRequestDetails_toLineItemDetailsObjectPage",
+          "pattern": "PurchaseRequestDetails({key})/toLineItemDetails({toLineItemDetailsKey}):?query:",
+          "target": "PurchaseRequestDetails_toLineItemDetailsObjectPage"
+        }
+      ],
+      "targets": {
+        "PurchaseRequestDetailsList": {
+          "type": "Component",
+          "id": "PurchaseRequestDetailsList",
+          "name": "sap.fe.templates.ListReport",
+          "options": {
+            "settings": {
+              "contextPath": "/PurchaseRequestDetails",
+              "variantManagement": "Page",
+              "navigation": {
+                "PurchaseRequestDetails": {
+                  "detail": {
+                    "route": "PurchaseRequestDetailsObjectPage"
+                  }
+                }
+              },
+              "views": {
+                "paths": [
+                  {
+                    "key": "tab0",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#all"
+                  },
+                  {
+                    "key": "tab1",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#inprogress"
+                  },
+                  {
+                    "key": "tab2",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#indraft"
+                  },
+                  {
+                    "key": "tab3",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#todo"
+                  }
+                ]
+              },
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "GridTable"
+                  },
+                  "actions": {
+                    "Archive": {
+                      "press": "purchaserequest.ext.controller.Contextmenu.onArchive",
+                      "visible": "{= %{/Configuration/isManager} === false}",
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "{i18n>archive}"
+                    },
+                    "TransactionHistory": {
+                      "press": "purchaserequest.ext.controller.Contextmenu.onTransactionHistory",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "{i18n>transactionHistory}"
+                    },
+                    "DataFieldForAction::PurchaseRequestService.delegatePurchaseRequest": {
+                      "enableOnSelect": "single"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "PurchaseRequestDetailsObjectPage": {
+          "type": "Component",
+          "id": "PurchaseRequestDetailsObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "editableHeaderContent": false,
+              "contextPath": "/PurchaseRequestDetails",
+              "navigation": {
+                "toLineItemDetails": {
+                  "detail": {
+                    "route": "PurchaseRequestDetails_toLineItemDetailsObjectPage"
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "toLineItemDetails/@com.sap.vocabularies.UI.v1.LineItem#LineItems": {
+                  "tableSettings": {
+                    "type": "GridTable"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "PurchaseRequestDetails_toLineItemDetailsObjectPage": {
+          "type": "Component",
+          "id": "PurchaseRequestDetails_toLineItemDetailsObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "navigation": {},
+              "contextPath": "/PurchaseRequestDetails/toLineItemDetails",
+              "content": {
+                "header": {
+                  "visible": false
+                },
+                "body": {
+                  "sections": {
+                    "Attachments": {
+                      "template": "purchaserequest.ext.fragment.Attachments",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "VendorDetails"
+                      },
+                      "title": "Attachments"
+                    }
+                  }
+                }
+              },
+              "sectionLayout": "Page",
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.HeaderFacets": {
+                  "facets": {
+                    "AccountDetails": {
+                      "stashed": false
+                    }
+                  }
+                },
+                "attachments/@com.sap.vocabularies.UI.v1.LineItem#Attachments": {
+                  "tableSettings": {
+                    "condensedTableLayout": true,
+                    "type": "GridTable"
+                  }
+                }
+              },
+              "editableHeaderContent": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "sap.fiori": {
+    "registrationIds": [],
+    "archeType": "transactional"
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "sieproapps"
+  }
+}

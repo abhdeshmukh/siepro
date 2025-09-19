@@ -1,0 +1,6 @@
+ID,Supplier,Address,Country,Email,name,PurchaseOrganization,PhoneNumber,MobileNumber,Countrycode
+1,Supplier A,123 Main St,USA,supplierA@example.com,John Doe,PO01,1234567890,9876543210,US
+2,Supplier B,456 Elm St,Germany,supplierB@example.com,Jane Smith,PO02,2345678901,8765432109,DE
+3,Supplier C,789 Oak St,India,supplierC@example.com,Raj Kumar,PO03,3456789012,7654321098,IN
+4,Supplier D,101 Pine St,Canada,supplierD@example.com,Emily Davis,PO04,4567890123,6543210987,CA
+5,Supplier E,202 Maple St,UK,supplierE@example.com,William Brown,PO05,5678901234,5432109876,GB

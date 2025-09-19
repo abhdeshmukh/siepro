@@ -1,0 +1,178 @@
+### Esn Data Import
+POST http://localhost:4004/odata/v4/admin/EsnMaster
+Content-Type: application/json
+
+      {
+                "esn": "esn1",
+                "label": "Esn testing",
+                "synonyms": "esn"
+            }
+   
+
+###List all ESN
+GET http://localhost:4004/odata/v4/admin/DeactiveUsers
+
+###
+GET http://localhost:4004/odata/v4/admin/UserInfo?$expand=toUserPoNotification
+
+####
+
+POST http://localhost:4004/odata/v4/admin/UserInfo(GID='Z004H2KP',IsActive=true,IsActiveEntity=true)/AdminService.activateOrDeActivateUser 
+Content-Type: application/json
+
+{
+
+}
+###
+
+POST http://localhost:4004/odata/v4/admin/UserInfo(GID='101',IsActive=true,IsActiveEntity=true)/editSupplierIFA
+Content-Type: application/json
+
+{"notificationSettingsDetails":{
+  "CompanyCode":"1000",
+  "PurchaseOrganization":"1",
+  "IsEnableDelivery":false,
+  "IsEnableConfirmation":false,
+  "IsEnableConfirmOverDue":false,
+  "IsEnableDeliverOverDue":false,
+  "SendDeliveryFrequency":"Daily",
+  "SendConfirmationFrequency":"Daily",
+  "DeliveryReminderFirst":1,
+  "DeliveryReminderSecond":1,
+  "ConfirmaReminder":1,
+  "ConfirmOverDueReminder":1,
+  "PlantCode":"1"}
+  }
+#############
+
+DELETE http://localhost:4004/odata/v4/admin/UserInfo(GID='Z004H2na',IsActive=true,IsActiveEntity=true)
+
+### Esn Data Import
+GET http://localhost:4004/odata/v4/admin/EsnMaster
+
+### Esn Data Import
+POST http://localhost:4004/odata/v4/admin/UserInfo/refreshData
+Content-Type: application/json
+
+###
+GET http://localhost:4004/odata/v4/admin/UserInfo?$expand=toPlants
+
+###
+GET http://localhost:4004/odata/v4/admin/PurchaseOrganizations
+###
+PATCH http://localhost:4004/odata/v4/admin/UserInfo(GID='101',IsActive=true,IsActiveEntity=true)/toUserPoNotification
+Content-Type: application/json
+
+{
+    "CompanyCode": "1043",
+    "PurchaseOrganization": "csda",
+    "IsEnableDelivery": true,
+    "IsEnableConfirmation": true,
+    "IsEnableConfirmOverDue": true,
+    "IsEnableDeliverOverDue": true,
+    "SendDeliveryFrequency": "1",
+    "SendConfirmationFrequency": "1",
+    "DeliveryReminderFirst": 1,
+    "DeliveryReminderSecond": 1,
+    "ConfirmaReminder": 1,
+    "ConfirmOverDueReminder": 1,
+    "PlantCode": "1001",
+    "GID":"101"
+}
+
+###
+POST http://localhost:4004/odata/v4/admin/UserInfo
+Content-Type: application/json
+
+{ 
+"GID": "Z00",
+"IsActive": false,
+"EmailAddress": "john.doe@email.com",
+"MobileNumber": 1234567890,
+"Location": "New York",
+"Domain": "IT",
+"Department":"Automation",
+"toUserBusinessRoles": [
+    { "BusinessRole": "ADMIN", "GID": "Z004H2KP" },
+    { "BusinessRole": "USER", "GID": "Z004H2KP" }
+  ],
+ "toPlants": [
+    { "Plant": "PL1", "GID": "Z004H2KP" }
+  ],
+"toPurchaseOrgs":[],
+"toCompanies":[],
+"toEsnData":[],
+"toBuyerAdditionalInfo_DirectOrIndirect":"DIRECT",
+"toBuyerAdditionalInfo_Currency_code":"EU"
+}
+
+GET http://localhost:4004/odata/v4/admin/EsnMaster
+
+
+### Get all divisions
+GET http://localhost:4004/odata/v4/admin/PurchaseOrganizations
+
+### Test adding a division with action
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+###
+GET http://localhost:4004/odata/v4/admin/UserInfo?$expand=toPlants
+
+###
+GET http://localhost:4004/odata/v4/admin/PurchaseOrganizations
+
+
+
+
+### Test adding a division that already exists with action, expected to update thresholds
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "PO130",
+  "threshold": 10000
+}
+
+### Test adding a division with name with more characters than allowed
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "Division110",
+  "threshold": 10000
+}
+
+### Trigger threshold error
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "Div10",
+  "threshold": -10000
+}
+
+### Trigger name error for not being alpanumeric
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name": "Div 10!",
+  "threshold": 10000
+}
+
+### Trigger no payload error
+POST http://localhost:4004/odata/v4/admin/addDivision
+Content-Type: application/json
+
+{
+  "name":"Div1"
+}
+
+###
+POST http://localhost:4004/odata/v4/admin/UserInfo(GID='z004h2kZ',IsActive=true,IsActiveEntity=true)/AdminService.editSupplierIFA
+Content-Type: application/json
+
+{
+  "notificationSettingsDetails":{"CompanyCode":"CID"}
+}

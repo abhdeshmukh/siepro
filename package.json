@@ -1,0 +1,104 @@
+{
+  "name": "siepro",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "repository": "<Add your repository here>",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@azure/storage-blob": "^12.27.0",
+    "@cap-js/hana": "^1",
+    "@sap-cloud-sdk/connectivity": "^4.0.2",
+    "@sap-cloud-sdk/core": "^1.54.2",
+    "@sap-cloud-sdk/http-client": "^4.0.1",
+    "@sap-cloud-sdk/mail-client": "^3.24.1-20241205014144.0",
+    "@sap-cloud-sdk/resilience": "^4.0.1",
+    "@sap/cds": "^8.7.1",
+    "@sap/cds-common-content": "^2.1.0",
+    "@sap/xssec": "^4.4.0",
+    "@ui5/cli": "^4.0.13",
+    "express": "^4.21.2",
+    "handlebars": "^4.7.8",
+    "multer": "^1.4.5-lts.2"
+  },
+  "devDependencies": {
+    "@cap-js/cds-typer": "^0.33.0",
+    "@cap-js/cds-types": "^0.9.0",
+    "@cap-js/sqlite": "^1.8.0",
+    "@prettier/plugin-xml": "^3.4.1",
+    "@sap/cds-dk": "^8.7.1",
+    "@sap/cds-lsp": "^8.5.1",
+    "cds-launchpad-plugin": "^2.2.0",
+    "chai": "^4.5.0",
+    "chai-as-promised": "^7.1.2",
+    "chai-subset": "^1.6.0",
+    "dotenv": "^16.5.0",
+    "eslint": "^9.23.0",
+    "husky": "^9.1.7",
+    "jest": "^29.7.0",
+    "mbt": "^1.2.29",
+    "mocha": "^11.1.0",
+    "npm-check-updates": "^17.1.14",
+    "prettier": "^3.5.1",
+    "rimraf": "^5.0.5",
+    "supertest": "^7.0.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "dev_kickstart": "npm i && npm run husky",
+    "hybrid": "npx @cap-js/cds-typer \"*\" --outputDirectory @cds-models && cds watch --profile hybrid",
+    "cds-typer": "npx @cap-js/cds-typer \"*\" --outputDirectory @cds-models",
+    "build": "rimraf resources mta_archives && mbt build --mtar archive",
+    "roles": "cds compile srv/service.cds --to xsuaa > xs-security.json",
+    "build_deploy": "rimraf resources mta_archives && mbt build --mtar archive && cf deploy mta_archives/archive.mtar --retries 1",
+    "node_update": "npm install -g npm-check-updates && ncu -u && npm install",
+    "husky": "husky",
+    "free_4004": "kill -9 $(lsof -i -P -n | grep \":4004 (LISTEN)\" | awk '{print $2}')",
+    "watch-test": "cds watch --open test/webapp/index.html?sap-ui-xx-viewCache=false",
+    "undeploy": "cf undeploy siepro --delete-services --delete-service-keys --delete-service-brokers",
+    "deploy": "cf deploy mta_archives/archive.mtar --retries 1",
+    "test": "jest",
+    "watch-admin": "cds watch --open admin/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-poconfirmation": "cds watch --open poconfirmation/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-qes": "cds watch --open qes/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-rfq": "cds watch --open rfq/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-purchaserequest": "cds watch --open purchaserequest/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-comparerfq": "cds watch --open comparerfq/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-managequotation": "cds watch --open managequotation/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-processpurchaserequest": "cds watch --open processpurchaserequest/webapp/index.html?sap-ui-xx-viewCache=false"
+  },
+  "cds": {
+    "requires": {
+      "messaging": {
+        "kind": "enterprise-messaging"
+      },
+      "connectivity": true,
+      "destinations": true,
+      "html5-repo": true,
+      "application-logging": true,
+      "[production]": {
+        "db": "hana",
+        "auth": "xsuaa"
+      }
+    },
+    "sql": {
+      "native_hana_associations": false
+    },
+    "fiori": {
+      "bypass_draft": true
+    }
+  },
+  "imports": {
+    "#cds-models/*": "./@cds-models/*/index.js"
+  },
+  "sapux": [
+    "app/admin",
+    "app/poconfirmation",
+    "app/qes",
+    "app/rfq",
+    "app/purchaserequest",
+    "app/managequotation",
+    "app/processpurchaserequest",
+    "app/comparerfq"
+  ]
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head>
+    <style type="text/css">
+      body {
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+      }
+
+      #line1 {
+        background-color: rgb(153, 204, 255);
+      }
+
+      #sequence,
+      #name,
+      #status,
+      #fucntion,
+      #gid,
+      #on {
+        padding-right: 30px;
+      }
+
+      #item {
+        width: 200px;
+        padding-right: 80px;
+      }
+
+      th,
+      td {
+        border-bottom: 2px solid black;
+        padding: 4px;
+      }
+
+      table {
+        border-collapse: collapse;
+      }
+
+      #t5,
+      #t4,
+      #t3,
+      #t2,
+      #t1 {
+        width: 100%;
+        border-right: 1px solid black;
+        border-left: 1px solid black;
+      }
+
+      #t1 {
+        border-top: 1px solid black;
+      }
+
+      p {
+        margin: 0px;
+        padding: 0px;
+        font-size: 13px;
+      }
+
+      /* #headers {text-align: left;}
+            #line1 {text-align: left;} */
+    </style>
+  </head>
+
+  <body>
+    <br />
+    <p>Dear {{data.buyer}},<br /><br /></p>
+    <p>
+      You have received the quotation decline notification from
+      <b>{{data.vendor}}</b>.
+    </p>
+    <p>RFQ Template name: {{data.template_name}}</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Material/Service Code</th>
+          <th>Material group</th>
+          <th>Description</th>
+          <th>Quantity</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for item in data.material %}
+        <tr>
+          <td>{{ item.material_code }}</td>
+          <td>{{ item.material_group }}</td>
+          <td>{{ item.Description }}</td>
+          <td>{{ item.quantity }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p>
+      <br />
+      Application link: <a href="{{data.application_link}}">Click here.</a>
+    </p>
+    <br />
+    <br />
+    <p>
+      <b><i>Kind regards</i></b
+      >,<br />
+      Siemens India<br />
+      Procurement Services<br />
+    </p>
+  </body>
+</html>

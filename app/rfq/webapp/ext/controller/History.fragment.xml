@@ -1,0 +1,52 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:smartTable="sap.ui.comp.smarttable"
+  xmlns:smartFilterBar="sap.ui.comp.smartfilterbar"
+  xmlns:table="sap.ui.table"
+  core:require="{ handler: 'rfq/ext/controller/History' }"
+>
+
+    <Dialog
+    id="historyDialog"
+    title="RFQ History"
+    draggable="true"
+    resizable="true"
+    contentHeight="60%"
+    contentWidth="70%"
+  >
+        <VBox class="sapUiSmallMargin">
+            <Title text="RFQ History" level="H3" />
+
+            <Table
+        id="rfqHistoryTable"
+        items="{ path: 'rfqHistoryModel>/history' }"
+        inset="false"
+        mode="None"
+      >
+                
+                <columns>
+                    <Column><Text text="Date" /></Column>
+                    <Column><Text text="Action" /></Column>
+                    <Column><Text text="User" /></Column>
+                    <Column><Text text="Remarks" /></Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{rfqHistoryModel>date}" />
+                            <Text text="{rfqHistoryModel>action}" />
+                            <Text text="{rfqHistoryModel>user}" />
+                            <Text text="{rfqHistoryModel>remarks}" />
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </VBox>
+
+        <endButton>
+            <Button text="Close" press="handler.onCloseHistoryDialog" />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

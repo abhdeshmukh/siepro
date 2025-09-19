@@ -1,0 +1,40 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:upload="sap.m.upload"
+  xmlns:macros="sap.fe.macros"
+  displayBlock="true"
+  core:require="{ handler: 'rfq/ext/fragment/Attachment' }"
+>
+
+    <App id="app" height="90%">
+        <Page id="page" title="{i18n>Attachments}">
+            <content>
+
+                <upload:UploadSet
+          id="idMultiUploader"
+          uploadUrl="/odata/v4/FileService/Attachments"
+          instantUpload="false"
+          uploadCompleted="handler.onUploadComplete"
+          beforeUploadStarts="handler.onBeforeUploadStarts"
+        />
+
+                <Button
+          id="_IDGenButton"
+          text="{i18n>Submit}"
+          press="handler.onMultiUploadSubmit"
+        />
+
+                <Button
+          id="messagePopoverBtn"
+          icon="sap-icon://message-popup"
+          type="{popoverModel>/type}"
+          text="{popoverModel>/messagesLength}"
+          press="handler.handleMessagePopoverPress"
+        />
+
+            </content>
+        </Page>
+    </App>
+</mvc:View>

@@ -1,0 +1,3164 @@
+Esn,Label,Synonyms
+1,invalid:Material gro,invalid:Services
+2,invalid:Material gro,invalid:Office Automation
+???,invalid:Please verif,invalid:Please verify ESN Code
+A,invalid:Copper and C,invalid:
+AAA,invalid:CU & CU Allo,invalid:
+AB,invalid:Copper Raw M,invalid:
+ABA,"Cu-Raw Material, oth","Copper Raw Material, Other"
+ABB,"Cu-Raw Mat,Cath/Anod","Copper Raw Material, Cathodes/Anodes"
+ABC,"Cu-Raw Mat,Wire Rod","Copper Raw Material, Wire Rod"
+ABD,"Cu-Raw Mat.,Shapes","Copper Raw Material, Shapes"
+ABE,"invalid:CU-Raw Mat,R","invalid:Copper Raw Material, Red Brass/Red Bronze"
+AC,invalid:Semi-finishe,invalid:
+ACA,"Cu-Products, SemiFin","Semi-Finished Copper Products, Other"
+ACB,Cu-Sheets,Copper Sheets
+ACC,Cu-Strips,Copper Strips
+ACD,Cu-Wires,Copper Wires
+ACE,Cu-Rods,Copper Rods
+ACF,Cu-Tubes,Copper Tubes
+ACG,invalid:Copper Foils,invalid:Copper Foils
+ACH,Cu-Sections,Copper Sections
+ACI,invalid:Copper Scrap,invalid:
+ACJ,invalid:CU & CU Allo,invalid:Semi-finished Copper Products
+AD,invalid:Copper Produ,invalid:
+AD1,Cu-Parts Machined,Machined copper parts (and alloys)
+ADA,"Cu-Products, oth.","Copper Products, Other"
+ADB,Magnet Wire,Magnet Wire
+ADC,Cu-Wire Round>1mm,Round Copper Wires > 1 mm
+ADD,Cu-Wire Fine< 1mm,Fine Copper Wires < 1mm
+ADE,invalid:Copper Wires,"invalid:braided, bare"
+ADF,invalid:Copper Wires,"invalid:braided, enamelled"
+ADG,invalid:Cu-Wire enam,"invalid:Enamelled Copper Wires, Overcoat"
+ADH,"Cu-Wire enam, baked","Enamelled Copper Wires, Baked Enamel"
+ADI,invalid:Enamelled Co,"invalid:1l, 2l"
+ADJ,CU Flat Conductor,Copper Flat or Multiple Conductor Paper/Enamel Insulated
+ADK,invalid:Cu-Fabrics,invalid:Copper Fabrics
+ADL,Cu-Litz Wire,Copper Litz Wires
+ADM,CTC control wire,CTC control wire
+ADN,TG-CTC,TG-CTC
+ADO,CTC,CTC
+ADP,CTC with Epoxy,CTC with Epoxy
+ADQ,Cu-Busbar Power Curr,Copper Busbars for Power Current
+ADR,Chained Conductor,Chained Conductor
+ADS,"Cu-Wire,Round,Enam.","Copper Magnet Wire, Round, Enameled"
+ADT,Windings,Windings
+ADU,Twin CTC,Twin CTC
+ADV,"invalid:Cu-Wire,Flat","invalid:Copper Magnet Wire, Flat, Enameled"
+ADW,"Cu-Wire,Flat,Mica","Copper Magnet Wire, Flat, Mica Insulation"
+ADX,"Cu-Wire,Flat,Poly","Copper Magnet Wire, Flat, Polyimide Tape Insulation"
+ADY,"Cu-Wire,Flat,Insul.","Copper Magnet Wire, Flat, Other Insulation"
+ADZ,invalid:Aluminium Wi,invalid:Aluminium Wire
+AE,invalid:Semi-finishe,invalid:
+AEA,SemiFin. Brass Prod,"Semi-finished Brass Products, Other"
+AEB,Brass Sheets,Brass Sheets
+AEC,Brass Strips,Brass Strips
+AED,invalid:Brass Wires,invalid:Brass Wires
+AEE,invalid:Brass Rods,invalid:Brass Rods
+AEF,invalid:Brass Tubes,invalid:Brass Tubes
+AEG,invalid:Brass Foils,invalid:Brass Foils
+AEH,invalid:Brass Sectio,invalid:Brass Sections
+AEI,invalid:Brass Scrap,invalid:
+AEJ,invalid:CU & CU Allo,invalid:Semi-finished Brass Products
+AF,invalid:Semi-finishe,invalid:
+AFA,"Bronze Prod,SemiFin.","Semi-finished Bronze Products, Other"
+AFB,invalid:Bronze Sheet,invalid:Bronze Sheets
+AFC,Bronze Strips,Bronze Strips
+AFD,invalid:Bronze Wires,invalid:Bronze Wires
+AFE,invalid:Bronze Rods,invalid:Bronze Rods
+AFF,invalid:Bronze Tubes,invalid:bronze bushings
+AFG,invalid:Bronze Foils,invalid:Bronze Foils
+AFH,invalid:Bronze Secti,invalid:Bronze Sections
+AFI,invalid:Bronze Scrap,invalid:
+AFJ,invalid:CU & CU Allo,invalid:Semi-finished Bronze Products
+AG,invalid:Semi-finishe,invalid:
+AGA,"Cu-Alloy Prod,SemiFi","Semi-finished Products of Other Copper Alloys, Other"
+AGB,Cu-Alloy Sheets,Copper Alloy Sheets
+AGC,invalid:Copper Alloy,invalid:german silver strips
+AGD,Cu-Alloy Wires,Copper Alloy Wires
+AGE,invalid:Cu-Alloy Rod,invalid:Copper Alloy Rods
+AGF,invalid:Copper Alloy,"invalid:condenser tubes, tubes of german silver"
+AGG,invalid:Copper Alloy,invalid:Copper Alloy Foils
+AGH,Cu-Alloy Sections,Copper Alloy Sections
+AGI,invalid:Copper Alloy,"invalid:scrap from copper alloys, german silver"
+AGJ,invalid:CU & CU Allo,invalid:Semi-finished Products of Other Copper Alloys
+B,invalid:Other Non-fe,invalid:
+BAA,invalid:Other Non-fe,invalid:
+BAYS,invalid:Other Non-fe,invalid:
+BB,invalid:Aluminum and,invalid:
+BBA,"Al-/ Al-Alloys, oth","Aluminum and Aluminum Alloys, Other"
+BBB,"invalid:Al-Raw Mat.,","invalid:Aluminum Raw Materials, Wrought Alloys"
+BBC,"Al-Raw Mat., cast","Aluminum Raw Materials, Cast Alloys"
+BBD,"Al-Raw Mat., remelt","Aluminum Raw Materials, Remelt Alloys"
+BBE,Raw ALU (High),Raw Aluminium (High-Grade)
+BBF,invalid:Other Non-fe,invalid:Aluminum and Aluminum Alloys
+BBG,Al-Tubes,Aluminum Tubes
+BBH,Al-Wires,Aluminum Wires
+BBI,Al-Rods,Aluminum Rods
+BBJ,Al-Strips,Aluminum Strips
+BBK,Al-Foils,Aluminum Foils
+BBL,invalid:Other Non-fe,invalid:Aluminum and Aluminum Alloys
+BBM,invalid:Aluminum Scr,invalid:
+BBN,"Al-Prod, SemiFin oth","Semi-finished Aluminum Products, Other"
+BBO,"Al-Sheet, unmachined","Aluminium Sheets, Unmachined"
+BBP,"Al-Sheets, machined","Aluminium Sheets, Machined"
+BBQ,"Al-Section, unmach.","Aluminium Sections, Unmachined"
+BBR,"Al-Section, machined","Aluminium Sections, Machined"
+BC,invalid:Aluminum Pro,invalid:
+BCA,"Al-Products, oth","Aluminum Products, Other"
+BCB,Solid Conductors,Solid Conductors
+BCC,Al-Lines,Aluminum Lines
+BCD,invalid:Other Non-fe,invalid:Aluminum Products
+BCE,invalid:Other Non-fe,invalid:Aluminum Products
+BCF,Al-Parts,Aluminum Parts
+BCG,Al-BusBars Power Cur,Aluminum Bus Bars for Power Current
+BD,invalid:Lead and Lea,invalid:
+BDA,"Lead/-Alloys, oth","Lead and Lead Alloys, Other"
+BDB,invalid:Lead Raw Mat,invalid:Lead Raw Materials
+BDC,SemiFin. Products,Semi-Finished Products
+BDD,invalid:Babbitt Meta,invalid:Babbitt Metal
+BDE,invalid:Lead Scrap,invalid:
+BDF,invalid:Other Non-fe,invalid:Lead and Lead Alloys
+BE,invalid:Zinc and Zin,invalid:
+BEA,"Zinc/-Alloys, oth.","Zinc and Zinc Alloys, Other"
+BEB,Zinc Raw Materials,Zinc Raw Materials
+BEC,invalid:Zinc-Prod Se,invalid:Semi-Finished Zinc Products
+BED,invalid:Zinc Scrap,invalid:
+BEE,invalid:Other Non-fe,invalid:Zinc and Zinc Alloys
+BF,invalid:Tin and Tin,invalid:
+BFA,"Tin/-Alloys, oth.","Tin and Tin Alloys, Other"
+BFB,Tin Raw Materials,Tin Raw Materials
+BFC,Tin Alloys,Tin Alloys
+BFD,Solder paste,Solder paste
+BFE,Solder Bars/Rods,"Solder bars, solder rods"
+BFF,invalid:Solder wires,invalid:Solder wires
+BFG,invalid:Solder aux.,"invalid:Solder auxilary materials, braids"
+BFH,invalid:Solder-chemi,invalid:Solder-chemistry
+BG,invalid:Nickel and N,invalid:
+BGA,"Ni/-Alloys, oth","Nickel and Nickel Alloys, Other"
+BGB,invalid:Ni-Raw Mater,invalid:Nickel Raw Materials
+BGC,invalid:Ni-Products,invalid:Semi-Finished Nickel Products
+BGD,invalid:Nickel Sheet,"invalid:Nickel Sheets, Soft Magnetic"
+BGE,"invalid:Nickel Rods,","invalid:Nickel Rods, Soft Magnetic"
+BGF,invalid:Nickel Forme,"invalid:Nickel Formed Parts, Soft Magnetic"
+BGG,"Ni-Sheet, Bimetal","Nickel Sheets, Thermostatic Bimetal"
+BGH,"Ni-Parts, Bimetal","Nickel Formed Parts, Thermostatic Bimetal"
+BGI,invalid:Semi-finishe,invalid:ductile strip
+BGJ,invalid:Semi-finishe,invalid:Semi-finished Tube Products of Nickel
+BGK,invalid:Nickel Scrap,invalid:
+BGL,invalid:Other Non-fe,invalid:Nickel and Nickel Alloys
+BH,invalid:Tantalum,invalid:
+BHA,"Tantalum, oth","Tantalum, Other"
+BHB,invalid:Tantalum Pow,invalid:Tantalum Powder
+BHC,invalid:Tantalum Wir,invalid:Tantalum Wire
+BHD,invalid:Semi-Finishe,invalid:Semi-Finished Tantalum Products
+BI,invalid:Other Metals,invalid:
+BIA,"Other Metals, oth","Other Metals, Other"
+BIB,invalid:Antimony,invalid:Antimony
+BIC,invalid:Arsenic,invalid:Arsenic
+BID,Beryllium,Beryllium
+BIE,invalid:Cesium,invalid:Cesium
+BIF,invalid:Cadmium,invalid:Cadmium
+BIG,Chromium,Chromium
+BIH,invalid:Gallium,invalid:Gallium
+BII,invalid:Gallium Arse,invalid:Gallium Arsenide
+BIJ,invalid:Germanium,invalid:Germanium
+BIK,Cobalt,Cobalt
+BIL,invalid:Magnesium,invalid:Magnesium
+BIM,invalid:Manganese,invalid:Manganese
+BIN,Molybdenum,Molybdenum
+BIO,Niobium Nb,Niobium Nb
+BIP,Powder 3D print,Metal power for additive manufacturing
+BIQ,invalid:Mercury,invalid:Mercury
+BIR,invalid:Selenium,invalid:Selenium
+BIS,invalid:Silicon,invalid:Silicon
+BJ,invalid:Other Metals,invalid:
+BJA,invalid:Other Non-fe,invalid:Other Metals (2)
+BJB,invalid:Cerium Compo,invalid:Cerium Composition Metal
+BJC,invalid:Dysprosium,invalid:Dysprosium
+BJD,invalid:Neodymium,invalid:Neodymium
+BJE,invalid:Praseodymium,invalid:Praseodymium
+BJF,invalid:Samarium - C,invalid:Samarium - Cobalt
+BJG,invalid:Rare Earth A,invalid:Rare Earth Alloys
+BJH,invalid:Strontium,invalid:Strontium
+BJI,invalid:Tellurium,invalid:Tellurium
+BJJ,Titanium,Titanium
+BJK,invalid:Uranium,invalid:Uranium
+BJL,invalid:Vanadium,invalid:Vanadium
+BJM,Tungsten,Tungsten
+BJN,invalid:Zirconium,invalid:Zirconium
+BJO,invalid:Bismuth,invalid:Bismuth
+BJP,invalid:Other Non-fe,invalid:Other Metals (2)
+BK,invalid:Other Semi-f,invalid:
+BKA,NE-Metals SemiFin.,"Other Semi-Finished Products of Non-ferrous Metals, Other"
+BKB,Molybdenum SemiFin.,"Molybdenum Semifinished Products, -Parts"
+BKC,Tungsten SemiFin.,"Tungsten Semifinished Products, -Parts"
+C,invalid:Noble Metals,invalid:
+CAA,invalid:Noble Metals,invalid:
+CB,invalid:Silver and S,invalid:
+CBA,"Ag-/ Ag-Alloys, oth","Silver and Silver Alloys, Other"
+CBB,Silver Raw Materials,Silver Raw Materials
+CBC,Ag-Prod. SemiFin.,Semi-Finished Silver Products
+CBD,Ag-Contact Rivets,Silver Contact Rivets
+CBE,Silver Contacts,Silver Contacts
+CBF,invalid:Silver Scrap,invalid:
+CBG,invalid:Noble Metals,invalid:Silver and Silver Alloys
+CC,invalid:Gold and Gol,invalid:
+CCA,"Gold/-Alloys, oth","Gold and Gold Alloys, Other"
+CCB,Gold Raw Materials,Gold Raw Materials
+CCC,Gold Prod. SemiFin.,Semi-Finished Gold Products
+CCD,invalid:Gold Contact,invalid:Gold Contacts
+CCE,invalid:Gold Wires,invalid:Gold Wires
+CCF,invalid:Gold Scrap,invalid:
+CCG,invalid:Noble Metals,invalid:Gold and Gold Alloys
+CD,invalid:Platinum and,invalid:
+CDA,"Pt-/ Pt-Alloys, oth.","Platinum and Platinum Alloys, Other"
+CDB,invalid:Pt-Raw Mater,invalid:Platinum Raw Materials
+CDC,invalid:Semi-finishe,invalid:Semi-finished Platinum Products
+CDD,invalid:Platinum Con,invalid:Platinum Contacts
+CDE,invalid:Platinum Scr,invalid:
+CDF,invalid:Noble Metals,invalid:Platinum and Platinum Alloys
+CE,invalid:Palladium an,invalid:
+CEA,invalid:Palladium an,invalid:resistor wire
+CEB,invalid:Palladium Ra,"invalid:sponges, shot"
+CEC,invalid:Semi-Finishe,"invalid:wires, strips, rods"
+CED,invalid:Palladium Co,invalid:Palladium Contacts
+CEE,invalid:Palladium Sc,invalid:
+CEF,invalid:Noble Metals,invalid:Palladium and Palladium Alloys
+CF,invalid:Other Noble,invalid:
+CFA,Oth. Noble Metals,Other Noble Metals
+CFB,Palladium,Palladium
+CFC,invalid:Rhodium,"invalid:raw materials, contacts"
+D,"invalid:Stone, Clay,",invalid:
+DAA,"invalid:Stone, Clay,",invalid:
+DB,invalid:Building Mat,invalid:
+DBA,BuildingMaterial oth,"Building Materials and Stones, Other"
+DBB,Construct. Material,Construction Materials
+DBC,Construct. Fin.Parts,Finished Parts for Construction
+DBD,Filler Materials,Filler Materials
+DBE,invalid:Stones,invalid:Stones
+DBF,"invalid:Stone, Clay,",invalid:Building Materials/Stone
+DC,invalid:Raw Material,invalid:
+DCA,"Raw Materials, oth","Raw Materials, Other"
+DCB,Clay / Earth,Clay and Earth
+DCC,invalid:Precious Sto,"invalid:diamonds, sapphires"
+DCD,Mica,Mica
+DCE,invalid:Enamels,invalid:Enamels
+DCF,invalid:Activated Ca,"invalid:other, acid washed, non-acid washed"
+DCG,"invalid:Stone, Clay,",invalid:Raw Materials
+DD,invalid:Ceramic Part,invalid:
+DDA,"Ceramic Parts, oth","Ceramic Parts, Other"
+DDB,invalid:Steatite Par,invalid:Steatite Parts
+DDC,Fireclay Parts,Fireclay Parts
+DDD,Fused Corundum Parts,Fused Corundum Parts
+DDE,Piezoceramics,Piezoceramics
+DDF,"invalid:Stone, Clay,",invalid:Ceramic Parts
+DDG,Al Oxide Ceramics,Al Oxide Ceramics
+DDH,invalid:Aluminium-Ni,invalid:LED-housingmaterial
+DDI,invalid:Aluminium-Ox,invalid:LED-housingmaterial
+DDK,invalid:Ceramic Heat,invalid:Ceramic Heat Sink
+DE,"invalid:Quartz, Grap",invalid:
+DEA,"Quartz, Graphite,oth","Quartz, Graphite, Other"
+DEB,invalid:Quartz Produ,"invalid:raw quartz, artificial quartz, quartz parts"
+DEC,Graphite Products,Graphite Products
+DED,invalid:Quartzparts,invalid:Quartzparts for Semiconductor Industry
+DF,invalid:Glass,invalid:
+DFA,"Glass, oth","Glass, Other"
+DFB,invalid:Glass Raw Ma,invalid:Glass Raw Materials
+DFC,invalid:Quartz Glass,"invalid:tubes, rods, bulbs, plates"
+DFD,invalid:GlassCeram.C,invalid:Glass-Ceramic Composites
+DFE,Flat Glass,Flat Glass
+DFF,Glass Vials,Glass Vials
+DFG,Pressed Glass Parts,Pressed Glass Parts
+DFH,Glass Fabrics,Glass Fabrics
+DFI,Prod. 4 GlassFilam.,Products for Glass Filaments
+DFJ,Optical Glass,Optical Glass
+DFK,"invalid:Glass Bulbs,","invalid:Glass Bulbs, Soft Glass"
+DFL,"Glass Bulbs, hard","Glass Bulbs, Hard Glass"
+DFM,"Glass Bulbs, oth","Glass Bulbs, Other"
+DFN,invalid:Glass Tubes/,invalid:not including quartz glass
+DFO,"Glass Tube/Rod, hard","Glass Tubes/Rods, Hard Glass"
+DFP,invalid:Glass Tubes/,"invalid:stained glass, black lights"
+DFQ,"Glass Parts, oth","Glass Parts, Other"
+DFR,invalid:PAR / Sealed,invalid:PAR / Sealed Beam
+DFS,Window Panes,Window Panes
+DFT,invalid:Cap & Header,invalid:Cap & Header for CIR applications
+DFV,invalid:Glass Cover,invalid:Glass Cover Lenses / Modular
+DFW,invalid:Glass Bulb +,invalid:Glass Bulb + Coating/Modular
+DFX,invalid:Glass Reflec,invalid:Glass Reflector Coating/Modular
+DFY,invalid:O-Led-Glass,invalid:O-Led-Glass
+E,"invalid:Textiles, Wo",invalid:
+EAA,"invalid:Textiles, Wo",invalid:
+EAB,Packaging auxiliarie,Packaging auxiliaries
+EAC,invalid:Packaging au,"invalid:cut-outs for multipacks, edge protection, packing pa"
+EAD,invalid:Packaging au,"invalid:adhesive tapes, plastic strapping tapes"
+EAE,invalid:Packaging au,"invalid:Packaging auxiliaries, others"
+EB,invalid:Textiles,invalid:
+EBA,"Textiles, oth","Textiles, Other"
+EBB,invalid:Cotton Fabri,invalid:Cotton Fabrics
+EBC,invalid:Natural Yarn,"invalid:Natural Yarns, Other"
+EBD,Synthetic Fiber Yarn,Synthetic Fiber Yarns
+EBE,"invalid:Textiles, Wo",invalid:Textiles
+EC,invalid:Wood,invalid:
+ECA,Wood not Packaging,Wood not for Packaging
+ECB,Wood for Construct.,Wood for construction purpose
+ECC,Pressboard,"Wood for product fabrication, Pressboard"
+ECD,invalid:Wood Parts,invalid:Wood Parts
+ECE,invalid:Wood for (sh,invalid:Wood for (shipping) packaging purpose
+ECF,Wood-(prod) f. pack.,Wood and wooden products for packaging
+ECG,"invalid:Wood, other","invalid:Wood, other (Project)"
+ECH,invalid:Plywood pane,invalid:Plywood panels (Project)
+ED,invalid:Paper and Pa,invalid:
+ED1,SBS Cartons,SBS Cartons
+ED2,IFUs/NoteCards,IFUs/Inserts/Note Cards
+ED3,invalid:Specialty As,invalid:Specialty Assay Paper
+ED4,invalid:Thermal Prin,invalid:Thermal Printer Paper
+EDA,Paper / Paperboard,"Paper and Paperboard, Other"
+EDB,Insulation Kits,Insulation Kits (within PSP and wood)
+EDC,invalid:Corrugated C,invalid:
+EDD,invalid:Packing Mate,invalid:
+EDE,invalid:Folding Boxe,invalid:
+EDF,Cable Paper,Cable Paper
+EDG,invalid:Capacitor Pa,"invalid:Capacitor Papers, AL Electrolyte Capacitors"
+EDH,"Capacito rPaper,oth","Capacitor Papers, Other"
+EDI,"invalid:Textiles, Wo",invalid:Paper and Paperboard
+EDJ,Corrug. Paper Prod.,Corrugated Paper Products for Fabrication Purpose
+EDK,Ship. corrug. boxes,Shipping corrugated boxes
+EDL,invalid:Mini Flute P,invalid:all mini flute products e.g  folding boxes
+EDM,Solid Board4Fabricat,Solid Board Products for fabrication purpose
+EEA,PSP-oth. Insul. Mat.,PSP-Other Insulation Material
+EEB,PSP Cyl/End Ring,PSP Cylinder/End Ring
+EEC,invalid:PSP-End ring,invalid:Transformerboard (pressboard)
+EED,PSP-Spacers,PSP-Spacers
+EEE,PSP-Strips,PSP-Strips
+EEF,invalid:PSP-Spacer r,invalid:Transformerboard (pressboard)
+EEG,invalid:PSP-Clack ba,invalid:Transformerboard (pressboard)
+EEH,invalid:PSP-Tooth st,invalid:Transformerboard (pressboard)
+EEI,PSP-Angle rings,"PSP-Angle rings,caps, snouts"
+EEJ,PSP-Shielding rings,PSP-Shielding rings
+EEK,invalid:PSP-Metalliz,invalid:Transformerboard (pressboard)
+EEL,PSP-HV-exits,PSP-HV-exits
+EEM,invalid:PSP-Cleats &,invalid:Transformerboard (pressboard)
+EEN,PSP-Press Plates,PSP-Press Plates
+EEO,PSP-Pressing Element,PSP-Pressing elements
+EEP,Laminated Pressboard,Laminated Pressboard sheets (>=9mm)
+EEQ,KP-Wood Sheets,KP-Laminated wood sheets
+EER,KP-Wood Press. Elem.,KP-Laminated wood Pressing elements
+EES,"invalid:PSP-Snouts,","invalid:PSP-Snouts, Hand Moulded Parts, Tubes"
+EET,invalid:PSP-Moul Ele,"invalid:PSP-Moulded Electrodes, Copper Pipes"
+F,invalid:Rubber and P,invalid:
+FAA,invalid:Rubber & Pla,invalid:
+FB,invalid:Soft Rubber,invalid:
+FBA,"Soft Rubber, oth","Soft Rubber, Other"
+FBB,Parts of Soft Rubber,Parts Made of Soft Rubber
+FBC,Gaskets,Gaskets
+FBD,Reagent VialStoppers,Reagent Vial Stoppers
+FC,invalid:Hard Rubber,invalid:
+FCA,"Hard Rubber, oth","Hard Rubber, Other"
+FCB,Hard Rubber Parts,Parts Made of Hard Rubber
+FCC,invalid:Rubber & Pla,invalid:Hard Rubber
+FD,invalid:Rubber,invalid:
+FDA,"Rubber, oth","Rubber, Other"
+FDB,invalid:Natural Rubb,invalid:Natural Rubber
+FDC,Synthetic Rubber,Synthetic Rubber
+FDD,Silicone Rubber,Silicone Rubber
+FDE,Parts Made of Rubber,Parts Made of Rubber
+FE,invalid:Thermoplasti,invalid:
+FEA,Thermoplastic Resins,"Thermoplastic Molding Materials, Other"
+FEB,invalid:Polypropylen,"invalid:hostalen, novolen, propathene, stamylan, verstolen p"
+FEC,invalid:Polyethylene,"invalid:lupolen, lotrene, finathene, baylon, alkathene"
+FED,"invalid:Polystyrene,",invalid:styroblend
+FEE,invalid:Acrylonitril,"invalid:cycolac, lustran, novodur, ravikral, ronfalin, terlu"
+FEF,PMMA Resins,Polyacrylate (PMMA)
+FEG,invalid:Polyvinyl Ch,"invalid:artevyl, corvic, hostalit, sicron, solvic, vinnol"
+FEH,invalid:Polymers Con,"invalid:dyflor, hostaflon, kynar, teflon, tefzell"
+FEI,invalid:Liquid Cryst,"invalid:vectra, zenite"
+FEJ,PA 6 Resins,Polyamide 6 (PA 6)
+FEK,PA 66 Resins,Polyamide 66 (PA 66)
+FEL,"invalid:Polyamide, O","invalid:rilsan a, trogamid t, ultramid s"
+FEM,PC Resins,Polycarbonate (PC)
+FEN,invalid:Polyacetal (,"invalid:delrin, hostaform, kematal, ultraform"
+FEO,PBT + PET Resins,"Polyester, Linear (PBT, PET)"
+FEP,invalid:Polyphenylen,"invalid:noryl, prevex, xyron"
+FEQ,invalid:Polyphenylen,"invalid:ryton, thermoconop"
+FER,invalid:Polysulfone,"invalid:astrel, mindel, thermocomp"
+FES,invalid:Polyethersul,invalid:ultrason
+FET,invalid:Polyetherimi,invalid:ultem
+FEU,invalid:Polyethereth,invalid:Polyetheretherketone (PEEK)
+FEV,invalid:PC-ABS,"invalid:bayblend, cycoloy"
+FEW,invalid:Rubber & Pla,invalid:Thermoplastic Molding Materials
+FF,invalid:Formed Parts,invalid:
+FFA,"Thermo Parts, oth.","Formed Parts Made of Thermoplastics, Other"
+FFB,Parts from PP,Parts from Polypropylene (PP)
+FFC,Parts from PE,Parts from Polyethylene (PE)
+FFD,Parts from PS,"Parts from Polystyrene, Styrene Copolymers (not incl. ABS)"
+FFE,Parts from ABS,Parts from Acrylonitrile-Butadiene-Styrene (ABS)
+FFF,Parts from PMMA,Parts from Polyacrylate (PMMA)
+FFG,Parts from PVC,Parts from Polyvinyl Chloride (PVC)
+FFH,"Parts from PVDF,PTFE","Parts from Fluorinated Polymers (ETFE, FEP, PVDF, PTFE)"
+FFI,invalid:Parts from L,invalid:Parts from Liquid Crystal Polymers (LCP)
+FFJ,Parts from PA6,Parts from (PA 6) Polyamide 6
+FFK,Parts from PA66,Parts from (PA 66) Polyamide 66
+FFL,Parts from PA other,"Partrs from (PA) Polyamide, Other"
+FFM,Parts from PC,Parts from Polycarbonate (PC)
+FFN,Parts from POM,Parts from Polyacetal (POM)
+FFO,Parts linear PBT PET,"Parts linear from Polyester (PBT, PET)"
+FFP,"Parts from PPE,PPO",Parts f. (PPE) Polyphenylene Ether/Polyphenylene Oxide (PPO)
+FFQ,Parts from PPS,Parts from (PPS) Polyphenylene Sulfide
+FFR,Parts from PSU,Parts from Polysulfone (PSU)
+FFS,Parts from PES,Parts from (PES) Polyethersulfone
+FFT,Parts from PEI,Parts from (PEI) Polyetherimide
+FFU,Parts from PEEK,Parts from (PEEK) Polyetheretherketone
+FFV,Parts from PC-ABS,Parts from PC-ABS
+FFW,PlasticCompoundParts,Parts from Plastic Compounds
+FFX,Parts from LCP,Parts from LCP (Liquid Cristal Polymer)
+FG,invalid:Thermosettin,invalid:
+FGA,Thermoset Resins,"Thermosetting Molding Materials, Other"
+FGB,SyntheticNatural Res,Synthetic and Natural Resins
+FGC,Epoxy Resins,Epoxy Resins
+FGD,"Resins, Other","Resins, Other"
+FGE,Phenolic Resins,Phenolic Molding Materials
+FGF,Urea Resins,Urea Molding Materials
+FGG,Silicone Resins,Silicone
+FGH,Melamine Resins,Melamine
+FGI,Polyester Resins,Polyester
+FGJ,invalid:LED Casting,"invalid:Resin, Epoxy, Silicons"
+FH,invalid:Formed Parts,invalid:
+FHA,ThermosetPart SemiFi,"Formed Parts Thermosetting Plastics - Semi Finished, Other"
+FHB,Parts PaperBase Lam.,Parts from Paper-Base Laminates
+FHC,Parts FabricBase Lam,Parts from Fabric-Base Laminates
+FHD,Parts Glass-Rein.Lam,Parts from Glass-Reinforced Laminates
+FHE,PartsFiberglasComp.,Parts from Fiberglass-Reinforced Composite Materials
+FHF,Parts Carbon FibRein,Parts from Carbon Fiber-Reinforced Composite Materials
+FHG,invalid:Rubber & Pla,invalid:Formed Parts from Thermosetting Plastics
+FHH,FRP Cab End Module,FRP Cab End Module
+FHI,Plastic P. - 3D-pr.,plastic parts - 3D printed
+FI,invalid:Formed Parts,invalid:
+FIA,"Parts Thermoset, Oth","Formed Parts Thermosetting Molding Materials, Others"
+FIB,Parts from Resin,Parts from Resin
+FIC,Parts Rigid Foam,Parts from Rigid Foam Plastic
+FID,Parts from Silicone,Parts from Silicone
+FIE,Parts Epoxy Resin,Parts from Epoxy Resin
+FIF,Parts from Phenol,Parts from Phenol
+FIG,"Parts from SMC, BMC",Parts from Polyester (SMC and BMC)
+FIH,Lens,Lens
+FII,invalid:Cavity,"invalid:cavities for radial LED production, e.g. made of pla"
+FJ,invalid:Films + Flee,invalid:
+FJA,"Films/Fleeces, oth","Films and Fleeces, Other"
+FJB,Polypropylene Films,Polypropylene Films
+FJC,invalid:Photoresista,invalid:Photoresistant Films
+FJD,PVC Films,PVC Films
+FJE,Polyester Films,Polyester Films
+FJF,invalid:Cellulose Ac,invalid:Cellulose Acetate (CA) Films
+FJG,Polycarb. (PC) Films,Polycarbonate (PC) Films
+FJH,invalid:Polyphenylen,invalid:Polyphenylene Sulfide (PPS) Films
+FJI,invalid:Polyethylene,invalid:Polyethylene Naphthalate (FEN) Films
+FJJ,Composite Films,Composite Films
+FJK,invalid:Insulating A,invalid:Insulating Air Cushion Films
+FJL,invalid:Rubber & Pla,invalid:Films + Fleeces
+FJM,invalid:Indicator Di,invalid:Printed Dials from Plastic and Aluminium
+FJN,Polyethylene Films,Polyethylene Films
+FJO,Flexible Films,Flexible Films
+FK,invalid:Flexible Tub,invalid:
+FKA,Flex. Tubing / Hoses,"Flexible Tubing and Hoses, Other"
+FKB,invalid:Foam Plastic,invalid:Foam Plastic Tubing
+FKC,PVC Tubing,PVC Tubing
+FKD,Compos. Mat. Tubing,Tubing made from Composite Materials
+FKE,invalid:Tubing made,invalid:Tubing made from Glass Filament Silicone
+FKF,Rubber Tubing,Rubber Tubing
+FKG,Heat-Shrink Tubing,Heat-Shrink Tubing
+FKH,Insulating Tubing,Insulating Tubing
+FKI,invalid:Rubber & Pla,invalid:Flexible Tubing and Hoses
+FL,invalid:More Rubber,invalid:
+FLA,Rubber/PlasticsP oth,"Rubber and Plastic Parts, Other"
+FLB,Parts Composite Mat,Parts made from Composite Materials
+FLC,Extruded Parts,Extruded Parts
+FLD,Inject. molded parts,Injection molded parts
+FLE,Moistureabsorb. Pack,Desiccant moisture absorbent packets
+FLF,Reag.Vial Caps&Clos.,Reagent Vial Caps & Closures
+FO,invalid:Power Cables,invalid:
+FOA,invalid:Power Cables,"invalid:Power Cables (sold by the meter), Other"
+FOB,invalid:Halogen Free,"invalid:halogen free w/o function-saving  ,6/1 kv; with func"
+FOC,invalid:Halogen Free,"invalid:halogen free  flexible control cables, light sheathe"
+FOD,LV Power Cables <3kV,Low Voltage Power Cables (<3kV)
+FOE,MV Power Cables >3kV,Medium Voltage Power Cables (>3kV <45kV)
+FOF,HV PowCab.Syst.>45kV,"HV Cable System: Cable, Accessories, Installation and Laying"
+FOG,invalid:Airport Ligh,invalid:airport lighting cables
+FOH,Installation Cables,Installation Cables (<= 1kV)
+FOI,invalid:Control Cabl,"invalid:control cables with & w/o screen, control cables wit"
+FOJ,invalid:Flexible cab,"invalid:temperature resistant cables (rubber, silicone), spi"
+FOK,invalid:Rubber Insul,invalid:rubber insulated  cables according to harmonized (ha
+FOL,invalid:Flexible Cab,invalid:trailing cables
+FOM,invalid:Single Cores,"invalid:pvc insulated wires, wiring cables, jumper wire & st"
+FON,Special Cables,Cables for Special Operational Areas
+FOO,invalid:Copper and A,"invalid:Overhead lines, bus Voltage, Earthing"
+FP,invalid:Telecommunic,invalid:
+FPA,invalid:Telecommunic,"invalid:Telecommunication Cables (sold by the meter), Other"
+FPB,invalid:Halogen Free,"invalid:halogen free telecom cables w/o function saving, fir"
+FPC,invalid:Fire Alarm a,"invalid:telephone, fire alarm cables, telephone cables on sh"
+FPD,Control/Data Cables,Control/ Signalling/ Data Cables
+FPE,invalid:Coaxial Cabl,"invalid:coaxial cables rg, sat/tv, telecommunication  cables"
+FPF,invalid:Copper-Data,"invalid:copper-data cables  for 1 mhz and higher, lan, wan c"
+FPG,invalid:Audio- and V,"invalid:audio, microphone, loud speaker,video, multi mode ca"
+FPL,invalid:Optical Fibe,invalid:optical fiber indoor cables
+FPM,Fibre Optic Cables,Fibre Optic Cables
+FPN,invalid:Break-Out Ca,invalid:break-out cables
+FQ,invalid:Hybrid Cable,invalid:
+FQA,Hybrid Cables,"Hybrid Cables (sold by the meter), other"
+FQB,invalid:Power Cables,"invalid:Cable (including halogen free) with optical fibre, f"
+FQC,invalid:Copper Telec,invalid:(halogen free) copper telecommunication cables with
+G,invalid:Chemicals an,invalid:
+GAA,invalid:Chemicals &,invalid:
+GB,invalid:Chemicals,invalid:
+GBA,"Chemicals , oth","Chemicals, Other"
+GBB,Acids,Acids
+GBC,invalid:Bases,invalid:Bases
+GBD,invalid:Salts,invalid:Salts
+GBE,invalid:Softeners,invalid:Softeners
+GBF,Accelerators,Accelerators
+GBG,Stabilizers,Stabilizers
+GBH,"Solvents, organic","Solvents, organic"
+GBI,Hydrocarbons,Hydrocarbons
+GBJ,"Clean.Agents, inorg.","Cleaning Agents, inorganic"
+GBK,invalid:Caustic Subs,invalid:
+GBL,Filling Compounds,Filling Compounds
+GBM,Sealing Compounds,Sealing Compounds
+GBN,Rare Earth Oxides,Rare Earth Oxides
+GBO,invalid:Chemicals fo,"invalid:getters, basing cement, aluminum oxide, halides"
+GBP,invalid:Ion-Exchange,"invalid:other, Ion Exchange, cation, anion, mix bed"
+GBQ,invalid:Metallorgani,"invalid:TMA, TMG, TMI"
+GBX,invalid:Phosphor,invalid:Raw material Phosphor
+GC,invalid:Lubricants,invalid:
+GCA,"Lubricants, oth","Lubricants, Other"
+GCB,Oils,Oils
+GCC,Greases,Greases
+GCD,invalid:Petroleum Je,invalid:Petroleum Jellies
+GCE,TR Oil syn Est/Sil,Transformer oil synthetic based on ester or silicon
+GCF,TR Oil uninh,Transformer oil on crude oil base uninh standard
+GCG,TR Oil inhi,Transformer oil on crude oil base inh standard
+GCH,TR Oil nat Ester,Transformer oil based on natural ester
+GD,invalid:Surface Prot,invalid:
+GDA,Surface Protection,"Surface Protection, Other"
+GDB,Primers,Primers
+GDC,Pigments / Dyes,Pigments and Dyes
+GDD,invalid:Lacquers and,invalid:
+GDE,Powder Coatings,Powder Coatings
+GDF,Laquer Sovent Based,Laquer and Varnishes - Solvent based
+GDG,Laquer Water Based,Laquer and Varnishes - Waterbased
+GE,invalid:Technical Ga,invalid:
+GEA,"Technical Gases, oth","Technical Gases, Other"
+GEB,Oxygen,Oxygen
+GEC,invalid:Hydrogen,"invalid:tank, cylinder"
+GED,Nitrogen,Nitrogen
+GEE,Helium,Helium
+GEF,Argon,Argon
+GEG,invalid:Krypton,"invalid:tank, cylinder"
+GEH,invalid:Xenon,"invalid:tank, cylinder"
+GEI,invalid:High purity,"invalid:Arsine, Phosphine, Ammonia"
+GEJ,SF6 Gas,SF6 Gas in tanks and cylinders
+GF,invalid:Photographic,invalid:
+GFA,Photographic Mat.,"Photographic Materials, Other"
+GFB,invalid:Photographic,invalid:Photographic Papers
+GFC,invalid:Photochemica,"invalid:developers, photosensitive resists"
+GFD,Photographic Films,Photographic Films
+GG,invalid:Tapes,invalid:
+GGA,"Tapes, oth","Tapes, Other"
+GGB,Adhesiv Textile Tape,Adhesive Textile Tapes
+GGC,invalid:Packaging Ta,invalid:plastic strapping tapes
+GGD,Insulating Tapes,Insulating Tapes
+GGE,invalid:Chemicals &,invalid:Tapes
+GH,invalid:Adhesives,invalid:
+GHA,"Adhesives, oth.","Adhesives, Other"
+GHB,Epoxy Adhesives,Epoxy Adhesives
+GHC,invalid:Chemicals &,invalid:Adhesives
+GIA,Biol. / Biochemicals,"Biologicals and Biochemicals, other"
+GIB,Allergens,Allergens
+GIC,Animal Byproducts,Animal Byproducts
+GID,Monoclon. Antibodies,Monoclonal Antibodies
+GIE,Polyclon. Antibodies,Polyclonal Antibodies
+GIF,Chemiluscent Subst.,Chemiluscent Substrates
+GIG,Human Byproducts,Human Byproducts
+GIH,Particles / Neurons,Particles/neurons
+GII,Purch.Reagent Interm,Purchased Reagent Manufacturing Intermediates
+GIJ,Clinic.Chem. Reagent,Clinical Chemistry Reagents
+GIK,Hematology Reagents,Hematology Reagents
+GIL,Molec.Chem. Reagent,Molecular Chemistry Reagents
+GIM,Assay Controls,Assay Controls
+GIN,LargeVol.Sys. Fluids,Large Volume System Fluids
+GIO,Urine Chemi. Reagent,Urine Chemistry Reagents
+GIP,POC Reagents,Point of Care Reagents
+GIQ,OEM Reagents,OEM Reagents
+GIR,Labor-Animal,Labor-Animal
+GIS,Clin. Patient Sampls,Clinical Patient Samples
+H,"invalid:Iron, Steel",invalid:
+HAA,"invalid:Iron, Steel",invalid:
+HB,invalid:Standard Ste,invalid:
+HBA,Standard Steel,Standard Steel
+HBB,Stand. Steel SemiFin,Semi-Finished Standard Steel Products
+HBC,Steel Raw Material,Steel Raw Material
+HC,invalid:Plates and S,invalid:
+HCA,CRC 0-6mm,Steel Sheets not coated with thickness 0-6mm
+HCB,Heavy plates >150mm,Heavy plates >150mm thickness
+HCC,Heavy plates 7-150mm,Heavy plates 7-150mm thickness
+HCD,"invalid:Sheets, Blac",invalid:untreated
+HCE,"HDG, ELO 0-6mm",Steel Sheets coated with thickness 0-6mm
+HCF,"invalid:Sheets, Tinn","invalid:Sheets, Tinned"
+HCG,"invalid:Sheets, Coat","invalid:sheets, lacquered"
+HCH,"invalid:Sheets, Othe",invalid:high-strength sheets
+HCI,invalid:Sheets and C,"invalid:Sheets and Coils, others"
+HCJ,invalid:Hot rolled P,invalid:Hot rolled Plate (>=75mm)
+HCK,invalid:Hot rolled (,invalid:Hot rolled (<75mm)
+HCL,invalid:Cold Rolled,invalid:Cold Rolled
+HCM,invalid:Sheets and C,"invalid:Sheets and Coils, hot-dip galvanized"
+HCN,invalid:Sheets and C,"invalid:Sheets and Coils, hot-dip galvanealed"
+HCO,invalid:Hot Rolled c,invalid:Hot Rolled carbon coils thickness 10-19mm
+HD,invalid:Electrical S,invalid:
+HDA,"Electric.Sheet, oth","Electrical Sheets, Other"
+HDB,E-Steel C SN50265,E-Steel C-grades acc. SN50265
+HDC,Electric.Sheet<2.0WV,Electrical Sheets <2.0 WV
+HDD,E-Steel P SN50265,E-Steel P-grades acc. SN50265
+HDE,E-Steel M SN50265,E-Steel M-grades acc. SN50265
+HDF,Electr.Sheet SemiFin,Electrical Sheets Semifin.
+HDG,E-Steel N SN50265,E-Steel N-grades acc. SN50265
+HDH,E-Steel V SN50265,E-Steel V-grades acc. SN50265
+HDI,GOES 100-30H,GOES 100-30H
+HDJ,GOES 110-30M,GOES 110-30M
+HDK,GOES 117-30M,GOES 117-30M
+HDL,invalid:E-Steel F SN,invalid:E-Steel F-grades acc. SN50265
+HDM,GOES 080-23DR LN,GOES 080-23DR LN
+HDN,GOES 090-27DR,GOES 090-27DR
+HDO,invalid:GOES 140-35C,invalid:GOES 140-35C
+HDP,invalid:GOES 075-23D,invalid:GOES 075-23DR LN
+HDQ,GOES 100-30H LN,GOES 100-30H LN
+HDR,GOES 120-27C,GOES 120-27C
+HDS,GOES 075-23DR,GOES 075-23DR
+HDT,invalid:GOES 070-23D,invalid:GOES 070-23DR
+HDU,GOES 090-23H,GOES 090-23H
+HDV,invalid:GOES 100-27H,invalid:GOES 100-27H
+HDW,invalid:GOES 070-23D,invalid:GOES 070-23DR LN
+HDX,GOES 080-23DR,GOES 080-23DR
+HDY,GOES 120-30C,GOES 120-30C
+HDZ,GOES Others,GOES Others
+HE,invalid:Tubes,invalid:
+HEA,"Tubes, oth","Tubes, Other"
+HEB,invalid:Tubes Hot-wo,invalid:
+HEC,invalid:Tubes Hot-wo,invalid:
+HED,Precision Steel Tube,Precision Steel Tubes
+HEE,invalid:Tube Accesso,invalid:
+HEF,"invalid:BoilerTube,S","invalid:Boilertubes, Seamless DIN"
+HEG,"invalid:Boilertubes,","invalid:Boilertubes, Seamless ANSI"
+HEH,"invalid:BoilerTube,W","invalid:Boilertubes, Welded DIN"
+HEI,"invalid:Boilertubes,","invalid:Boilertubes, Welded ANSI"
+HEJ,"SteelTube,Seaml.DIN","Other Steel Tubes, Seamless DIN"
+HEK,"SteelTube,Seaml.ANSI","Other Steel Tubes, Seamless ANSI"
+HEL,invalid:Other Steel,"invalid:Other Steel Tubes, Welded DIN"
+HEM,invalid:Other Steel,"invalid:Other Steel Tubes, Welded ANSI"
+HEN,"StainlSteel,SeamlDIN","Stainless Steel, Seamless DIN"
+HEO,"StainlSteel,SeamlANS","Stainless Steel, Seamless ANSI"
+HEP,"StainlSteel,Weld.DIN","Stainless Steel, Welded DIN"
+HEQ,"invalid:StainlSteel,","invalid:Stainless Steel, Welded ANSI"
+HER,invalid:Duplex / Tit,"invalid:Duplex / Titanium, Seamless DIN"
+HES,invalid:Duplex / Tit,"invalid:Duplex / Titanium, Seamless ANSI"
+HET,invalid:Duplex / Tit,"invalid:Duplex / Titanium, Welded DIN"
+HEU,invalid:Duplex / Tit,"invalid:Duplex / Titanium, Welded ANSI"
+HEV,Flanges,Flanges
+HEW,Fittings (Tubes),Fittings (Tubes)
+HEX,Metal Tubes,Metal Tubes
+HEY,invalid:Fuel Pressur,"invalid:Metal Fuel Rails, High Pressure Pipes"
+HF,"invalid:Steel, Cold-",invalid:
+HFA,"Steel,ColdWorked oth","Steel, Cold-Worked, Other"
+HFB,"Bright Steel, ColdW.","Bright Steel, Cold-Worked, Free-Cutting Steel"
+HFC,"Sect. Steel, ColdW.","Sectional Steel, Cold-Worked"
+HFD,"Wires, Cold-Worked","Wires, Cold-Worked"
+HFE,SemiFin.Prod. ColdW.,"Semi-Finished Products, Other, Cold-Worked"
+HFF,CU-Cold Strip galv.,"Cold-Rolled Strip, Copper-Plated, Galvanized"
+HFG,CU-Cold Strip clad,"Cold-Rolled Strip, Copper-Plated, Clad"
+HFH,ColdRolled Strip oth,"Cold-Rolled Strip, Other"
+HFI,Wire Ropes,Wire Ropes
+HFJ,invalid:Hollow Steel,"invalid:Hollow Steel, Cold-worked"
+HG,invalid:Tool Steel a,invalid:
+HGA,Tool/HighSpeed Steel,"Tool Steel and High-Speed Steel, Other"
+HGB,invalid:Bars fr.Tool,invalid:Bars From Tool Steel and High-Speed Steel
+HGC,invalid:Preformed Pa,"invalid:rolled, drawn"
+HGD,invalid:Sheet fr. To,invalid:Sheets From Tool Steel and High-Speed Steel
+HH,invalid:High-alloy S,invalid:
+HHA,High-Alloy Steel >6m,High-Alloy Steel >6mm thickness
+HHB,High-Alloy HRC 2-6mm,High-Alloy Steel hot rolled 2-6mm thickness
+HHC,High-Alloy CRC 0-4mm,High-Alloy Steel cold rolled 0-4mm thickness
+HHD,INCONEL Steel,High heat resisting nickel alloy
+HHE,Heat resisting steel,Heat resisting steel for pressure vessels
+HHF,invalid:Hi Alloy Ste,"invalid:High-Alloy Steel, Tubes"
+HHG,"invalid:Iron, Steel",invalid:High-alloy Steel
+HHH,Blade Bar Stock,Blade Bar Stock
+HHI,"Hi Alloy Steel,Round",High alloyed steel / round bar
+HI,invalid:Structural S,invalid:
+HIA,"Struct. Steel, oth","Structural Steel, Other"
+HIB,"Struct. Steel, HotW.","Structural Steel, Hot-Worked"
+HIC,invalid:Structural S,invalid:semi-finished
+HID,"Struct. Steel, Blade","Structural Steel, Blade Material"
+HIE,"Struct. Steel, Round","Structural steel, round bar"
+HIX,Steel remaining,Carbon steel/Stainless steel remaining
+HJ,invalid:Welding Mate,invalid:
+HJA,Welding Mat. in BOM,Welding Mat. in BOM
+HJB,invalid:Electrodes,invalid:Electrodes
+HJC,invalid:Welding rods,invalid:Welding rods
+HJD,"invalid:Iron, Steel",invalid:Welding Materials
+HK,"invalid:Cast Parts,",invalid:
+HKA,Cast Part unmach.oth,"Cast Parts, Unmachined, Other"
+HKB,"Gray Cast Ir.,unmch.","Gray Cast Iron, unmachined"
+HKC,invalid:Malleable Ca,"invalid:Malleable Cast Iron, Unmachined"
+HKD,"Spheroid.Graph,unmch","Spheroidal Graphite Cast Iron, unmachined"
+HKE,"Cast Steel, Raw","Cast Steel, Unmachined"
+HKF,"Precis.SteelCast,unm","Precision Steel Castings, Unmachined"
+HKG,"Cu-Castings, unmach.","Copper Castings, Unmachined"
+HKH,invalid:Lead Casting,"invalid:Lead Castings, Unmachined"
+HKI,"Bronze Cast.,unmach.","Bronze Castings, Unmachined"
+HKJ,Zn-Press-Cast raw,"Zinc Pressure Die Castings, Unmachined"
+HKK,Al-Sand Cast raw,"Aluminum Sand Castings, Unmachined"
+HKL,Al-Press-Cast raw,"Aluminum Pressure Die Castings, Unmachined"
+HKM,Al-Gravity Die raw,"Aluminum Gravity Die Castings, Unmachined"
+HKN,"NE Metal Cast,unmach","Non-Ferrous Metal Castings, Unmachined, Other"
+HKO,invalid:Magnesium Ca,"invalid:Magnesium Castings, Unmachined"
+HKP,Al sandcas unmachGas,"Alu sandcast unmachined, gas tight"
+HKQ,AlGravityDieUnmacGas,"Alu gravity die unmachined, gas tight"
+HKV,TORQ.REAC.ARMRAWENJS,"PARTS OF WIND GEARBOXES, TORQUE ARM OF CAST IRON, RAW"
+HKW,"PLANET CARR,RAW,ENJS","PARTS OF WIND GEARBOXES, PLANET CARRIER OF CAST IRON, RAW"
+HKX,"HOUSING, RAW, EN-JL","PARTS OF WIND GEARBOXES, HOUSING OF CAST IRON, RAW"
+HKY,"HOUSING, RAW, EN-JL","PARTS OF WIND GEARBOXES, HOUSING OF CAST IRON, RAW"
+HL,"invalid:Cast Parts,",invalid:
+HLA,"Cast Part, mach.oth.","Cast Parts, Machined, Other"
+HLB,"Gray Cast Iron, mach","Gray Cast Iron, machined"
+HLC,Al sandcast mach Gas,"Alu sand cast machined, gas tight"
+HLD,"Spheroid.Graph,mach.","Spheroidal Graphite Cast Iron, machined"
+HLE,"Cast Steel, Machined","Cast Steel, Machined"
+HLF,"Steel Castings, ma.","Precision Steel Castings, Machined"
+HLG,"Cu-Castings, mach.","Copper Castings, Machined"
+HLH,AlGravityDie MachGas,"Alu gravity die machined, gas tight"
+HLI,"Bronze Casting,mach.","Bronze Castings, Machined"
+HLJ,Zn-Press-Cast machi,"Zinc Pressure Die Castings, Machined"
+HLK,Al-Sand Cast machi,"Aluminum Sand Castings, Machined"
+HLL,Al-Press-Cast machi,"Aluminum Pressure Die Castings, Machined"
+HLM,Al-Gravity Die machi,"Aluminum Gravity Die Castings, Machined"
+HLN,"NE Metal Cast, mach.","Non-Ferrous Metal Castings, Machined, Other"
+HLO,Mg-Press-Cast machi,"Magnesium Castings, Machined"
+HLP,Large Case Mach.,Large Case Machining
+HLQ,Large Ring Mach.,Large Ring Machining
+HLR,Discs and Impellers,Discs and Impeller Machining
+HLS,Large Shaft Mach.,Large Shaft Machining
+HLT,invalid:Large Non Co,invalid:Large Non Commodity Machining
+HLU,Outsource Production,Outsource Production Services Machining
+HLV,"TORQ.REAC.ARM, EN-JS","PARTS OF WIND GEARBOXES, TORQUE ARM OF CAST IRON, MACHINED"
+HLW,"PLANET CARRIER,EN-JS","PARTS OF WIND GEARBOXES,PLANET CARRIER OFCAST IRON,MACHINED"
+HLX,FLANGE,"PARTS OF WIND GEARBOXES, FLANGE OF CASTI IRON, MACHINED"
+HLY,"HOUSING, EN-JL","PARTS OF WIND GEARBOXES, HOUSING OF CAST IRON, MACHINED"
+HLZ,"SMALL PART,ENJL,ENJS","PARTS OF WIND GEARBOXES, SMALL PARTS OF CAST IRON, MACHINED"
+HM,invalid:Forgings,invalid:
+HMA,"Forgings, Other","Forgings, Other"
+HMB,Closed Die Forgings,Closed Die Forgings
+HMC,Open Die Forgings,Open Die Forgings
+HMD,Extrus.-Molded Parts,Extrusion-Molded Parts
+HME,Shafts<10t low alloy,"Weight shafts <10to (low alloy, open die forgings)"
+HMF,Shafts10-35t low all,"Weight shafts 10-35to (low alloy, open die forgings)"
+HMG,Shaft >35t low alloy,"Weight shafts >35to (low alloy, open die forgings)"
+HMH,Low Press.Blade forg,Low Pressure Blades - Forged
+HMI,Hot rolled rings,Hot rolled rings (produced on rolling mills)
+HMJ,Shaft/disc high all,"High alloy shafts and turbine discs (10%Cr, CostE, FB2, X12)"
+HMK,Turbine disc low all,"Turbine discs (low and mid alloy, open die forgings)"
+HML,Cool. Air Sep. pipe,Cooling Air Separation Pipes (open die forgings)
+HMM,Bars,Bars
+HMN,invalid:Bars medium,invalid:Bars medium accord. to SAG specs
+HMP,Retaining Rings,Retaining Rings
+HMQ,Forgings - small,Forgings - small parts
+HMR,Forgings - medium,Forgings - medium/large rotors
+HMS,Forgings - Rings,Forgings - hot rolled rings
+HMT,Forgings - Discs,Forgings - medium/large discs
+HMU,Forgings - Blades,Forgings - large blades
+HNA,"Sintered Parts, oth","Sintered Parts, Others"
+HNB,invalid:Structural P,"invalid:Gear, Housing"
+HNC,2nd Operations sint.,"Complex Secondary Operations, sintered"
+HND,Sleeve Bear.Bushings,"Sleeve Bearings Bushings, sintered"
+HNE,invalid:Metal Inject,invalid:Spring
+HOA,"Machining Cast, oth","Machining of Cast Parts, Other"
+HOB,"Mach.Cast Parst,Ir.C","Machining of Cast Parts, Iron Casting"
+HOC,"Machining, SteelCast","Machining of Cast Parts, Steel Casting"
+HOD,"Machining, Al-Cast.","Machining of Cast Parts, Aluminium Casting"
+HOE,invalid:Machining of,"invalid:Machining of Cast Parts, Magnesium Casting"
+HOF,invalid:Machining of,"invalid:Machining of Cast Parts, other non-ferrous metals"
+HPA,PT GOES Conv.,Power Transformer Cores - GOES Conventional
+HPB,PT GOES DR,Power Transformer Cores - GOES Domain-Refined
+HPC,PT Cores - Open 1,Power Transformer Cores - Open 1
+HPD,PT Cores - Open 2,Power Transformer Cores - Open 2
+HPE,invalid:PT Cores - O,invalid:Power Transformer Cores - Open 3
+HPF,invalid:DRY GOES Con,invalid:DRY Transformer Cores - GOES Conventional
+HPG,invalid:DRY GOES DR,invalid:DRY Transformer Cores - GOES Domain-Refined
+HPH,invalid:FIT GOES Con,invalid:FIT Transformer Cores - GOES Conventional
+HPI,invalid:FIT GOES DR,invalid:FIT Transformer Cores - GOES Domain-Refined
+HPJ,FIT Cores Amorphous,FIT Transformer Cores - Amorphous
+HPK,invalid:DT Cores - O,invalid:Distribution Transformer Cores - Open 1
+HPL,invalid:DT Cores - O,invalid:Distribution Transformer Cores - Open 2
+HPM,invalid:DT Cores - O,invalid:Distribution Transformer Cores - Open 3
+HPN,IT Cores Stacked,Instrument Transformer Cores - Stacked
+HPO,IT Cores C-Cores,Instrument Transformer Cores - C-Cores
+HPP,IT Cores FeNi,Instrument Transformer Cores - Toroidial/ Nickel Iron (FeNi)
+HPQ,IT Cores FeSi,Instrument Transformer Cores - Toroidal / GOES (FeSi)
+HPR,IT Cores Nano (plus),Instrument Transformer Cores - Toroidal / (Super-) Nano
+HPS,IT Cores Unicores,Instrument Transformer Cores - Unicores
+HPT,BIC Cores - Open 1,Instrument Transformer Cores - Open 1
+HPU,BIC Cores - Open 2,Instrument Transformer Cores - Open 2
+HPV,BIC Cores - Open 3,Instrument Transformer Cores - Open 3
+HPW,EMM Cores - Open 1,EMM Cores - Open 1
+HPX,invalid:EMM Cores -,invalid:EMM Cores - Open 2
+HPY,invalid:EMM Cores -,invalid:EMM Cores - Open 3
+HPZ,EMM Cores - Open 4,EMM Cores - Open 4
+I,invalid:Standard Par,invalid:
+IAA,invalid:Standard Par,invalid:
+IB,"invalid:Screws, Bolt",invalid:
+IBA,"Screws, Bolts, Nuts","Screws, Bolts and Nuts, Other"
+IBB,Steel Screws,Steel Screws
+IBC,invalid:Non-ferrous,invalid:Non-ferrous Metal Screws
+IBD,invalid:Plastic Scre,invalid:Plastic Screws
+IBE,Nuts,Nuts
+IBF,Bolted Connections,Bolted Connections
+IC,invalid:Springs and,invalid:
+ICA,Springs/Dampers oth,"Springs and Dampers, Other"
+ICB,Laminated Springs,Laminated Springs
+ICC,Torsion Springs,Torsion Springs
+ICD,Compression Springs,Compression Springs
+ICE,Belleville Springs,Belleville Springs
+ICF,Tension Springs,Tension Springs
+ICG,Spring Systems,Spring Systems
+ICH,Shock Absorbers,Shock Absorbers
+ICI,"Fasteners, remaining","Fasteners, remaining"
+ID,invalid:Fasteners an,invalid:
+IDA,mech. Fasterners,"Mechanic Fasteners and Hardware, other"
+IDB,Washers,Washers
+IDC,invalid:Split Pins,invalid:screw retention devices
+IDD,Circlips,Circlips
+IDE,Rivets,Rivets
+IDF,Pins,Pins
+IDG,Adapter Sleeves,Adapter Sleeves
+IDH,Bolts,Bolts
+IDI,Keys,Keys
+IDJ,Featherkeys,Featherkeys
+IDK,Ropes,Ropes
+IDL,Fittings,Fittings
+IDM,Threaded Inserts,Threaded Inserts
+IDN,Cable Ties,Cable Ties
+IDO,invalid:Standard Par,invalid:Fasteners and Hardware
+IE,invalid:Metal Parts,invalid:
+IE1,invalid:Bevel gear s,"invalid:Gear wheels, chains, gear racks, toothed quadrants,"
+IE2,Worm Gear Sets,Worm Gear Sets
+IE3,invalid:Shafts for m,invalid:I.e.out of standard round bars
+IEA,Metal Part (Drawing),"Metal Parts According to Drawing, Other"
+IEB,invalid:Turned Parts,"invalid:turned parts of steel, high-grade steel, non-ferrous"
+IEC,Part Exting.Install.,"Assemblies/Parts, acc. to drawing f. extinguishing install."
+IED,invalid:Milled Parts,invalid:Milled Parts
+IEE,invalid:Shafts other,invalid:I.e. high grade / alloyed round bars / shafts for sp
+IEF,SMP < 3mm w/o tool,"Punched or Laser cut / Punched-Bent Parts, thickness <=3 mm"
+IEG,SMP < 3mm tool,"Punched/ Punched-Bent Parts/ Assemblies, tool-specific, from"
+IEH,SMP High Speed Press,"Punched/ Punched-Bent Parts/ Assemblies, tool-specific, from"
+IEI,Metal Packaging,Metal packaging (not standard freight containers)
+IEJ,Metal Housing Frame,Metal Housing Fixture Frame
+IEK,SMP > 3mm w/o tool,"Punched or Laser cut  / Punched-Bent Parts, thickness >=3 mm"
+IEL,Deep drawn parts,Deep drawn parts and spinned parts
+IEM,invalid:Gearing Part,"invalid:gear wheels, chains, gear racks, toothed quadrants,"
+IEN,Wheels / Rollers,Wheels and Rollers
+IEO,Lamination,"Lamination, stacks"
+IEP,Fine Blanking Parts,Punched Parts Fine Blanking
+IEQ,"Welding, Mech <2t","Assemblies,Lasered,welded Metal and or Machined < 2t"
+IER,"Parts, Mech.Combined","Assemblies / Parts, mech. combined out of diff. technologies"
+IES,"Parts, Brazed Metal","Assemblies / Parts, Brazed from Metal"
+IET,"invalid:Parts, Photo",invalid:Photo-etched Parts
+IEU,"Parts, Welded>25t","Assemblies / Parts, Welded from Metal > 25t"
+IEV,WindPowerTower Int.,Wind Power Tower Internal Kit Sets
+IEW,Punch-Bent Part >20g,"Punched-bent parts, tool-specific, parts >20g, f. lamp equip"
+IEX,Punch-Bent Part <20g,"Punched-bent parts, tool-specific, parts <20g, f. lamp prod"
+IEY,invalid:Punched-draw,"invalid:Punched-drawn-bent parts, tool-specific, small parts"
+IEZ,WP Tower section,Windpower complete Tower section
+IF,invalid:Metal Parts,invalid:
+IFA,Metal Parts Lamps,"Metal Parts for Lamp Production, Other"
+IFB,"invalid:Lamp Bases,","invalid:Lamp Bases, Aluminum"
+IFC,"invalid:Lamp Bases,","invalid:Lamp Bases, Brass"
+IFD,"invalid:Lamp Bases,","invalid:Lamp Bases, Steel"
+IFE,"invalid:Lamp Bases,","invalid:Lamp Bases, Other Metals"
+IFF,invalid:Lead Wires f,invalid:wire sections
+IFG,invalid:Filaments,"invalid:Coils, filaments made from Tungsten for Lamps"
+IG,invalid:Hydraulics,invalid:
+IGA,"Hydraulics, others","Hydraulics, pneumatics, others"
+IGB,Hydraulics Devices,Hydraulics Devices
+IGC,Pneumatic Devices,Pneumatic Devices
+IGD,Hydraulic Components,Hydraulic Components
+IGE,Pneumatic Components,Pneumatic Components
+IGF,invalid:Standard Par,invalid:Hydraulics
+IH,invalid:Identificati,invalid:
+IHA,ID Plate/Label oth,"Identification Plates and Labels, Other, not for packaging"
+IHB,Metal Plates,Metal Plates
+IHC,Plastic Plates,Plastic Plates
+IHD,Paper Labels,Paper Labels (not for packaging)
+IHE,PolyFilmBarcodeLabel,Poly Film Bar Code Labels
+IIA,Non Metal Parts Draw,"Non Metal Parts According to Drawing, Other"
+IIB,"Turned Parts,Non Met","Turned Parts, Non Metal"
+IIC,invalid:Drilled Part,"invalid:Drilled Parts, Non Metal"
+IID,invalid:Milled Parts,"invalid:Milled Parts, Non Metal"
+IIE,invalid:Ground Parts,"invalid:Ground Parts, Non Metal"
+IIF,invalid:Punched Part,"invalid:Punched Parts, Non Metal"
+IIG,invalid:Pressed Part,"invalid:Pressed Parts, Non Metal"
+IIH,"invalid:Bent Parts,","invalid:Bent Parts, Non Metal"
+III,invalid:Deep-DrawnPa,"invalid:Deep-Drawn Parts, Non Metal"
+IIJ,"Gearing Parts, NE","Gearing Parts, Non Metal"
+IIK,"invalid:Blown Parts,","invalid:Blown Parts, Non Metal"
+IJA,"Heat Sinks, oth","Heat Sinks, Others"
+IJB,invalid:Al-Heat Sink,invalid:Alu- Heat Sinks (Standard Parts)
+IJC,Al-Heat Sink Drawing,Alu- Heat Sinks (According to Drawing)
+IJD,invalid:Heat Sinks (,"invalid:Catalog parts, Non Alu"
+IJE,Heat Sink (Drawing),Heat Sinks (According to Drawing)
+IJF,invalid:Semi-Finishe,invalid:ductile strip
+IJG,Heating / Elements,"Heating, Heating Elements"
+IKA,invalid:Metal parts,"invalid:Metal parts according to drawings (metal cutting) ,"
+IKB,invalid:Turned parts,"invalid:Turned parts, multi spindle bar automatic, Al"
+IKC,invalid:Turned parts,"invalid:Turned parts, multi spindle bar automatic, Cu"
+IKD,invalid:Turned parts,"invalid:Turned parts, multi spindle bar automatic, Steel"
+IKE,invalid:Turned parts,"invalid:Turned parts, others, Al"
+IKF,invalid:Turned parts,"invalid:Turned parts, others, Cu"
+IKG,invalid:Turned parts,"invalid:Turned parts, others, Steel"
+IKH,invalid:Milled parts,"invalid:Milled parts, Al"
+IKI,invalid:Milled parts,"invalid:Milled parts, Cu"
+IKJ,invalid:Milled parts,"invalid:Milled parts, Steel"
+IKM,invalid:Gear parts,invalid:Gear parts
+IKQ,invalid:Assemblies /,"invalid:Assemblies / Parts, Welded from Metal < 25t"
+IKR,invalid:Assemblies /,"invalid:Assemblies / Parts, Mechanically Combined from Metal"
+ILA,Large welded casings,"Steel components w. or w/o machining, thickn. >40mm, >2to"
+ILB,LargeWeldedSteelFram,"Large welded steel frames > 1 to, > 10mm wall thickness"
+ILC,Large welded housing,"Large welded housings with thin walls > 2 to, > 10mm"
+ILD,LargeWeldedRoundPart,Large welded rotationally symmetric parts > 2to
+ILF,LargeWeldedTrafoTank,"Large welded trafo tanks >2 to, >10mm wall thickness"
+IMA,invalid:Machined met,invalid:Machined metal parts according to drawings (metal cu
+IMB,invalid:Small Turned,"invalid:bolts, pins"
+IMC,"MaPa-Shafts, Axles","MaPa-Shafts, Axles & Hollow Shafts - made by machining"
+IMD,MaPa-Fastener indiv.,MaPa-Fasteners (non-catalogue) - made by machining
+IME,invalid:Medium and l,"invalid:Medium and large Turned Parts, bar turning machines,"
+IMF,MaPa Copper parts,"MaPa-Bolts, Pins, Shafts, Sleeves mach. out of Copper,Brass"
+IMG,MaPa - Planet Axles,MaPa-Planet Axles hardened - made by machining and Hardening
+IMH,MaPa - TMD Aluminum,MaPa-Milled & Turned Parts from Aluminum - made by machining
+IMJ,MaPa - TMD Steel,MaPa-Milled & Turned Parts from Steel - made by machining
+IMK,"MaPa-Covers,Plates","MaPa-Covers, Plates & Shims - made by machining"
+IML,MaPa Gearing Inside,Machined Parts - Inner Gearing Parts
+IMM,Gear Parts - Outside,Gear parts. outside gears
+IMN,invalid:Bevel gear s,invalid:Bevel gears
+IMO,MaPa - Gear Shafts,Machined Parts - Gear Shafts - made on Gearing Machines
+IMP,"MaPa-Rings, Casings","MaPa-Rings, Casings & Flanges - made by machining"
+IMQ,invalid:Assemb./Part,"invalid:Assemb./Parts, from machined parts welded (metal <50"
+IMR,invalid:Assemb./Part,"invalid:Assemb./Parts, from machined parts mechanical combin"
+IMS,MaPa Cond.+Electrode,Machined Parts - turned and milled Conductors & Electrodes
+IMT,"MaPa-Met.Seals,Segm.",MaPa-Metal Seals & Seal Segments - made by machining
+IMU,MaPa-Met.Part < 60mm,MaPa-Metal Parts Others  (< 60 mm) - made by machining
+IMV,MaPa-Met.Part<1000mm,MaPa-Metal Parts Others (> 60 < 1000 mm) - made by machining
+IMW,MaPa-MetPart> 1000mm,MaPa-Metal Parts Others (> 1000 mm) - made ba machining
+IMX,MaPa Gearing Outside,Machined Parts - Outer Gearing Parts
+IMY,MaPa - Asse. Parts,"MaPa-Assembled Parts - asse. with Screws, Fasteners, welding"
+IMZ,invalid:Mapa - 3D Pr,invalid:Metal Parts - 3D Printing Prozesses - and mach. proc
+J,invalid:Non-Electric,invalid:
+JAA,invalid:Non-Electric,invalid:
+JB,invalid:Drive Engine,invalid:
+JBA,"Drive Tech., oth","Drive Technology, other"
+JBB,"Motor,Non-Electrical","Motors, Non-Electrical"
+JBC,"invalid:Brakes, Non-",invalid:
+JBD,Compressed Air Drive,Compressed Air Drives
+JBE,invalid:Non-Electric,invalid:Drive Engineering
+JBF,Couplings,Couplings
+JBG,Gear Boxes,Gear Boxes
+JBH,Parall.Shaft Gearbox,Parallel Shaft Gearbox
+JBI,Epicyclic Gearbox,Epicyclic Gearbox
+JBJ,Rotor Turning Device,Rotor Turning Device
+JBK,Shrink Discs,Shrink Discs and Backstops
+JBV,Vorecon,Variable speed drive (Vorecon)
+JC,invalid:Bearings,invalid:
+JCA,Rolling brngs others,"Rolling bearings, other"
+JCB,4-point ball brngs,Four point ball bearings
+JCC,invalid:Sleeve Beari,"invalid:plain bearing bushes, ball-and-socket joints"
+JCD,invalid:Bearing Ring,invalid:Bearing Ring Seals
+JCE,Angular cont.ball br,Angular contact ball bearings
+JCF,Self-aligning ball b,Self-aligning ball bearings
+JCG,Spher. Roller brngs,Spherical Roller bearings
+JCH,invalid:Ax Self-alig,invalid:Axial  Self-aligning roller bearings
+JCI,Tapered roller brngs,Tapered roller bearings
+JCJ,Radial DGB bearing,Radial Deep groove ball bearings
+JCK,Deep groove thrust b,Deep groove thrust ball bearings
+JCL,Cyl.roll.thrust.brng,Cylindrical roller thrust bearings
+JCM,Rad.cyl.roll.brngs,Radial Cylindrical roller bearings
+JCN,Full.compl.rad.roll,Full complement radial roller bearing
+JCO,Needle roller brngs.,Needle roller bearings
+JCP,Spindle bearings,Spindle bearings
+JCQ,"Linear guides, roll","Linear guides, with roller Bearings"
+JCR,CT bearings,CT bearings
+JCS,Wheelset brngs rail,Wheelset bearings (railway)
+JCT,Block and flanged b.,Plummer Block / flanged bearings
+JCU,invalid:Hybrid brngs,"invalid:Hybrid bearings, also isolated (all types)"
+JCV,Main brngs. Wind.,Main Bearing for Wind turbines
+JCW,Slewing ball brngs.,Slewing ball bearings
+JCX,Slewing roller brngs,Slewing roller bearings
+JD,invalid:Supporting S,invalid:
+JDA,Support Struct. Oth,"Supporting Structures, Other"
+JDB,invalid:Slide-In Uni,invalid:Slide-In Unit Design
+JDC,Switchgear cabinets,Switchgear cabinets (empty) and accessories
+JDD,Terminal Boxes,Terminal Boxes
+JDE,"Kits, Adapter Kits","Kits, Adapter Kits"
+JDF,Module Frames,Module Frames
+JDG,Concrete Poles,Concrete Poles
+JDH,Steel Poles,Steel Poles
+JDI,Clamping Frames,Clamping Frames (all materials)
+JDJ,invalid:Non-Electric,invalid:Supporting Structures
+JDK,Equip Support Struct,Equipment Support Structures
+JDL,SteelStruc Mat Handl,Steel Structures for Material Handling
+JDM,Offshore Platforms,Offshore Platforms (excluded PuC)
+JDN,EHouse,EHouse
+JE,invalid:Filters,invalid:
+JEA,"Filters, oth","Filters, Other"
+JEB,Air Filters,Air Filters
+JEC,Gas Filters,Gas Filters
+JED,Water Filters,Water Filters
+JEE,Membranes,Membranes
+JEF,invalid:Non-Electric,invalid:Filters
+JEG,Oil Filters,Oil Filters
+JF,invalid:Vessels and,invalid:
+JFA,Vessel/Container oth,"Vessels and Containers, Other"
+JFB,Metal Containers,Metal Containers
+JFC,Plastic Containers,Plastic Containers
+JFD,Pressure Vessels,Pressure Vessels
+JFE,Tanks,Tanks
+JFF,Cable Drums,Cable Drums for transportationand other packaging
+JFG,invalid:Wire Baskets,invalid:Wire Baskets
+JFH,"Housings, >3mm thick",Housings with material thickness >3mm
+JFI,Protective Container,Protective Containers
+JFJ,Radiators-Panel Type,Radiators - Panel Type
+JFK,invalid:Radiators-Tu,invalid:Radiators - Tube Type
+JFL,Radiators galvan.,Radiators hot dip galvanized
+JFM,Radiators galv/paint,Radiators galvanized and painted
+JFN,Radiators KTL,Radiators KTL
+JFO,PlateRad painted,Plate Radiators only painted
+JFP,PlateRad galvanized,Plate Radiators only galvanized
+JFQ,PlateRad galv+paint,Plate Radiators galvanized + painted
+JFR,PlateRad ecoat+paint,Plate Radiators e-coated + painted
+JFS,TubRad painted,Tubular Radiators only painted
+JFT,TubRad galvanized,Tubular Radiators only galvanized
+JFU,TubRad galv+paint,Tubular Radiators galvanized + painted
+JFV,TubRad ecoat+paint,Tubular Radiators e-coated + painted
+JFW,O-A-Cooler (T&F),Oil-Air Coolers (Tubes & Fins)
+JFX,O-A-Cooler (AB-Cool),Oil-Air Coolers - AB-Coolers (Plate & Bar)
+JFY,O-W-Cooler (S&T),Oil-Water Coolers (Shell & Tube)
+JFZ,O-W-Cooler (PHE),Oil-Water Coolers - Plate Heat Exchangers (PHE)
+JG,invalid:Products for,invalid:
+JGA,Prod. Rail Transport,"Products for Rail Transport, Other"
+JGB,Bogies / Components,Bogies and Individual Components
+JGC,Railway WC-Toilets,Sanitary Modules and WC-Equipment in Railway Vehicles
+JGD,Windshield Wash.Sys.,Windshield Washing Systems
+JGE,Passenger Area,Interior components for passenger area
+JGF,Clean.Syst.RailVeh.,Cleaning Systems for Rail Vehicles
+JGG,invalid:Boogie Testi,invalid:Boogie Testing Equipment
+JGH,invalid:Ball Bearing,invalid:Ball Bearing Slewing Rims and Accessories
+JGI,Pull/Push Devices,Pulling and Pushing Devices
+JGJ,PreFabModule Drawing,Pre-Fabricated Moduls According to Drawings
+JGK,Gangways,Gangways
+JGL,Doors / Accessories,Doors and Accessories
+JGM,Stairs / Ramps,Stairs and Ramps
+JGN,Seats,Seats
+JGO,invalid:Rigid Foam P,invalid:Rigid Foam Panels
+JGP,Composite form parts,Interior panels/floor - Al-honeycomb/metal-plastic-sandwich
+JGQ,invalid:Track Constr,"invalid:Track Construction Materials, Other"
+JGR,OEM Interior Light,"Fixed interior lighting for trains, original equipment"
+JGS,Railway Water Tanks,Water tanks in railway vehicles
+JGT,invalid:Ties,invalid:Ties
+JGU,Rails,Rails
+JGV,"Switches, Crossings","Switches, Crossings"
+JGW,invalid:Track Crosso,invalid:Track Crossovers
+JGX,invalid:Buffer Block,invalid:Buffer Blocks
+JGY,Interior doors,Interior doors
+JGZ,Food Service Syst.,Food Service Systems
+JH,invalid:Products for,invalid:
+JH1,DX CAI consumables,3rd Party consumable for Chemistry Laboratory DX Instruments
+JH2,DX HHS consumables,Consumable for Hemostasis/Hematology Laboratory DX Instr.
+JH3,DX POC consumables,Consumable for Point of Care Laboratory DX Instruments
+JH4,DX MM consumables,Consumable for Microbiology Laboratory DX Instruments
+JH5,Data Services,Data Services
+JHA,Prod.Med. Tech. oth,"Products for Medical Technology, others"
+JHB,Equipment Supports,Equipment Supports
+JHC,invalid:Patient Tabl,"invalid:wood, carbon-fiber, composite-material construction"
+JHD,Rotating Tables CT,Rotating Tables for CT
+JHE,Slip-Ring Systems CT,Slip-Ring Systems for CT
+JHF,Component VacuumTech,Components for Vacuum Technology
+JHG,Coverings / Belts,Coverings and Belts
+JHH,Aperture System XRay,Aperture Systems for X-Radiation
+JHI,PatientBed Accessory,Accessories for Patient Beds
+JHJ,DoseMeasuring XRay,Dose Measuring Chambers for X-Radiation
+JHK,Protective Mat. XRay,Protective Materials for X-Radiation
+JHL,DX CAI Spare Parts,Spare parts for Chemistry Laboratory diagnostics instruments
+JHM,"HF-Cabins, MRT",HF-Cabins for magnetic resonance
+JHN,Laboratory Autom.,Laboratory Automation Equipment
+JHO,DX Eqpmt. Urine Test,Laboratory diagnostics instruments for urine chemistry
+JHP,DX Eqpmt. PoC Test,Laboratory diagnostics instruments for point of care tests
+JHQ,DX Eqpmt. ClinicChem,Laboratory diagnostics instruments for clinical chemistry
+JHR,DX Eqpmt. HHS,Laboratory DX instruments for Hemostasis / Hematology
+JHS,DX Eqpmt. MM,Laboratory DX instruments for  Molecular & Microbiology
+JHT,DX Eqpmt. CAI,Laboratory diagnostics instruments for immunochemistry
+JHU,"DX Eqpmt. IDD,PP","Diagnostic Lab Instruments for IDD, Hemo, PP"
+JHV,Prec.Fluidic Probes,Precision Fluidic Probes
+JHW,Cold Chain Packaging,"Temperature control packaging, Refrigerants material"
+JHX,DX HHS Spare Parts,Spare Part f. Hemostasis/Hematology Laboratoratory DX Instr.
+JHY,DX PoC Spare Parts,Spare Part for Point of Care Laboratoratory DX Instruments
+JHZ,DX MM Spare Parts,Spare Part for Microbiology Laboratoratory DX Instruments
+JI,invalid:Products for,invalid:
+JIA,invalid:Products for,"invalid:Products for Household Appliances, Other"
+JIB,invalid:Built-in Com,invalid:Built-in Components for Household Appliances
+JIC,invalid:Evaporators,invalid:evaporator boards
+JID,invalid:Condensers f,invalid:Condensers for Household Appliances
+JIE,invalid:Compressors,invalid:Compressors for Household Appliances
+JIF,invalid:Gas Lines fo,invalid:Gas Lines for Household Appliances
+JIG,invalid:Fittings for,invalid:Fittings for Household Appliances
+JIH,invalid:Heating Plat,"invalid:Heating Plates, Cooking Supplies"
+JII,"invalid:Heating, Hea","invalid:Heating, Heating Elements"
+JIJ,invalid:Microwave Co,invalid:Microwave Components
+JIK,invalid:Cover Panels,invalid:Cover Panels for Household Appliances
+JJ,invalid:Production M,invalid:
+JJA,"Mat. Components, oth","Production Materials for Components, Other"
+JJB,invalid:Gallium Arse,invalid:Gallium Arsenide Wafers
+JJC,invalid:SI-Wafers,invalid:SI-Wafers
+JJD,invalid:Silicon Wafe,invalid:Silicon Wafers >=150 mm
+JJE,invalid:Silicon Wafe,invalid:Silicon Wafers >=200 mm
+JJF,invalid:Silicon Wafe,invalid:Silicon Wafers >=300 mm
+JJG,invalid:Processed Si,invalid:silicon foundry products
+JJH,invalid:Targets Made,invalid:alu targets
+JJI,invalid:Targets Made,"invalid:Targets Made of Refractory Metals (Ti, WTi, Mo, Va)"
+JJJ,invalid:Targets Made,"invalid:Targets Made of Silicides (MoSi, TaSi)"
+JJK,invalid:Targets Made,"invalid:Targets Made of Noble Metals (Au, Pt, Ag, Pd)"
+JJL,"invalid:Targets (Si,","invalid:Targets (Si, NiCr, Al2O3, Ni, Cu)"
+JJM,invalid:Mask Blanks,invalid:chrome blanks
+JJN,"Tapes, Trays, Tubes","Tapes, Trays, Tubes"
+JJO,invalid:Discrete Com,invalid:Discrete Components within HL
+JJP,invalid:ICs within H,invalid:ICs within HL
+JJQ,invalid:SiC Wafer,"invalid:SiC 6H, SiC 4H"
+JJR,invalid:Sapphire Waf,"invalid:2 inch sapphire wafer, 4 inch sapphire wafer"
+JJS,invalid:GaN- Wafer,"invalid:2 inch GaN wafer, 4 inch GaN wafer"
+JJT,invalid:Germanium Wa,invalid:Germanium Wafer
+JK,invalid:Heat Generat,invalid:
+JKA,"Heat Generation, oth","Heat Generation, Other"
+JKB,Steam Generators,Steam Generators
+JKC,Aux Steam Generators,Auxiliary Steam Generators
+JKD,SteamGenerat.Furnace,Steam Generator Furnaces
+JKE,Combustion Air Syst.,Combustion Air Systems and Flue Gas Systems
+JKF,invalid:Ash Removal,invalid:Ash Removal and Slag Removal Systems
+JKG,invalid:Fuel Syst. S,invalid:Fuel Systems with Solid Fuels
+JKH,Fuel Syst. LiquiFuel,Fuel Systems with Liquid Fuels
+JKI,Fuel Syst. Gas Fuel,Fuel Systems with Gaseous Fuels
+JKJ,invalid:Fuel Assembl,invalid:fuel rods
+JKK,Serv. Equipment Fuel,Service Equipment for Fuel Assemblies
+JKL,invalid:Prod. Equipm,invalid:Production Equipment for Fuel Assemblies
+JL,invalid:Turbines,invalid:
+JLA,"Turbines, oth.","Turbines, Other"
+JLB,GT Blade ComprUncoat,Compressor Blades and Vanes gas turbine uncoated
+JLC,GT Blade Compr Coat,Compressor Blades and Vanes gas turbine coated
+JLD,GT Blades Laser,Gasturbinen Blades and Vanes laser-drilled
+JLE,GT Blades Fin. Part,Gasturbinen Blades and Vanes finished Part
+JLF,invalid:Water Turbin,invalid:Water Turbines
+JLG,Gas Turbines (GT),Gas Turbines
+JLH,Steam Turbines (ST),Steam Turbines
+JLI,Noise Enclosure,Noise Enclosure
+JLJ,Turbine Baskets,Turbine Baskets
+JLK,Turbine Nozzles,Turbine Nozzles
+JLL,Turbine Transition,Turbine Transition
+JLM,PreFabModul(Drawing),Pre-Fabricated Moduls (according to Drawings)
+JLN,Turbine Cable Racks,Instrumentation and Cable Racks for Turbines
+JLO,Turbine Blade Machin,Machined Blades and Vanes
+JLP,Turbine Blade Milled,Milled Turbine Blades and Vanes
+JLQ,Cast Vanes Machining,Machining of casted Turbine Vanes and Blades
+JLR,Milled Vanes Machin.,Machining of milled Turbine Vanes and Blades
+JM,invalid:Cooling-wate,invalid:
+JMA,"CoolingWaterSyst,oth","Cooling-Water Systems, Other"
+JMB,invalid:Built-In Com,invalid:Built-In Components in Cooling-Water Structures
+JMC,"WaterPurific., mech.","Water Purification, Mechanical"
+JMD,CoolingWaterSyst EQ,Special Equipment for Cooling-Water Systems
+JME,Pipe Cleaning System,Pipe Cleaning Systems
+JMF,Cooling Towers,Cooling Towers
+JMG,"Heat Exchanger,Plant",Heat Exchangers for Power Plants
+JMH,Air-Cooled Condenser,Air-Cooled Condensers
+JMI,invalid:Cooling-Wate,invalid:Cooling-Water Systems for Hydroelectric Power Plants
+JMJ,SteamTurb. Condenser,Steam Turbine Condensers
+JN,invalid:Process Engi,invalid:
+JNA,"Process Tech., oth.","Process Technology, Other"
+JNB,Electrolyser,Electrolyser
+JNC,invalid:Nitrogen Rem,invalid:Nitrogen Removal Plants
+JND,WaterTreatmentPlants,Water Treatment Plants
+JNE,invalid:Industrial W,invalid:Industrial Water Treatment/Distribution for Plant Wa
+JNF,CondensatTreat.Plant,Condensate Treatment Plants
+JNG,Generator auxillary,Generator auxillary skids
+JNH,invalid:Electromagne,invalid:Electromagnetic Filter Systems
+JNI,invalid:CO2 Absorpti,invalid:CO2 Absorption Interfaces
+JNJ,Demineralizat. Plant,Complete Demineralization Plants
+JNK,invalid:Flue-Gas Des,invalid:Flue-Gas Desulfurization Plants
+JNL,invalid:Sludge Treat,invalid:Sludge Treatment Plants
+JNM,invalid:Equipment fo,invalid:Equipment for Solid Waste Treatment
+JNN,Dosing Equipment,Dosing Equipment
+JNO,CoolingWater Treatm.,Cooling-Water Treatment
+JNP,invalid:Clarificatio,invalid:Clarification Plants
+JNQ,invalid:Cooling-Towe,invalid:Cooling-Tower Water Treatment
+JNR,invalid:Sodium Hypoc,invalid:Sodium Hypochlorite Systems
+JNS,Seal gas panels,"Seal gas panels, seal gas conditioning skids"
+JNT,invalid:Seawater Eva,invalid:Seawater Evaporation Plants
+JNU,invalid:Osmosis Syst,invalid:Osmosis Systems
+JNV,Oil Separators,Oil Separators
+JNW,Oil Treatment Plants,Oil Treatment Plants
+JNX,LubeOil SupplyModule,Lube Oil Supply Module
+JO,invalid:Other Produc,invalid:
+JOA,Product Plant Constr,Other Products for Plant Construction
+JOB,Preheating Systems,Preheating Systems
+JOC,Heat Exchangers,Heat Exchangers
+JOD,Oil and Air Coolers,Oil and Air Coolers
+JOE,Oil / Water Coolers,Oil and Water Coolers
+JOF,Refrigeration System,Refrigeration Systems
+JOG,Suction Systems,Suction Systems
+JOH,Compressed Air Syst.,Compressed Air Systems
+JOI,GT Auxiliary Comp.,Auxiliary Components for Gas Turbines
+JOJ,DIR acquistion agree,Directed Purchases resulting from Acquisition Agreement
+JOK,invalid:A/B Coolers,invalid:Aluminium Block Coolers
+JOL,Piping,Piping
+JOM,Retail Valves,Retail Valves
+JON,Tailor-Made Valves,Tailor-Made Valves
+JOO,Compensators,Compensators
+JOP,Small / Spare Parts,"Small Parts, Spare Parts"
+JOQ,Turbine Insulation,Turbine Insulation
+JOR,Piping Insulation,Piping Insulation
+JOS,Silencer,Silencer
+JOT,Gas / Barrier Seals,Gas seals and barrier seals
+JOU,C-parts - Distribut.,C-parts - Distributor concept
+JOV,Dampers,Dampers
+JPA,MotorVehicle Product,"Products for Motor Vehicle Manufacture, Other"
+JPB,invalid:Steering,"invalid:Steel Steeing column, Complete steering wheel (Horn,"
+JPC,invalid:Locking Syst,invalid:Locking system for Motor Vehicles
+JPD,invalid:Airbag Syste,"invalid:Front airbag including Metal frame, airbag, Gas Gene"
+JPE,Fuel Management Sys.,Fuel Management System
+JPF,FrontPanel Electr.,Front Panel with Electronics
+JPG,FrontPanel w/o Elect,Front Panel without Electronics
+JQA,"Mining Equipm., oth.","Mining, metallurg. plant, rolling mill, foundry equipm., oth"
+JQB,invalid:Equipment f.,invalid:Equipment f. raw a. charge material pretreatment
+JQC,invalid:Equipment f.,invalid:Equipment f. metallurgical reduction process
+JQD,invalid:Equipment f.,invalid:Equipment f. NF metal production
+JQE,invalid:Equipment fo,invalid:Equipment for steel production and treatment
+JQF,invalid:Equipment f.,invalid:Equipment f. melting NF metal
+JQG,invalid:Equipment fo,invalid:Equipment for steel casting
+JQH,invalid:Equipment f.,invalid:Equipment f. casting NF metal
+JQI,invalid:Mill equipme,invalid:Mill equipment f. production and treatment of flat p
+JQJ,invalid:Equipment f.,invalid:Equipment f. production of rolled profiles
+JQK,invalid:Equipment f.,invalid:Equipment f. production of tubes
+JQL,Prod-EQ Wire Bars,Equipment f. production of wire/steel bars
+JQM,invalid:Equipment f.,invalid:Equipment f. forging
+JQN,invalid:Equipment f.,invalid:Equipment f. extruding (metal)
+JQO,invalid:Metallurg.Au,invalid:Metallurgical auxiliary equipment
+JQP,invalid:Equipment fo,invalid:Equipment for Foundry Plants
+JRA,"Installation, oth.","Installation (complete), Other"
+JRB,Infra.Inst. Logistic,Infrastructure installation logistic (complete)
+JRC,EnergyGenerat. Plant,Energy generation plant (complete)
+JRD,invalid:Infra.Inst.,"invalid:Infrastructure installation Environment, disposal (c"
+JRE,invalid:Industrial r,"invalid:Industrial refrigeration, heating facility (complete"
+JRF,Infra.Instal. Supply,"Infrastructure installation, distribution, supply (complete)"
+JRG,Prod./Assembly Plant,"Production plant, assembly plant, assembly station (compl.)"
+JRH,invalid:Chemical pro,invalid:Chemical process plant unit (complete)
+JRI,Infra.Instal. Safety,Infrastructure installation safety (complete)
+JRJ,invalid:Industrial t,invalid:Industrial thermoprocessing equipment (complete)
+JRK,invalid:Metallurgica,"invalid:Metallurgical plant, rolling mill, forge a. foundry"
+JRL,invalid:Surface tech,invalid:Surface technology (complete)
+JRM,invalid:Experimental,"invalid:Experimental plant, pilot plant (complete)"
+JRN,invalid:Petrochemica,"invalid:Petrochemical plant (general, complete)"
+JRO,invalid:Automation f,invalid:Automation f. plant section/process unit (complete)
+JSA,Sliding Bearing,Sliding Bearings
+JSB,"Sliding Bearing,Semi","Sliding bearings-parts, semi-finished part"
+JSD,Bearing Ring Seals,Bearing ring seals
+JSE,"SlideBearing,Hydro","Sliding bearings, hydrostatic and hydrodynamic"
+JSF,invalid:SlideBearing,"invalid:Sliding bearings, dry-running"
+JSP,invalid:Spheric. Pla,invalid:Spherical plain bearings
+JSQ,invalid:Linear Guide,"invalid:Linear guides, sliding"
+JST,invalid:Pedes./Flang,"invalid:Pedestal and flanged bearings, sliding seated"
+K,invalid:Electromecha,invalid:
+KAA,invalid:Electromecha,invalid:
+KB,invalid:Motors,invalid:
+KBA,"Motors, oth.","Motors, Other"
+KBB,Low-Voltage Motors,Low-Voltage Motors
+KBC,MV Motors,Medium-Voltage Motors
+KBD,MV Asynchron Motors,Medium Voltage Asynchron Motors
+KBE,3-Phase A.C. Motors,Three-Phase A.C. Motors
+KBF,Motor Components,Motor Components
+KBG,Roller Table Motors,Roller Table Motors
+KBH,Geared Motors,Geared Motors
+KBI,MV Synchron Motors,Medium Voltage Synchron Motors
+KBJ,invalid:Brush System,invalid:motor components
+KBK,"invalid:Collectors,",invalid:motor components
+KBL,invalid:Electromecha,invalid:Motors
+KBM,Direct Current Motor,Direct Current Motors
+KBN,Servo Motors,Servo Motors
+KBO,Servo-Synchron Motor,Servo-Synchron Motors
+KBP,Servo-DC-Motors,Servo-DC-Motors
+KBQ,Stepping Motors,Stepping motor
+KBR,Asynchronous Motors,Asynchronous Motors
+KC,invalid:Generators,invalid:
+KCA,"Generators, oth.","Generators, Other"
+KCB,Generator Components,Generator Components
+KCC,invalid:Hydroelectri,invalid:Hydroelectric Generators
+KCD,EmergencyPwrGenerat.,Emergency Power Generators
+KCE,invalid:Small Genera,invalid:Small Generators for Booster Sets
+KCF,GT Generators,Generators for Steam/Gas Turbines
+KCG,Gener.CircuitBreaker,Generator Circuit Breakers
+KCH,Generator Leads,Generator Leads
+KCI,Generator Protection,Generator Protection
+KD,invalid:Drive Engine,invalid:
+KDA,"Drive Techn., oth.","Drive Technology, others"
+KDB,Direct Current Drive,Direct Current Drives
+KDC,AC LV Converter,AC Low Voltage Converters
+KDD,AC MV Converter,AC Medium Voltage Converters
+KDE,invalid:Direct Conve,invalid:Direct Converters (Simovert D)
+KDF,invalid:Current-Cont,invalid:Current-Controlled Converters (Simovert A)
+KDG,Rectifiers,Rectifiers
+KDH,Actuators Compens EQ,Actuators for Compensation Equipment
+KDI,Power Controllers,Power Controllers
+KDJ,invalid:Inverters,invalid:dc thyristor housings
+KDK,invalid:Converters,invalid:frequency converters
+KDL,Excitation Circuits,Excitation Circuits
+KDM,Converter Components,Components for Converters
+KDN,invalid:Electromecha,invalid:Drive Engineering
+KDO,invalid:High Current,invalid:High Current Rectifiers
+KE,"invalid:Pumps, Blowe",invalid:
+KEA,"Pumps/Blowers, oth.","Pumps and Blowers, Others"
+KEB,Hydraulic Pumps,Hydraulic Pumps
+KEC,Vacuum Pumps,Vacuum Pumps
+KED,Pumps,Pumps
+KEE,Blowers,Blowers
+KEF,Gas Compressors,Gas Compressors
+KEG,Driv. Unit Compress.,Driven Unit Compressors
+KEH,Metering Pumps,Metering Pumps
+KEK,"Pumps, Propeller","Pumps, Propeller (for radiators)"
+KEL,Pumps f. Coolers,Pumps for coolers
+KEM,Fans,Fans
+KF,invalid:Switches,invalid:
+KFA,"Switches, oth.","Switches, Other"
+KFB,Toggle Switches,Toggle Switches
+KFC,Position Switches,Position Switches
+KFD,Pushbuttons,Pushbuttons
+KFE,Grouping Switches,Grouping Switches
+KFF,invalid:Bimetallic S,"invalid:glow-type igniters, ignition switch units, starters,"
+KFG,DETC (Off Load),De-Energized Tap Changer (Off Load)
+KFH,Mech. Limit Switches,Mechanical Limit Switches
+KFI,Rotary Switches,Rotary Switches
+KFJ,Programmable Switch,Programmable Switches
+KFK,Switches (Drawing),Switches according to drawing
+KFL,Sensor Switches,Sensor Switches
+KFM,tap changer (oil),step switch for transformators (oil)
+KFN,tap changer (vacuum),step switch for transformers (vacuum)
+KFO,tap changer (HVDC),step switch for transformers (HVDC)
+KFP,motor drive OLTC,motor drive step switch
+KG,invalid:Relays,invalid:
+KGA,"Min. Relays, others","Miniature Relays, Other"
+KGB,Min. GP Relays,"Miniature General Purpose Relays (power, signal, safety)"
+KGC,invalid:Reed Relays,invalid:Reed Relays
+KGD,invalid:PCB Signal R,invalid:PCB Signal Relays
+KGE,Min. Semi Relays,Miniature Semiconductor Relays
+KGF,invalid:PCB Automobi,invalid:PCB Automobile Relays
+KGG,invalid:PCB Safety R,invalid:PCB Safety Relays
+KGH,Access. Min. Relays,Accessories for Miniature Relays
+KGI,invalid:Injector Coi,invalid:Injector Coil
+KH,invalid:Switching De,invalid:
+KHA,Switch. Devices oth.,"Switching Devices, Other"
+KHB,HV circuit breaker,HV circuit breaker
+KHC,MV Switching Devices,Medium-Voltage Switching Devices
+KHD,LV Switching Devices,Low-Voltage Switching Devices
+KHE,Molded-Case Switch,Molded-Case Circuit Breakers
+KHF,invalid:Electromecha,invalid:Switching Devices
+KHG,invalid:Electromecha,invalid:Switching Devices
+KHH,Switchgears HV-Syst.,Switchgears for High Voltage Systems
+KHI,HV disc/earth switch,"HV disconnector, earthing switch"
+KHJ,invalid:Insulators f,invalid:
+KHK,invalid:Insulators f,invalid:
+KI,invalid:Electrical I,invalid:
+KIA,Electr.Inst.Material,"Electrical Installation Materials, Other"
+KIB,Sockets,Sockets
+KIC,Power cord plugs,Power cord plug & socket
+KID,invalid:Bells,invalid:Bells
+KIE,"Ducts, Raceways","Ducts, Raceways"
+KIF,Cable Tray Systems,Cable Tray Systems
+KIG,MV & HV Accessories,"Medium, High Voltage Cable Accessor., terminations, joints"
+KIH,invalid:Underfloor D,invalid:underfloor systems
+KII,invalid:False Floors,invalid:False Floors (Customer Project)
+KIJ,Conduits,Conduits
+KIK,Installation Equipm.,Installation Equipment
+KIL,Assembly Mat./Hardw.,Assembly Materials and Hardware
+KIM,Cable lugs,"Cable lugs, Cable couplings"
+KIN,"Sensors,Electr.Inst.",Sensors and Detectors for Electrical Installation
+KIO,MiniCircuit Breakers,Miniature and Residual Current-Operated Circuit Breaker
+KIP,Switchgear/ContrlDev,"Switchgear, Control Devices w/o Circuit Protection Devices"
+KIQ,Current ProtectDev.,Current and Overvoltage Protection Devices
+KIR,Small Distribt.Board,Small Distribution Boards
+KIS,Dist.Boards/MeterCab,Distribution Boards and Meter Cabinets
+KJ,"invalid:Contactors,",invalid:
+KJA,Contactors/Monitors,"Contactor and Monitoring Relays, Other"
+KJB,Contactor Relays,Contactor Relays
+KJC,Monitors,Monitors
+KJD,Flush-Mount Breakers,Flush-Mounting Miniature Circuit Breakers
+KJE,invalid:Electromecha,"invalid:Contactors, Monitors"
+KK,invalid:Household Ap,invalid:
+KKA,Household Appliances,"Household Appliances, Other"
+KKB,invalid:Washing Equi,"invalid:washing machines, driers"
+KKC,invalid:Dishwashers,invalid:dish cleaning equipment
+KKD,invalid:Refrigeratio,invalid:refrigerators
+KKE,Heating Equipment,Heating Equipment
+KKF,Small Appliances,Small Appliances
+KKG,Air Conditioners,Air Conditioners
+KKH,invalid:Products for,"invalid:built-in components, evaporators, condensers, compre"
+KLA,"Brakes, oth.","Brakes, Other"
+KLB,"BrakeEQ,Electrohydr.","Brake Equiment, Elektrohydraulic Systems"
+KLC,"BrakeEQ,Electropneu.","Brake Equiment, Elektropneumatic Systems"
+KLD,"BrakeEQ,Electromech.","Brake Equiment, Elektromechanical Systems, MG and others"
+KLE,"Brakes, Non-Electric","Brakes, Non Electric"
+KLF,Magnetic Track Brake,Magnetic Track Brake
+KMA,Mechatronic Products,"Mechatronic Products, Others"
+KMB,invalid:Overmolded L,invalid:Overmolded Leadframes
+KMC,invalid:Overmolded L,invalid:Overmolded Leadframes with bondable Surfaces
+KMD,invalid:Overmolded L,invalid:Sensor covers
+KME,invalid:Overmolded H,"invalid:ABS- , EPB-Housings"
+KMF,invalid:LF Antennas,invalid:PASE Antennas
+KMG,Injector Coils,Injector Coils
+KMH,invalid:Immobilizer,invalid:Immobilizer
+KMI,invalid:ABS Coils,invalid:ABS Coils
+KMJ,Electromagnets,Electromagnets
+M,invalid:Electrical P,invalid:
+MAA,invalid:Electrical P,invalid:
+MAG,invalid:Electrical P,invalid:
+MB,invalid:Power Suppli,invalid:
+MBA,"Power Suppl., Custom","Power Suppl., switchmode, Customer specific"
+MBB,Battery Energy Stor.,"fully equiped ""Container-Solution BESS „blackbox"""
+MBC,invalid:Solar Module,invalid:Solar Modules (Thin-Film)
+MBD,"Power Suppl., Catalo","Power Suppl., switchmode, Catalogue Products"
+MBE,invalid:Power Supply,invalid:network-dc units for devices
+MBF,Diesel Gen-Sets,Diesel-Driven Emergency Power Systems
+MBG,invalid:Electrical P,invalid:Power Supplies
+MBH,Solar Tech.(no Road),Solar Technology (not Road Traffic Technology)
+MBI,invalid:Charging Uni,"invalid:Charging Units up to 0,6 kVA"
+MBJ,"Charging units, rect","Charging units, rectifiers"
+MBK,Charg.Unit eMobility,"Charging units, rectifiers for eMobility"
+MBL,UPS System,"UPS System, uninterruptible power supply"
+MBM,Inverters,Inverters for Power Supply
+MBN,DC/DC converter (PCB,DC/DC converter (onboard PCB soldered)
+MBO,Din Rail Power Suppl,Din Rail Power Supplies SITOP
+MC,invalid:Storage Batt,invalid:
+MCA,"Storage Batteries, O","rechargeable industrial Batteries, Other, coincell"
+MCB,Appliance Batteries,"assembled small appliance batteries, small Akku-Pack,"
+MCC,invalid:Electrical P,invalid:Storage Batteries
+MCD,invalid:Electrical P,invalid:Storage Batteries
+MCE,invalid:Charging Uni,invalid:for storage batteries
+MCF,invalid:Accessories,"invalid:racks, service equipment"
+MCG,Batteries - Stationa,Batteries - Stationary (Lead and NiCd)
+MCH,Batteries - Vehicula,Batteries - Vehicular (Lead and NiCd)
+MCI,invalid:NiCd Batteri,invalid:NiCd Batteries over 10 Ah ( Stationary)
+MCJ,invalid:NiCd Batteri,invalid:NiCd Batteries over 10 Ah ( Vehicular)
+MCL,Lithium-Ion Battery,"Liion-Battery,-Cell,-Modul,-Rack(not BESS container=MBB"
+MD,"invalid:Reactors, In",invalid:
+MDA,"Windings PCB, others","Windings and filters mounted on PCB, others"
+MDB,Inductors PCB,Inductors mounted on PCB or similar size/design
+MDC,EMC filters,EMC filters
+MDD,invalid:Inductors ot,"invalid:Chokes and Inductors mounted on PCB (plug-in, QC, sc"
+MDE,Transf/Sensors PCB,Transformers and C/V sensors on PCB or similar size/design
+MDF,Filters PCB,Filters mounted on PCB or similar size/design
+MDG,"Filters (DI MC,KACO)","Special chokes/filters for DI MC, KACO"
+MDH,invalid:Electromagne,invalid:Electromagnets
+MDI,invalid:HVDC Smoothi,invalid:HVDC Smoothing React
+MDJ,invalid:Line Traps,invalid:Line Traps
+MDK,invalid:Chipinductor,invalid:Chipinductors
+MDL,invalid:Current tran,invalid:Current / Voltage Transfomers mounted on PCB
+MDM,invalid:Transformer,invalid:Transformer THT (excl. Current Transformers)
+MDN,invalid:Transformer,invalid:Transformer SMT (excl. Planar- and Current Transform
+MDO,invalid:Planar trans,invalid:Planar transformer mounted on PCB
+MDP,invalid:Cores Nanocr,invalid:Cores (Nanocrystalline and Amorphous)
+MDQ,Magnetic Cores nPCB,Magnetic cores non-PCB
+MDR,invalid:Comm. transf,"invalid:Communicationstransformer (e.g. LAN, Ethernet) mount"
+MDS,Coils PCB,Coils on PCB or similar size/design
+MDT,invalid:LP CCT Modul,invalid:LP CCT Modules
+ME,invalid:Transformers,invalid:
+ME1,invalid:Transf. Medi,invalid:Transformers Medium Voltage (primary voltage > 1kV)
+ME2,Filterchokes nPCB,Filterchokes (L+C+R System) nPCB
+ME3,Reactor nPCB,Reactor/Choke (incl. compensation) nPCB
+ME4,"invalid:Reactor, Com","invalid:Reactors for Compensation Systems, Oil-Cooled"
+ME5,invalid:Reactor liqu,invalid:Reactor/Choke liquid-cooled (water/oil) nPCB
+ME6,invalid:Line Traps,invalid:Line Traps
+MEA,Transf Wind. nPCB,Transf. and Windings nPCB (other)
+MEB,SmallTransf<1kV nPCB,Small Transf. <1kV nPCB
+MEC,invalid:Transf.<16kV,"invalid:Transformers (<16kVA, >250VA)"
+MED,invalid:Transform. (,invalid:Transformers (>16kVA)
+MEE,invalid:Transformers,invalid:transformers with ferrite core
+MEF,invalid:Transformers,invalid:transformers with ferrite core
+MEG,invalid:Planar Multi,invalid:transformers with ferrite core
+MEH,Transducer nPCB,Current/Voltage Transducer/Sensors nPCB
+MEI,Dry Transf >1kV wat,Dry-Type water-cooled Transf. converter-duty >1kV nPCB
+MEJ,Dry Transf >1kV air,Dry-Type air-cooled Transf. converter-duty >1kV nPCB
+MEK,Cast Transf >1kV pw,Dry-Type cast-resin/VPI Transf. power-distribution >1kV nPCB
+MEL,invalid:CastResin Tr,invalid:Cast-Resin Transformers > 3.15 MVA for Power Distrib
+MEM,invalid:Cast-Res.Tr.,invalid:Cast-Resin Transf. f. Converter Operation
+MEN,invalid:OilTransfPD<,invalid:Oil Transform. Power Distribution <=3.15MVA
+MEO,invalid:Oil Trafo>3.,invalid:Oil Transformers > 3.15 MVA to 30 MVA for Power Dist
+MEP,Oil Transf pw,Oil Transformers power-distribution all-ratings
+MEQ,invalid:Oil Transf A,invalid:Oil Transformers AUXiliary all-ratings
+MER,invalid:Oil Trafo>3.,invalid:Oil Transformers for Converter Operation > 3.15 MVA
+MES,Oil Transf converter,Oil Transformers converter-duty all-ratings
+MET,Special Transf nPCB,Special Transf. nPCB
+MEU,Accessories Transf,Accessories Transf. nPCB
+MEV,"invalid:Chokes, Iron","invalid:Chokes, Iron Core"
+MEW,CT/VT Transf high,CT/VT >35kV (high) Current/Voltage Instr.Transf. nPCB
+MEX,CT/VT Transf medium,CT/VT >1kv <35kV (medium) Current/Voltage Instr.Transf. nPCB
+MEY,CT/VT Transf low,CT/VT <1kV (low) Current/Voltage Instr.Transf. nPCB
+MEZ,"invalid:Chokes, Coro","invalid:Chokes, Corovac"
+MF,invalid:Electrical C,invalid:
+MFA,"Electr. Comp., oth.","Electrical Components, Other"
+MFB,Tubes,Tubes
+MFC,Lasers,Lasers
+MFD,invalid:Ferrites,"invalid:cores, soft ferrites, hard ferrites, plastic-bound f"
+MFE,Carbon,Carbon
+MFF,invalid:Split Tape-W,invalid:cores
+MFG,Rare Earth Magnets,Rare Earth Magnets
+MFH,Cast-Resin Insulator,Cast-Resin Insulators
+MFI,Silicone Insulators,Silicone Insulators
+MFJ,Glass Insulators,Glass Insulators
+MFK,Ceramic Insulators,Ceramic Insulators
+MFL,hybrid insulators,hybrid insulators
+MFM,invalid:Toroidal cor,invalid:Toroidal cores nanocrystalline
+MG,invalid:High-voltage,invalid:
+MGA,"HV Components, oth.","High-Voltage Components, Other"
+MGB,HV Resistors,High-Voltage Resistors
+MGC,HV Capacitors,High-Voltage Capacitors
+MGD,HVFuses,High-Voltage Fuses
+MGE,invalid:Switching Sp,invalid:Switching Spark Gaps
+MGF,Arresters,Arresters
+MGG,Protective Devices,"Protective Devices, Other"
+MGH,Bushing,Non condenser type bushing
+MGI,"bush.<72,5kV OIP Sil","Bushings capacitors type <= 72,5 kV OIP Silicon"
+MGJ,"bush.<72,5kV OIP Por","Bushings capacitors type <= 72,5 kV OIP Porcelain"
+MGK,bush. HVDC (>800kV),Bushings HVDC (>800 kV)
+MGL,Gas-Isolation-Trans,Gas-Insulated Transmission Lines and accessories
+MGN,"Bush.<72,5kV RIP SIL","Bushings capacitors type <= 72,5 kV RIP/RIS Silicon"
+MGO,"Bush.<72,5kV RIP POR","Bushings capacitors type <= 72,5 kV RIP/RIS Porcelain"
+MGP,Bush. <245kV OIP SIL,Bushings capacitors type <= 245 kV OIP Silicon
+MGQ,Bush. <245kV OIP POR,Bushings capacitors type <= 245 kV OIP Porcelain
+MGR,Bush. <245kV RIP SIL,Bushings capacitors type <= 245 kV RIP/RIS Silicon
+MGS,Bush. <245kV RIP POR,Bushings capacitors type <= 245 kV RIP/RIS Porcelain
+MGT,Bush. <550kV OIP SIL,Bushings capacitors type <= 550 kV OIP Silicon
+MGU,Bush. <550kV OIP POR,Bushings capacitors type <= 550 kV OIP Porcelain
+MGV,Bush. <550kV RIP SIL,Bushings capacitors type <= 550 kV RIP/RIS Silicon
+MGW,Bush. <550kV RIP POR,Bushings capacitors type <= 550 kV RIP/RIS Porcelain
+MGX,Bush. <800kV OIP,Bushings capacitors type <= 800 kV OIP
+MGY,Bush. <800kV RIP/RIS,Bushings capacitors type <= 800 kV RIP/RIS
+MH,invalid:Switchgear,invalid:
+MHA,"Switchgear, oth.","Switchgear, Other"
+MHB,HV Switchgear (Air),"High-Voltage Switchgear, Conventional (Air)"
+MHC,"HV Switchg.,GIS(SF6)","High-Voltage Switchgear, GIS (SF6)"
+MHD,MV Switchgear (Air),"MV Switchgear, Air-Insulated Circuit Breaker Technology"
+MHE,invalid:Med.-voltage,invalid:
+MHF,MV Switchgear (Gas),"MV Switchgear, Gas-Insulated Circuit Breaker Technology"
+MHG,LV-Switchgear,"LV-Switchgear, Withdrawable & Non-Withdrawable"
+MHH,invalid:Low-Voltage,invalid:low-voltage switchgear
+MHI,LVReactivCurrCompens,Low-Voltage Reactive Current Compensation Equipment
+MHJ,Direct Voltage Syst.,Direct Voltage Systems
+MHK,Switchgear Accessory,Switchgear Accessories
+MHL,Build+LVDistri_Board,Building & LV Distribution Boards
+MHM,Assembled PMC System,Assembled PMC Systems & MCC (with electr. Components)
+MHN,invalid:Switchgear D,invalid:built-in equipment and shop services
+MHO,invalid:Electrical P,invalid:Switchgear
+MHP,MVReactivCurrCompens,MV-Reactive Current Compensation Equipment
+MHQ,Containeris. Station,Containerised Station
+MHR,MV Load-Break (Air),"MV Switchgear, Air Insulated Load-Break Switching Technology"
+MHS,MV Load-Break (Gas),"MV Switchgear, Gas Insulated Load-Break Switching Technology"
+MHT,LV Bus Bars,"LV Bus Bars for Power Current, w/o Switchgears"
+MHU,HV / MV Bus Bars,"HV / MV Busbars for Power Current, w/o Switchgears"
+MHX,Generator SWG VCB,MV Generator Switchgear Vacuum Circuit Breaker Technology
+MHY,Generator SWG SF6,MV Generator Switchgear SF6 Gas Circuit Breaker Technology
+MI,invalid:Low-voltage,invalid:
+MIA,invalid:Low-Voltage,"invalid:permanently installed equipment, slide-in modules, r"
+MIB,Small Distri. Boards,Small Distribution Boards
+MIC,Jumper.Distri.Boards,Jumpering Distribution Boards
+MID,invalid:Electrical P,invalid:Low-voltage Distributors
+MJ,invalid:Fuses,invalid:
+MJA,"Fuses, oth.","Fuses, Other"
+MJB,D-Type Fuses,D-Type Fuses
+MJC,L.V.H.B.C Fuses,Low-Voltage High-Breaking-Capacity (L.V.H.B.C) Fuses
+MJD,Fine-Wire Fuses,Fine-Wire Fuses
+MJE,MINIZED Fuses,MINIZED Fuses
+MJF,NEOZED Fuses,NEOZED Fuses
+MJG,Cylindrical Fuses,Cylindrical Fuses
+MJH,invalid:Electrical P,invalid:Fuses
+MJI,HV Fuses,High Voltage Fuses
+MK,invalid:Plug-in Conn,invalid:
+MKA,"Connectors, others","Connectors, others"
+MKB,D-Sub Connectors,D-Sub Connectors
+MKC,BtB / Backplane / PH,BtB / Backplane / Pin header
+MKD,invalid:DIN 41612 Co,invalid:insulation displacement connections
+MKE,invalid:Electrical P,invalid:Plug-in Connectors
+MKF,invalid:IDC Connecto,invalid:rectangular plug-in connectors
+MKG,Coaxial Connectors,Coaxial Connectors
+MKH,invalid:Electrical P,invalid:Plug-in Connectors
+MKI,BtW / WtW,BtW / WtW
+MKJ,"invalid:PCB (>2,54mm","invalid:Board to board, wire to board, wire to wire (catalog"
+MKK,Modular Jacks Plugs,Modular Jacks and Plugs
+MKL,Circular Connectors,Circular Connectors
+MKM,invalid:Electrical P,invalid:Plug-in Connectors
+MKN,IC-Sockets,IC-Sockets
+MKO,FFC / FPC / CIC,FFC / FPC / CIC
+MKP,One time demand,"Project, on time demand"
+MKQ,Heavy-Duty Connector,Heavy-Duty Connectors
+MKR,invalid:Intelligent,"invalid:d-sub with integrated esd protection, bus connector"
+MKS,Customized Connector,"tool based, customer specific developed connectors"
+MKT,invalid:Electrical P,invalid:Plug-in Connectors
+MKU,I/O Connectors,I/O Connectors
+MKV,Single Contacts,Single Contacts
+MKW,Memory Card Systems,Memory Card Systems
+MKX,invalid:Customized C,"invalid:plug in modules, front connector system, fuse box, r"
+MKY,Installation TB,Installation Terminal Blocks
+MKZ,PCB Terminal Blocks,PCB Terminal Blocks
+ML,invalid:Fiber-optic,invalid:
+MLA,FiberOpticComponents,"Fiber-Optic Components, Other"
+MLB,FiberOpt.Transmitter,Fiber-Optic Transmitters
+MLC,invalid:Fiber-Optic,"invalid:analog, digital"
+MLD,invalid:Electrical P,invalid:Fiber-optic Components
+MLE,Fibre-Optic Plugs,Fibre-Optic Plugs
+MLF,invalid:Fiber-Optic,invalid:Fiber-Optic Distributors
+MLG,invalid:Fiber-Optic,invalid:Fiber-Optic Splice Closures
+MLH,invalid:Pigtails,invalid:Pigtails
+MLI,invalid:Fiber-Optic,invalid:Dispersion Compensating Modules
+MLJ,invalid:Fiber-Optic,invalid:Fiber-Optic Filters
+MLK,invalid:Fiber-Optic,invalid:Fiber-Optic Modulators/Drivers/Wavelenghtlockers
+MLL,invalid:Fiber-Optic,invalid:Fiber-Optic Passive Optics
+MLM,invalid:Fiber-Optic,invalid:Fiber-Optic Pumplaser Modules
+MLN,invalid:Fiber-Optic,invalid:Fiber-Optic Transceivers
+MLO,invalid:Fiber-Optic,invalid:Fiber-Optic Fiber Amplifiers
+MLP,invalid:Fiber-Optic,invalid:Fiber-Optic Transponders
+MLQ,Electr.Optical Modul,Fiber-Optic Electro-Optical Modules
+MLX,Fiber-Optic-Ca&-Coup,Fiber Optic CA & Coupler & Attenuator
+MLY,invalid:Attenuator,invalid:Attenuator
+MLZ,invalid:Fiber-Optic,invalid:Fiber-Optic Coupler
+MM,invalid:Preassembled,invalid:
+MMA,"CA, other","Cable Assemblies, other"
+MMB,invalid:Preassembled,"invalid:flexible cables, power cables"
+MMC,invalid:Preassembled,invalid:Preassembled Ribbon Cables
+MMD,invalid:Cable Harnes,"invalid:Cable Harnesses, Preassembled"
+MME,invalid:Stranded Con,"invalid:Stranded Conductors, Preassembled"
+MMF,"invalid:Bus Cables,",invalid:copper cables for instrumentation and controls
+MMG,invalid:Fibre-optic,"invalid:Fibre-optic Cable, Preassembled"
+MMH,invalid:System Cabli,invalid:Plug in modules / front connector system / System Ca
+MMI,Standard Cords,Standard Cords and Multimedia Cable Assemblies
+MMJ,invalid:Jumpers,invalid:Jumpers
+MMK,Flat Flexible & Jump,Flat Flexible Cables and Jumpers
+MML,Wire Harnesses,Wire Harnesses & CA with Components
+MMM,Hook Up Wire&Overmol,Hook Up Wire and Overmolded Cable Assemblies
+MMN,invalid:Energy / Hig,invalid:Energy / High Voltage Cable Assemblies
+MMO,"Pw Cords, Low&High",Power Cords & Low & High Voltage Cable Assemblies
+MMP,RF Cable Assemblies,RF Cable Assemblies
+MMQ,CA with Components,Cable Assemblies with Components
+MMR,invalid:Overmolded C,invalid:Overmolded Cable Assemblies
+MMS,invalid:Sipac/Sivapa,invalid:Sipac/Sivapac Cable Assemblies
+MMT,invalid:Multimedia C,invalid:Multimedia Cable Assemblies
+MMU,invalid:Power Cords,invalid:Power Cords
+MN,invalid:Lamps,invalid:
+MNA,"Lamps, oth.","Lamps, Other"
+MNB,invalid:Electric Lam,"invalid:Electric Lamps, Halogen Lamps"
+MNC,invalid:Discharge La,invalid:HID lamps
+MND,invalid:Light emitti,invalid:Optical Semiconducters
+MNE,invalid:Fluorescent,invalid:Fluorescent Lamps
+MNF,Incandesc. Lamps(GL),Incandescent Lamps (General Lighting)
+MNG,invalid:Halogen Lamp,invalid:Halogen Lamps (General Lighting)
+MNH,invalid:High Intensi,invalid:High Intensity Discharge (HID) Lamps (General Lighti
+MNI,invalid:Fluorescent,invalid:Fluorescent Lamps (General Lighting)
+MNJ,invalid:Compact Fluo,invalid:Compact Fluorescent Lamps (General Lighting)
+MNK,invalid:Special Lamp,invalid:Special Lamps (General Lighting)
+MNL,invalid:Headlamps -,invalid:Headlamps - HID (Automotive Lighting)
+MNM,Headlamp Halo (Auto),Headlamps - Halogen (Automotive Lighting)
+MNN,Headlamp Conv,Headlamps - Conventional
+MNO,invalid:Auxiliary an,invalid:Auxiliary and Special Lights (Automotive Lighting)
+MNP,invalid:Halogen Lamp,invalid:Halogen Lamps (Photo-Optic)
+MNQ,Specal Light (Photo),Special Lights (Photo-Optic)
+MNR,invalid:Compact Fluo,invalid:Compact Fluorescent Lamp Pinbased
+MNS,invalid:CFL Burner,invalid:CFL Burner
+MNT,invalid:Light Manage,invalid:Light Management Systems
+MO,invalid:Lighting Tec,invalid:
+MOA,Lighting Tech (Ext),Lighting Technology and Management Systems Customer Project
+MOB,Indoor Lumin. Ext,Indoor Luminaires and Lighting Fixtures (Customer Project)
+MOC,Outdoor Lumin. Ext,Outdoor Luminaires and Lighting Fixtures (Customer Project)
+MOD,Emergncy Lightng Ext,Emergency Lighting (Customer Project)
+MOE,Special Luminaires,"Industrial, Technical and Special Luminaires"
+MOF,invalid:Lighting Acc,invalid:reflectors
+MOG,invalid:Electronic B,"invalid:Electronic Ballasts, Transformers"
+MOH,invalid:Conventional,invalid:Conventional Ballasts and Magnetic Transformers
+MOI,invalid:Electronic B,invalid:Electronic Ballasts for Fluorescent Lamps
+MOJ,invalid:Electronic B,invalid:Electronic Ballasts for Integrated Fluorescent Lamps
+MOK,invalid:Electronic B,invalid:Electronic Ballasts for High Pressure and Halogen La
+MOL,LED Modules,Led (Light Emitting Diodes) Modules
+MOM,invalid:Consumer Lum,invalid:Retail luminaires
+MON,invalid:LED Luminair,invalid:LED indoor luminaires
+MOO,LED Luminair outdoor,LED Luminaires outdoor
+MOP,invalid:UV/IR Applic,"invalid:Airpurifier, Waterpurifier"
+MOQ,LED Retrofit lamps,LED Retrofit lamps
+MOR,invalid:LED Driver &,"invalid:LED driver, LED power supply, Optotronic"
+MOS,LED Systems Display,LED Systems/Modules for Display Optik Applications
+MOT,invalid:LED Systems/,invalid:Automotive LED Systems and modules for forward light
+MOY,Rapid Prototyping,Rapid Prototyping
+MP,invalid:Communicatio,invalid:
+MPA,IT Com Devices and A,"IT Com Devices and Accessories, Other - Internal Demand"
+MPB,IT Land-Line Telepho,IT Land-Line Telephones - Internal Demand
+MPC,invalid:Mobile Telep,"invalid:Cellular phones, Cell Phones"
+MPD,IT Mobile Accessorie,IT Mobile Accessories Telephones - Internal Demand
+MPE,Comm. Devices (ext),Communication Devices (Ext. Demand)
+MPF,CommDevAccessory ext,Accessories for Communication Devices (Ext. Demand)
+MPG,Radio Technology,Radio Technology
+MPH,invalid:Telephone Ex,invalid:Telephone Exchange Systems
+MPI,Intercom Systems,Intercom System Devices and Emergency Call Stations
+MPJ,invalid:Light Signal,invalid:Light Signaling Systems
+MPK,Antennas,Antennas
+MPL,invalid:Electrical P,invalid:Communication Devices and Accessories
+MPM,invalid:Chargers for,invalid:Chargers for Mobile Telephones
+MPN,Comm. Prod. Energy,Communication Products for the Energy Industry
+MPO,Base Station,Base Station
+MPP,invalid:Switch Stati,invalid:Switch Station for Radio Access Network
+MPQ,invalid:IT ODM CP Co,invalid:Cordless Voice
+MPR,PA VA systems,"Public Address, Voice Alarm, and Emergency Sound Systems"
+MQ,invalid:Automation E,invalid:
+MQA,Autom. Technology(1),"Automation Technology (1), other"
+MQB,Program.LogicControl,Programmable Logic Controllers
+MQC,ControlSyst. Modules,Modules for Control Systems
+MQD,invalid:ISKAMATIC Mo,invalid:ISKAMATIC Modules
+MQE,Teleperm ME/MEA/XP,Teleperm ME / MEA / XP Technology
+MQF,invalid:Teleperm M T,"invalid:system components, hard- and software components for"
+MQG,Process Control Sys.,Process Control Systems
+MQH,"Modules, Mechanical","Modules and Subassemblies, Mechanical"
+MQI,"Modules, Electr-Mech","Modules and Subassemblies, Electromechanical"
+MQJ,"Sinumerik, Simodrive","Sinumerik, Simodrive"
+MQM,PC-based Controller,PC-based Controller
+MQN,MMI Licences OEM,MMI Licences for OEM -business
+MQO,MMI Hardware-Plattf.,MMI Hardware-Plattform
+MQP,MMI Peripherials,MMI Peripherials
+MR,invalid:Automation T,invalid:
+MRA,Autom. Technology(2),"Automation Technology (2), Other"
+MRB,Unit Control Tech.,Unit Control Technology
+MRC,Controls Steam Turbo,Instrumentation and Controls for Steam Turbo Sets
+MRD,Controls Gas Turbo,Instrumentation and Controls for Gas Turbo Sets
+MRE,Telecontrol Systems,Telecontrol Systems
+MRF,Building Autom.Comp.,Building Automation Components
+MRG,Monitoring,Monitoring
+MRH,invalid:Mosaic Techn,invalid:control-room technology
+MRI,ContrPanel Built-Ins,Built-In Devices for Control Panels
+MRJ,Control-Room Equipm.,Control-Room Equipment
+MRK,Programming Devices,Programming Devices
+MRL,Diagnostic Equipment,Diagnostic Equipment
+MRM,Geno-Protection,"Power System, Generator and Motor Protection"
+MRN,Telecontrol Techn.,"I&C, Telecontrol, Measuring and Recording Techniques"
+MRO,Meters,Meters
+MRP,PCC Containers,PCC Containers
+MRQ,invalid:Turbine Cont,invalid:Turbine Controls
+MRR,invalid:By-pass Cont,invalid:By-pass Controls
+MRS,GeneratorMonitorSys.,Generator Monitoring Systems
+MRT,Turbine Monitor.Sys.,Turbine Monitoring Systems
+MRU,invalid:Turbine Test,invalid:Turbine Testing Equipment
+MRV,invalid:Flue-Gas and,invalid:Flue-Gas and Combustion-Gas Measuring Devices
+MS,invalid:Media Techno,invalid:
+MSA,"Media Techn., oth.","Media Technology, Other"
+MSB,invalid:Studio Equip,invalid:Studio Equipment
+MSC,invalid:Playback Equ,invalid:Playback Equipment
+MSD,Loudspeakers,Loudspeakers
+MSE,invalid:Microphones,invalid:Microphones
+MSF,invalid:Receiver Cap,invalid:Receiver Capsules
+MSG,invalid:Acoustic Acc,invalid:sound recording tapes
+MSH,Presentation Techn.,Presentation Technology
+MSI,"TV EQ, Videoconf. EQ","Television Equipment, Video conferencing equipment"
+MSJ,Comp. Imaging Techn.,Components for Imaging Technology
+MSK,"invalid:Headphones,","invalid:Headphones, Video conferencing equipment"
+MT,invalid:Alarm System,invalid:
+MT1,Linear Heat Detector,"Linear Heat Detectors, Fibrolaser Systems and Accessories"
+MT2,SCADA TK Systems,"SCADA, automation & station management systems (DSPM)"
+MTA,SecuritySystems(ext),"Security and Fire Safety Systems, Others (Ext. Demand)"
+MTB,Fire Alarm Ctrl(ext),Fire Alarm Control and Indicating Panel (Customer Projects)
+MTC,Manual Call Points,Manual Call Points and Pull stations
+MTD,Entry Systems(ext),Entry Systems and Accessories (Ext. Demand)
+MTE,Fence/GateSys.(Proj),"Fence, Gate and Non-Credentialed Barrier Systems (External)"
+MTF,Screen./Scann. Syst.,Screening and Scanning Systems and Accessories
+MTG,Fire/Smoke Detectors,Fire and Smoke Detectors and Accessories
+MTH,Optical Alert Device,Optical or Combination Optical/Acoustic Alerting Devices
+MTI,Intrusion Central,Intrusion Central and Components
+MTJ,Detectors Intrusion,Intrusion Detectors and Sensors
+MTK,Perimeter System,Perimeter Systems and Components
+MTL,Magnetical Contact,Magnetical Contact
+MTM,Time Keeping System,Time Keeping Systems
+MTN,Asp. Smoke Detector,Aspirating Smoke Detector Systems and Accessories
+MTO,Acoustic AlertDevice,Acoustic Alerting Devices
+MTP,Door Magnet,Door Magnet
+MTQ,UV/IR/Beam Detectors,UV/IR/Flame/Beam Detectors of Fire and Smoke
+MTR,Nurse Call Systems,Nurse Call Systems
+MTS,FireExtinguish.Fluid,Fire Extinguishing Fluid
+MTT,CCTV Cameras,CCTV and Video Surveillance Cameras (all types)
+MTU,Credentialed Barrier,Credentialed Barrier Systems and Components
+MTV,CCTV Signal Devices,CCTV and Video Surveillance Signal Distribution Devices
+MTW,SW VideoSurveillance,Video Surveillance Application Software
+MTX,CCTV Recorders,CCTV and Video Surveillance Recorders
+MTY,CCTV Accessories,CCTV and Video Surveillance Accessories
+MTZ,SafetyEQ Turbine ext,Safety equipment for turbines (Ext. Demand)
+MU,invalid:Road Traffic,invalid:
+MUA,Road Traffic Techn.,"Road Traffic Technology, other"
+MUB,Sensors,Sensors
+MUC,Variable MessageSign,Variable Message Signs
+MUD,Pedest.InterruptDev.,Pedestrian Interrupt Devices
+MUE,Traffic Components,Traffic Computers and Components
+MUF,invalid:Comp. Public,invalid:Components for Local Passenger Service
+MUG,Parking Ticket Mach.,Parking Ticket Machines
+MUH,Signal Lamps,Signal Lamps
+MUI,Detectors,Detectors
+MUJ,Indicator Boards,"Indicator Boards, Displays"
+MUK,invalid:Blister Ligh,invalid:Blister Lights
+MUL,invalid:Elevation Co,invalid:Elevation Control Systems
+MUM,Solar Panels,Solar Panels for Mobility Traffic (road & rail) solutions
+MUN,Barrier Systems,Barrier Systems
+MUO,invalid:Static Signs,invalid:Static Signs
+MUP,invalid:Contrast Dia,invalid:Contrast Diaphragms
+MUQ,Contr.Cabinet (Base),Control Cabinets with Base
+MV,invalid:Railway Traf,invalid:
+MV1,Rail WLAN Radio,"Rail Radio Broadband systems, WLAN, non-vital radio"
+MV2,"Rail TETRA, MC Radio","Rail Critical Vital Radio Systems TETRA, DMR, analogue radio"
+MV3,Signal heads,Signal heads w and w/o lighting
+MV4,Signal Posts,Signal Posts
+MV5,Signals (Complete),Signals (complete)
+MV6,Detection Sys. Rail,Specialized detection systems for rail automation
+MVA,Railway Traffic Tech,"Railway Traffic Technology, other"
+MVB,Displays,Displays
+MVC,Drive Power Conv.,Drive Power Converters and Housings
+MVD,Auxiliary Power Unit,Auxiliary Power Unit
+MVE,Container n.Equipped,"Containers, Equipment Carriers, Not Equipped"
+MVF,Container Equipped,"Containers, Equipment Carriers, Equipped"
+MVG,ControlBoards Equip.,"Control Boards, Equipped"
+MVH,invalid:Ticket Syste,invalid:ticket endorsers
+MVI,Training Equipment,Training Equipment
+MVJ,invalid:Traffic Comp,invalid:Traffic Computers
+MVK,Crossing Systems,Crossing Systems
+MVL,"RailVehicle,Complete","Rail Vehicles, Complete"
+MVM,OnBoard InfoSystems,On-Board Information Systems
+MVN,"Electrical EQ, oth.",Other Electrical Equipment
+MVO,invalid:Train Contro,invalid:Train Control Equipment
+MVP,Train/Drive Contr.EQ,Train and Drive Control Equipment
+MVQ,Train Safety Systems,Train Safety Systems
+MVR,Current Collectors,Current Collectors
+MVS,invalid:Network Filt,invalid:Network Filters
+MVT,"Power Supplies, Rail","Power Supplies, Railway Applications"
+MVU,Drive Circuits,Drive Circuits
+MVV,invalid:Signal boxes,invalid:modular interlockings
+MVW,Wheelsets,Wheelsets
+MVX,Catanary Components,Catanary Components
+MVY,Heating/AC/Ventilat.,"Heating, Air Condition, Ventilation Systems"
+MVZ,TractionConv./Contr.,Traction Converters and Controllers
+MW,invalid:Airport Syst,invalid:
+MWA,"Airport Systems, oth","Airport Systems, Other"
+MWB,Airfield Lighting,Products/Systems for Airfield Lighting
+MWC,invalid:Products/Sys,invalid:Products/Systems for Aircraft Ground Control
+MWD,invalid:Automatic Ai,invalid:Automatic Aircraft Parking
+MWE,invalid:Meteorologic,invalid:Meteorological Systems and Devices for Airports
+MWF,invalid:Radar System,invalid:Radar Systems for Airports
+MWG,invalid:Navigational,invalid:Navigational and Electronic Landing Aids
+MWH,invalid:CommSystem A,invalid:Communication Systems for Airports
+MWI,invalid:Other System,invalid:Other Systems for Air Traffic Control
+MWJ,invalid:Information/,invalid:Information/Indicator Systems for Airports
+MWK,SafetyContr.Sys.Airp,Safety Control Systems for Airports
+MWL,invalid:400-Hz On-Bo,invalid:400-Hz On-Board Power Supplies
+MWM,invalid:Passenger Tr,invalid:Passenger Transport Systems for Airports
+MWN,BaggageSyst. Airport,Baggage Transport Systems for Airports
+MWO,FreightSyst. Airport,Freight Transport Systems for Airports
+MWP,invalid:Equipment fo,invalid:Equipment for Aircraft Servicing and Maintenance
+MWQ,invalid:Special Vehi,invalid:Special Vehicles for Airports
+MWR,invalid:Oth. Prod. A,invalid:Other Products for Airports
+MX,invalid:Medical Engi,invalid:
+MXA,"Medical Tech., oth.","Medical Technology, other"
+MXB,"XRay Equipm., Basic","X-Ray Equipment, Basic"
+MXC,"Ultrasound EQ, Basic","Ultrasound Equipment, Basic"
+MXD,Patient Positioning,Patient Positioning Systems
+MXE,Imaging Computer Med,Imaging Computers/Image Processing for Medical Technology
+MXF,Therapy Planing Sys.,Therapy Planning Systems
+MXG,Control Systems Med,"Control Systems, Patient-Oriented"
+MXH,Physio.Measuring Sys,Physiological Measuring Systems
+MXI,SystemOperations Med,System Operations fuer Medical Technology
+MXJ,System Controls Med,System Controls for Medical Technology
+MXK,Cooling Systems Med,Cooling Systems for Medical Technology
+MXL,Buyback Med. Devices,Buyback of medical devices
+MXM,Surface Coils,Surface Coils
+MXN,Magnet Systems MR,Magnet Systems for Magnetic Resonance
+MXO,US Transducer,Ultrasound Transducer
+MXP,invalid:Ultrasound T,"invalid:Ultrasound Transducer, Therapy"
+MXQ,Indicator System Med,Indicator Systems for Medical Technology
+MXR,Navi/Posit. Syst Med,Navigation/Postitioning Systems for Medical Technology
+MXS,Operating Room EQ,Operating Room Equipment and Accessories
+MXT,"XRay Generator, Diag","X-Ray Generators, Diagnosis"
+MXU,Medical Vans,Medical Vans
+MXV,"XRay Tubes, Diagn.","X-Ray Tubes, Diagnosis"
+MXW,Audiological Instr.,Audiological Instruments
+MXX,Detectors XRay,Detectors for X-Radiation
+MXY,XRay Image Amplifier,X-Ray Image Amplifiers
+MXZ,Nuclear Med. / Syst.,Nuclear Medicine and Systems & Accessories
+MZA,"MED TradingGoods,oth","Healthcare Trading Goods, other"
+MZB,Injectors,Injectors
+MZC,Computed Radiograph.,Computed Radiographie
+MZD,Imager/Laser Camera,Imager / Laser Camera
+MZE,HF-Cabin,HF-Cabin
+N,invalid:Electronic P,invalid:
+NAA,invalid:Electronic P,invalid:
+NB,invalid:Resistors,invalid:
+NBA,"Resistors, Other","Resistors, Other (incl. Shunt / Metal Strip)"
+NBB,"Resistors, THT",Leaded Resistors PCB-mounted (THT)
+NBC,invalid:Leaded Resis,invalid:Leaded Resist. thickfilm PCB-mounted
+NBD,"Res, thinfilm SMD",Resistors thinfilm SMD
+NBE,"Res, thickfilm SMD",Resistors thickfilm SMD
+NBF,"Res, SMD Melf",Resistors SMD Melf
+NBG,Varistors,Varistors
+NBH,Thermistors,Thermistors
+NBI,"Res, Variable",Variable Resistors
+NBJ,Resistor Networks,Resistor Networks
+NBK,Resistor assemblies,Resistor assemblies
+NBL,Power Res non-PCB,Power Resistors non-PCB-mounted
+NBM,invalid:Leaded Resis,invalid:Leaded Resist. thinfilm PCB-mounted
+NBN,invalid:Film Resisto,invalid:Film Resistors non-PCB-mounted
+NBS,Shunt,Reistor f. measurments of electrical current current sensing
+NBT,invalid:Shunt Res. <,invalid:Shunt Resistor <=10Watt
+NBV,invalid:Energy Varis,invalid:High Energy Varistors / High voltage protection devi
+NC,invalid:Capacitors,invalid:
+NCA,"Cap, Others","Capacitors, Other"
+NCB,"Cap, Al low power","Al Cap low power SMD, radial, axial and (Snap-In <=100V)"
+NCC,"Cap, Tantalum",Tantalum Electrolytic Capacitors
+NCD,invalid:Metallized P,invalid:metallized paper low-loss metallized-dielectric capa
+NCE,"EDLC,  PCB mounted",EDLC (Supercaps) PCB-mounted
+NCF,"Cap, Film on PCB",Film Capacitors PCB-mounted
+NCG,"Cap, Ceramic SMD",Ceramic Capac. SMD
+NCH,"Cap, Ceramic THT",Ceramic Capac. leaded
+NCI,"Cap, Variable",Variable Capacitors
+NCJ,invalid:Capacitor Ne,invalid:Capacitor Networks
+NCK,Power Film Caps,Film Capacitors high Power  non-PCB-mounted
+NCL,"Cap, Al high power",Al-Cap high power (Screw & Snap-in >100V)
+NCM,invalid:EDLC non PCB,invalid:EDLC (Supercaps) non-PCB-mounted
+ND,invalid:Radio-freque,invalid:
+NDA,"RF Components, oth.","Radio-Frequency (RF) Components, Other"
+NDB,Crystals,Crystals
+NDC,Oscillators,Oscillators
+NDD,Resonators,Resonators
+NDE,invalid:RF ICs,invalid:RF ICs
+NDF,invalid:Filters THT,invalid:Filters THT (excl. Common Mode Choke)
+NDG,invalid:RF Reactors,"invalid:rfi reactors, smoothing chokes, rfi filters"
+NDH,RF Transmitters,RF Transmitters
+NDI,RF Amplifiers,RF Amplifiers
+NDJ,invalid:RF Receivers,invalid:RF Receivers
+NDK,RF Antennas,RF Antennas
+NDL,invalid:Filters SMT,"invalid:Filters SMT (e.g. Chip Ferrite Beads, LC Chip Filter"
+NDM,invalid:RF Filter Co,invalid:RF Filter Components / Network filters
+NE,invalid:Discrete Com,invalid:
+NEA,Discrete Components,"Discrete Components, Others"
+NEB,Diodes and Rectifier,Diodes and Rectifiers
+NEC,Small Signal Trans,Small Signal Transistors
+NED,Power Transistors,Power Transistors
+NEE,invalid:Rectifiers,invalid:SMD Products
+NEF,invalid:Thyristors,invalid:SMD Products
+NEG,Opt.Transc.w/o cable,Optical Transceivers w/o cable
+NEH,invalid:RF Component,invalid:RF Components (Diodes and Transistors)
+NEI,invalid:Electronic P,invalid:Discrete Components
+NEJ,LED,Light Emitting Diodes (LED)
+NEK,Optocoupler,Optocoupler
+NEL,invalid:Semiconducto,invalid:Semiconductor Switches
+NF,invalid:ASICs,invalid:
+NFA,"ASICs, Other","ASICs, Other"
+NFB,Digital ASICs,Digital ASICs
+NFC,"ASSP, ASCP",Application specific standard products
+NFD,invalid:ASIC Mixed-s,invalid:
+NFE,invalid:Mixed Signal,invalid:Mixed Signal CMOS
+NFF,Progr.Logic IC,"Programmable Logic ICs (PLDs, FPGAs)"
+NFG,invalid:Mixed Signal,invalid:Mixed Signal BCD
+NFH,invalid:Analog ASIC,invalid:Analog ASIC
+NFI,invalid:RF CMOS/SiGe,invalid:RF CMOS/SiGe
+NFJ,Mixed Signal ASICs,Mixed Signal CMOS/BiCMOS/BCD
+NG,invalid:Linear Compo,invalid:
+NGA,Analog  Others,"Analog Components, Other"
+NGB,Power Management,Power Management
+NGC,Amplifiers ICs,Amplifiers & Comparators
+NGD,Clock & Timing,Clock & Timing
+NGE,Interface ICs,Interface ICs
+NGF,Data Converters,Data Converters
+NGG,Drivers,Driver Components
+NGH,Digital Isolators,Digital Isolators
+NH,invalid:Logic Compon,invalid:
+NHA,Logic Components,"Logic Components, Other"
+NHB,Standard Logic ICs,Standard Logic ICs
+NHC,invalid:Programmable,invalid:Programmable Logic ICs
+NHD,invalid:New Logic IC,invalid:
+NHE,"invalid:Logic ICs, O",invalid:
+NI,invalid:Other Compon,invalid:
+NIA,"Comm. ICs, others","Communication ICs, others"
+NIB,Comm. wireless ICs,Communication wireless ICs
+NIC,Time Sens. Network,Time Sensitive Network
+NID,invalid:Baseband ICs,invalid:Baseband ICs
+NIE,invalid:Interface IC,invalid:
+NIF,invalid:Multimedia I,invalid:Multimedia ICs
+NIG,Hybrid Circuits,Hybrid Circuits
+NIH,invalid:Multi-Chip M,invalid:Multi-Chip Modules
+NII,invalid:Unpackaged I,invalid:Unpackaged ICs
+NIJ,invalid:LED Chips,"invalid:InGaAlP chips, InGaN chips, GaN chips"
+NIK,invalid:TSN chips (w,"invalid:GaAsP chips, GaP chips"
+NIL,invalid:Advanced Sil,invalid:pixeldetector
+NIM,invalid:Optoelectron,"invalid:BiPolar IC, BICMOS ASICs, LTV"
+NIN,invalid:High Brigthn,"invalid:InGaAlP chips, InGaN chips, GaN chips"
+NJ,invalid:Memories,invalid:
+NJA,"Memories, oth.","Memories, Other"
+NJB,DRAM,DRAM
+NJC,DRAM Modules,DRAM Modules
+NJD,SRAM FAST (< 55 ns),SRAM FAST (< 55 ns)
+NJE,SRAM SLOW(>= 55ns),SRAM SLOW (>= 55 ns)
+NJF,invalid:NV-RAM,invalid:Non Volatile RAM
+NJG,"NOR-Flash, parallel","NOR-Flash, parallel"
+NJH,invalid:EPROM,invalid:EPROM
+NJI,invalid:OTP-ROM,invalid:OTP-ROM
+NJJ,EEPROM,EEPROM
+NJK,invalid:Mask-ROM,invalid:Mask-ROM
+NJL,Memory Cards,Memory Cards
+NJM,"invalid:NAND-Flash,","invalid:NAND-Flash, seriell"
+NJN,NAND Flash,NAND Flash
+NJO,"invalid:NOR-Flash, s","invalid:NOR-Flash, seriell"
+NJP,SSDs,Solid State Disk Drives (SSDs)
+NK,invalid:Micro Compon,invalid:
+NKA,"Micros, others","Micro Components, Other"
+NKB,"MCU, Microcontroller","MCU, Micro Controller Unit"
+NKC,"MPU, Micro Processor","MPU, Micro Processor Unit"
+NKD,DSP,"DSP, Digital Signal Processor"
+NKE,Peripherals - ICs,Peripherals - ICs
+NKF,Security chips,Security chips
+NL,invalid:Printed Boar,invalid:
+NLA,PCB/others,PCB (NL*) – Not covered by any other ESN
+NLB,PCB/1layer/non-FR4,PCB non-FR4 material based Single-Sided-Board
+NLC,invalid:PCB Silver-T,invalid:Silver through hole technology
+NLD,PCB/2layer FR4,PCB FR4 material based 2-Layer board
+NLE,PCB/4layer FR4,PCB FR4 material based 4-Layer board
+NLF,PCB/6layer FR4,PCB FR4 material based 6-Layer board
+NLG,PCB/8layer FR4,PCB FR4 material based 8-Layer board
+NLH,PCB/10layer FR4,PCB FR4 material based 10-Layer board
+NLI,PCB/12layer FR4,PCB FR4 material based 12-Layer board
+NLJ,PCB/ >12layer FR4,PCB >12-Layer FR4 material based board
+NLK,invalid:PCB Backplan,invalid:PCB Backplanes
+NLL,Flex-PCB/PI-based,Flex-PCB/PI-based
+NLM,PCB HDI,PCB HDI/sequential build-up/laser drilled FR4
+NLN,invalid:Ceram.Circ.,invalid:Ceramic Circuit Carriers
+NLO,invalid:Electronic P,invalid:Printed Boards
+NLP,invalid:PCB Silver-C,invalid:Silver cross over technology
+NLQ,invalid:Heat Sink PC,invalid:Heat Sink PCB (PCB bonded to an aluminum plate with
+NLR,RigidFlex PCB/FR4&PI,RigidFlex PCB/throughout FR4 & PI layers
+NLS,invalid:Metal based,invalid:Metal based PCB/laminated full metal layer
+NLT,invalid:TIM for LED',invalid:TIM for LED's
+NLU,Semiflex PCB/FR4,Semi-Flex PCB/Z-axis routing (Standard or HDI)
+NM,invalid:Electronic M,invalid:
+NMA,invalid:Electronic M,"invalid:Electronic Modules and Subassemblies, Other"
+NMB,invalid:PCBA Hybrid/,invalid:PCBA Hybrid/Mixed or THT only
+NMC,invalid:Printed Circ,invalid:also smd
+NMD,invalid:PCBA incl. H,invalid:PCBA incl. Housing
+NME,EMS Electronic-Manu.,"Electronic-Manufacturer-Service Product (EMS Product), PCBA"
+NMF,invalid:Systems,invalid:Systems
+NMG,invalid:Original-Des,"invalid:Original-Design-Manufacturing Product, (Odm-Product)"
+NMH,invalid:PCBA SMD,invalid:PCBA SMD
+NMI,Elec. Cat.comp.(R&D),"Electronic catalogue components f. small-, modelmarket (R&D)"
+NMO,ODM Original-Design,"Original-Design-Manufacturing-Product (ODM-Product), PCBA"
+NN,invalid:Data Process,invalid:
+NNA,"PC,Notebook (ext.)","Tablet, PC, Notebook, Workstation (external demand)"
+NNB,invalid:Desktop/Towe,"invalid:tower,  desktop, pc"
+NNC,invalid:Notebook,invalid:Notebook
+NND,invalid:Workstation,invalid:incl. spares for Workstations (External Demand) and
+NNE,invalid:Workstations,invalid:Workstations UNIX
+NNF,"Server,Blades (ext.)","Server, Blade Systems (external demand)"
+NNG,invalid:Servers UNIX,invalid:Servers UNIX
+NNH,invalid:Mainframes B,invalid:Mainframes BS2000
+NNI,invalid:POS Systems,invalid:POS Systems
+NNJ,invalid:POS System P,invalid:POS System Peripherals
+NNK,invalid:Organizer,"invalid:Handhelds, PDA's, Palmtops"
+NNL,invalid:Storage,invalid:
+NNM,invalid:MP3 Devices,invalid:MP3 Devices
+NNN,invalid:Industrial P,invalid:Incl. spares for Industrial-PC's/ SIMATIC PC (Rack-
+NNO,"IT Tablets, PC, Note","IT Tablets, PC, Notebook - Internal Demand"
+NNP,invalid:Workstation,invalid:incl. spares for Workstations (Internal Demand) and
+NNQ,"IT Server, Bladesyst","IT Server, Bladesystems, Racks - Internal Demand"
+NNR,invalid:Industrial P,invalid:incl. spares for Industrial-PC's/ SIMATIC PC (Rack-
+NO,invalid:Data Process,invalid:
+NO1,"Flatscreen, oth.","Flatscreen, others"
+NO2,Flatscreens Med,Flatscreen Medical Applications
+NO3,Stor/HD comp. (ext.),"Storage systems, hard drive components (external demand)"
+NO4,invalid:IT Periphera,"invalid:IT Peripherals - Keyboard, Mouse, USB-Equipment, Cab"
+NO5,IT Storagesystems -,IT Storagesystems - Internal Demand
+NO6,IT-Peripherals (no p,IT-Peripherals (no phones) - Internal Demand
+NO7,invalid:IT Monitors,"invalid:incl. spares for IT Monitors, TFT, Plasma (Internal"
+NOA,HW Periperals (ext.),Hardware peripherals (external demand)
+NOB,Motherboards,Motherboards
+NOC,HMI components,HMI front cover and HMI components
+NOD,invalid:Optical Disk,"invalid:worm, mod, cd-rom, cdr, dvd, jukebox, CD-DA, CD-Audi"
+NOE,invalid:Magnetic Dis,"invalid:hard disks, removable hard disks, raid systems, Flop"
+NOF,invalid:Magnetic Tap,"invalid:dat, streamer, Tape decks"
+NOG,invalid:Backlight In,invalid:Backlight Inverter / Backlight Converter
+NOH,invalid:Monochrome M,invalid:Monochrome Monitors
+NOI,invalid:Color Monito,"invalid:Standard Monitors, Industrial CRT Monitors and Displ"
+NOJ,Passive Displays,Passive Displays
+NOK,invalid:Passive Disp,"invalid:LCD module, VFD module"
+NOL,Active Displays,Active (TFT or OLED) Display Module/Panel
+NOM,invalid:Keyboards an,"invalid:key cap overlays,"
+NON,Special Keyboard HMI,Special Keyboards for HMI Application
+NOO,invalid:Flat Bed -/,"invalid:document scanners, scanners for POS systems, Industr"
+NOP,invalid:OLED Display,invalid:OLED and amorphe OLED panels
+NOQ,invalid:Film Digitiz,invalid:
+NOR,Touchdisplay,Display with assembled or integrated Touch
+NOS,HMI System,"HMI with display, keyboard and/or touch incl. PCBA as module"
+NOT,"Input Devices, oth.","Input Devices, Other"
+NOU,invalid:Electronic P,invalid:Data Processing Components
+NOV,invalid:Laser Camera,invalid:
+NOW,Digital Cameras,Digital Cameras
+NOX,invalid:UPS-Systems,invalid:UPS-Systems for IT/Telecommunications
+NOY,"Monitor, Videowalls","Monitor, Videowalls, Rear Projection"
+NOZ,invalid:Large Displa,"invalid:Large Displays > 25 inches (incl. 16:9; Plasma, LED)"
+NP,invalid:Controllers,invalid:
+NPA,Controllers/Cards,"Controllers and Cards for Computers, Others"
+NPB,Network Controllers,Network Controllers
+NPC,Disk Controllers,Disk Controllers
+NPD,invalid:EIDE Control,invalid:
+NPE,invalid:SCSI Control,invalid:
+NPF,invalid:ISDN Control,invalid:
+NPG,invalid:Fax Modem Co,invalid:
+NPH,Video Controllers,Video Controllers
+NPI,invalid:Audio Contro,invalid:sound cards
+NPJ,Gateway 3rdPartySys.,Gateways to 3rd-party-systems
+NPM,invalid:CPU Processo,invalid:CPU Processor Equipment  Mainframe and Midrange
+NQ,invalid:Printers,invalid:
+NQA,"invalid:Printer, Plo","invalid:incl. spares for printer, plotter, MultiFunctionalDe"
+NQB,invalid:Ink Jet Prin,invalid:Label printer
+NQC,invalid:Laser Printe,invalid:Laser Printers
+NQD,invalid:Plotters,invalid:Large format Printers
+NQE,invalid:Electronic P,invalid:Printers
+NQF,invalid:Industrial P,invalid:Industrial printers for Industrial applications (Mat
+NQG,"invalid:Printer, Plo","invalid:incl. spares for printer, plotter, MultiFunctionalDe"
+NR,invalid:Network Prod,invalid:
+NRA,Net.Equipm. (ext.),Network Equipment (external demand)
+NRB,"invalid:Gateways, LA",invalid:
+NRC,invalid:Routers,invalid:Routers
+NRD,"invalid:Switches, Hu","invalid:Switches, Hubs, Bridges"
+NRE,"invalid:Gateways, WA",invalid:
+NRF,"invalid:Routers, WAN","invalid:Routers, WAN"
+NRG,"invalid:Switches, WA","invalid:Switches, WAN"
+NRH,invalid:Network Acce,"invalid:cables, connectors, components for lan and wan"
+NRI,invalid:Network Mana,invalid:Network Management Products
+NRJ,"invalid:Hubs, Bridge",invalid:
+NRK,invalid:Network Comp,invalid:
+NRL,invalid:Industrial N,invalid:Industrial Network Components / Interfaces
+NRM,"IT Networkproducts,","IT Networkproducts, others - Internal Demand"
+NS,invalid:Sensors,invalid:
+NSA,"Sensors, Other","Sensors, Other"
+NSB,Sensor Pressure,Pressure Sensors
+NSC,invalid:Distance Sen,"invalid:GPS, Proximity sensors"
+NSD,Sensor Temperature,Temperature Sensors
+NSE,invalid:Acceleration,invalid:Acceleration Sensors
+NSF,Sensor Speed,Speed Sensors
+NSG,invalid:Sensors For,"invalid:Gyroscope, Inclination sensors"
+NSH,invalid:Torque Senso,invalid:
+NSI,invalid:Sensors For,"invalid:Torque, Rotational speed"
+NSJ,Sensor Flow,Flow Sensors
+NSK,invalid:Electronic P,invalid:Sensors
+NSL,invalid:High Pressur,invalid:for gasoline and diesel injection
+NSN,Sensor Gas,Gas Sensors
+NSO,invalid:Hall-Sensors,invalid:Hall-Sensors
+NSP,invalid:Transponders,invalid:Transponders
+NSQ,Sensors 4 CameraApps,Sensors For Camera Applications
+NSR,Sensor Module,Sensor Module
+NSS,Sensor Optical,Optical Sensors
+NSU,Sensor Humidity,Sensors For Humidity
+NTA,ID/Tracking Products,"Identification (ID) and Tracking Products, other"
+NTB,invalid:Biometric Sc,invalid:Biometric Scan Device
+NTC,Biometric Systems,Biometric Systems and Scanners
+NTD,invalid:Biometric Me,invalid:Biometric Medium
+NTE,ID Document Reader,ID Document Readers and Scanners (non-biometric)
+NTF,ID Document Printer,ID Document Printers and Accessories
+NUA,"Power Semicond., oth","Power Semicond., others"
+NUB,Power Diodes,Power Diodes
+NUD,IGBT modules,IGBT modules
+NUE,Rectifier modules,Rectifier modules
+NUF,"Thyristors,GTO,IGCT","Thyristors, GTO, IGCT"
+NUG,Power Semicond. Chip,Power Semicond. Chips
+NUH,"IPM, int Powermodule","IPM, intelligent Power Modules"
+NUI,invalid:MetCeramicSu,invalid:metallized ceramic substrates for power modules (e.g
+NUJ,SiC/GaN devices,"Gallium Nitride(GaN) Silicon Carbid (SiC) - diodes, MOSFETs"
+O,invalid:Testing and,invalid:
+OAA,invalid:Testing & Me,invalid:
+OB,invalid:Measuring In,invalid:
+OBA,"Meas Instr mech, oth","Measuring Instr. geom./mech. Quantities, Other"
+OBB,invalid:Measuring In,invalid:
+OBC,Measur.Instr. Dimens,"Measuring Instruments for Width, Thickness, Length"
+OBD,invalid:Measuring In,invalid:
+OBE,invalid:Measuring In,"invalid:Revolutions, Speed"
+OBF,invalid:Measuring In,invalid:
+OBG,invalid:Measuring In,invalid:
+OBH,invalid:Measur.Instr,"invalid:Measuring Instruments for Surface Area, Evenness"
+OBI,invalid:Measuring In,invalid:
+OBJ,invalid:Measuring In,"invalid:Measuring Instr. Strength, Tensile Force, elasticity"
+OBK,invalid:Measuring In,invalid:
+OBL,Meas Instr Weight,Measuring Instr. Weight
+OBM,invalid:Level Meters,invalid:
+OBN,invalid:Flow-rate Me,invalid:
+OBO,invalid:Testing & Me,invalid:Measuring Instruments for Geom./Mech. Quantities
+OC,invalid:Measuring In,invalid:
+OCA,Meas Instr Elect/Mag,"Measuring Instr. electrical/magnetic Quantities, Other"
+OCB,Meas Instr Power,"Measuring Instr. Multimeters, Voltmeter, Ammeters, Shunt"
+OCC,Oscilloscope,"Oscilloscopes, Spectrum analysers, Signal generators"
+OCD,invalid:Voltmeters,invalid:
+OCE,invalid:Ammeters,invalid:
+OCF,invalid:Electron Mic,invalid:scanning electron microscopes
+OCG,invalid:Emulators,invalid:Simulation of Electrical Wiring
+OCH,Measur.Instr. Comm.,Measuring Instruments for Communication
+OCI,invalid:Measuring In,"invalid:Universal timer/counter, synthesizer, frequency stan"
+OCJ,Meas InstrProtection,Measuring Instr. Protection
+OCK,invalid:Accessories,"invalid:Test prods, power supplies, probe heads, plastic and"
+OD,invalid:Measuring In,invalid:
+ODA,Meas Instr Opt/Dynam,"Measuring Instr. optical/dynamic Quantities, Other"
+ODB,invalid:Measuring In,invalid:arc detection devices
+ODC,Meas Instr Dynamic,Measuring Instr. dynamic Quantities
+ODD,Meas Instr Flow,Measuring Instruments for Flow
+ODE,Meas Instr Level,Measuring Instr. Level
+OE,invalid:Measuring In,invalid:
+OEA,Meas InstMat.Charact,"Measuring Instr. Material Characteristics (incl. Acc), Other"
+OEB,Gas Analysis Equipme,"Gas Analysis Equipment, incl. Accessories"
+OEC,Meas Instr Temperat.,Temperature Measuring Instruments
+OED,Meas Instr Density,Density Measuring Equipment
+OEE,Meas Instr Process,Measuring Instr. Process-/Fluidity Analysis
+OEF,invalid:X-Ray Spectr,invalid:X-Ray Spectrometer
+OEG,invalid:Testing & Me,invalid:Measuring Instruments for Material Characteristics
+OEH,invalid:Accoustic Te,invalid:Accoustic Test Devices
+OEI,General Test Devices,General Test Devices
+OEJ,invalid:Test Devices,invalid:Test Devices for Development
+OEK,Meas Instr Pressure,Measuring Instr. Pressure
+OF,invalid:Electrical /,invalid:Electrical / Mechanical Meter Systems
+OFA,"Meter Systems, oth.","Electrical / Mechanical Meter Systems, Others"
+OFB,Electricity meter,Electricity Meters to calculate energy usage
+OFC,invalid:Testing & Me,invalid:Electrical Meter Systems
+OG,invalid:Non-electric,invalid:
+OGA,Measur.Dev. Time Rec,"Measuring Devices for Time Recording, Other"
+OGB,invalid:Thermoelemen,invalid:
+OGC,invalid:Manometer Co,invalid:
+OGD,Time System / Clocks,"Time Systems, Electric Clocks"
+OGE,invalid:Testing & Me,invalid:Non-electrical Measuring Instruments and Gauges
+OH,invalid:Measuring Tr,invalid:
+OHA,invalid:Measuring Tr,invalid:
+OHB,invalid:Pressure Tra,invalid:
+OHC,invalid:Temperature,invalid:
+OHD,invalid:Transducers,invalid:
+OHE,invalid:Transducers,invalid:
+OHF,invalid:Testing & Me,invalid:Measuring Transducers
+OI,invalid:Measuring an,invalid:
+OIA,"Test system PCB, oth","Meas. Testing Instr  PCBs, Components, Semicond., oth"
+OIB,invalid:Semiconducto,invalid:
+OIC,invalid:Semiconducto,invalid:
+OID,invalid:Metrology Eq,invalid:
+OIE,invalid:Physical Ana,invalid:
+OIF,invalid:Tester Equip,invalid:
+OIG,invalid:Semiconducto,invalid:
+OIH,invalid:Handlers,invalid:
+OII,invalid:Testing & Me,invalid:Measuring and Testing Instruments for Semiconductors
+OIJ,invalid:Test systems,"invalid:Test systems for Semiconductors, incl. Accessories"
+OIK,invalid:Test systems,"invalid:Test systems for Components, incl. Accessories"
+OIL,invalid:Test systems,"invalid:Function tester, VXI-Tester, Test systems for Printe"
+OIM,invalid:Inspection S,"invalid:Optical Inspection systems, x-ray Inspection systems"
+OIN,invalid:Burn In Test,invalid:Burn In Test Systems
+OJ,invalid:Measuring In,invalid:
+OJA,invalid:Measuring In,"invalid:Plastic and Metal Pointers for Indicating equipment,"
+OJB,invalid:Consumables,invalid:
+OJC,invalid:Testing & Me,invalid:Measuring Instrument Accessories
+OJD,invalid:Protective G,"invalid:analog, digital measuring"
+OJE,invalid:Protective G,invalid:
+OJF,invalid:Indicators a,invalid:Indicators and Recorders
+OJG,invalid:Pointers,invalid:
+OJH,invalid:Shut-off Val,"invalid:Shut-off Valves, Cables, Mountings"
+OK,invalid:Measuring In,invalid:
+OKA,invalid:Measuring In,invalid:
+OKB,invalid:Binary Senso,invalid:
+OKC,invalid:Analog Senso,invalid:
+OKD,invalid:Analysis Equ,invalid:
+OKE,invalid:Positioning,invalid:
+OKF,invalid:Temperature,invalid:
+OKG,invalid:Pressure Dif,invalid:
+OKH,invalid:Emulators,invalid:
+OKI,invalid:Testing & Me,"invalid:Measuring Instruments, Other"
+OL,invalid:Electrical C,invalid:
+OLA,Electr. Controllers,"Electrical Controllers, Other"
+OLB,Buffer Amplifiers,Buffer Amplifiers
+OLC,invalid:Point/Step/C,invalid:
+OLD,Compact Controllers,Compact Controllers
+OLE,invalid:Dimmers,invalid:
+OLF,invalid:Testing & Me,invalid:Electrical Controllers
+OM,invalid:Actuators an,invalid:
+OMA,"Actuators, oth.","Actuators and actuator controls, other"
+OMB,Actuators (electr.),"Actuators, Electrical incl. Accessories"
+OMC,"invalid:Actuators, E","invalid:Actuators, Electrohydraulic incl. Accessories"
+OMD,"invalid:Actuators, E",invalid:positioners
+OME,invalid:Accessories,invalid:
+OMF,invalid:Variable Spe,"invalid:HVAC Speed Drives, IP20, IP54"
+OMG,Control Fittings,Control Fittings
+OMH,Control Valves,Control Valves
+OMI,Fluid Valves,Fluid Valves
+OMJ,Ball Valves,Ball Valves
+OMK,Butterfly Valves,Butterfly Valves
+OML,Other Valves,Other Valves (detail description acc to VDMA)
+OMM,Gate Valves > 3 inch,Gate-/Globe-/Check Valves > 3 inch
+OMN,ControlValves Energy,Control Valves for Power Generation
+OMO,Gate Valves < 3 inch,Gate-/Globe-/Check Valves < 3 inch
+ON,invalid:Control Syst,invalid:
+ONA,Contr/ClosedLoop Sys,"Control Systems and Closed-Loop Systems, Other"
+ONB,Control Modules,Control Modules
+ONC,Motor Controls,Motor Controls
+OND,Temperature Controls,Temperature Controls
+ONE,Transformer Modules,Transformer Modules
+P,"invalid:Tools, Machi",invalid:
+PAA,"invalid:Tools, Machi",invalid:
+PB,invalid:Standard Too,invalid:
+PBA,Standardtools,Standardtools
+PBB,invalid:Standard dri,"invalid:Catalogue goods; e.g. grooved bits, circle cutter, t"
+PBC,invalid:Standard mil,"invalid:Catalogue goods; e.g. threading dies, milling tools"
+PBD,Clamp.tech. n.ma.rel,Clamping technology - non-machine related
+PBE,invalid:Carbide Tool,invalid:Carbide Tools
+PBF,invalid:Measuring eq,invalid:Measuring equipment
+PBG,invalid:Pneumatic to,"invalid:Blast fitting tools, compressors, rotary threading t"
+PBH,invalid:Power-Pneuma,invalid:Power tools and Pneumatic tools (handheld)
+PBI,Toolboxes,Toolboxes
+PBJ,"invalid:Tools, Machi",invalid:Standard Tools
+PBK,"Soldering, Welding",Soldering and Welding
+PBL,invalid:Standard Ins,invalid:catalogue items
+PBM,invalid:Standard Scr,"invalid:threading dies, screw taps, screw cutter"
+PBN,invalid:Standard bro,invalid:Rasps
+PBO,invalid:Cutt.tech. n,invalid:Grinding and Cutting technology - non-machine relate
+PBP,invalid:Grinding med,"invalid:Catalogue goods; e.g. abrasive papers, abrasive belt"
+PC,invalid:Special Tool,invalid:
+PCA,Spec.Tools(notCNC),"Spec.Tools(non mach.rel.a.CNC-cont.),Patterns,Devices,Others"
+PCB,Patterns for Casting,Patterns for Casting
+PCC,invalid:Patterns for,invalid:Patterns for Forging
+PCD,Patterns for Dies,Patterns for Dies
+PCE,"Patterns, oth.","Patterns, Other"
+PCF,invalid:Devices for,invalid:Devices for Casting
+PCG,invalid:Devices for,invalid:Devices for Forging
+PCH,invalid:Devices for,invalid:Devices for Dies
+PCI,"Devices, oth.","Devices, Other"
+PCJ,Stamping Tools,Stamping Tools
+PCK,Injection Mold. Dies,Injection Molding Dies
+PCL,Pressing Tools,Pressing Tools
+PCM,Hot-Press Tools,Hot-Press Tools
+PCN,"invalid:Tools, Other","invalid:Tools, Other"
+PCO,"Drills,Countersinker","Drilling,Countersinking Tools(mainly mach.-rel.a.CNC-contr.)"
+PCP,Mills(mach.rel.CNC),Mills(mainly machine-related and CNC-controlled)
+PCQ,Indexable insert,Indexable insert
+PCR,invalid:Reaming Tool,invalid:Reaming Tool with indexable or with non-indexable cu
+PCS,Broachg.T.(mach.CNC),Broaching Tools(mainly machine-related and CNC-controlled)
+PCT,Threadg.T.(mach.CNC),Threading Tools(mainly machine-related and CNC-controlled)
+PCU,Grindg.W.(mach.CNC),Grinding Wheels(mainly machine-related and CNC-controlled)
+PCV,Chuck Tools,"Chuck Tools, Tensioning Devices"
+PCW,Tool Holders(mach.),Tool Holders(mainly machine-related and CNC-controlled)
+PCZ,Access.CuttingTools,Accessories Cuttg.Tools(mainly machine-rel.a.CNC-controlled)
+PD,invalid:NC Machines,invalid:
+PDA,Electronic Prod. EQ,"Electronic Production Equipment, Other"
+PDB,AGV,Automated guided vehicle systems (AGVs)
+PDC,invalid:NC Boring Ma,invalid:NC Boring Machines
+PDD,invalid:NC Milling M,invalid:NC Milling Machines
+PDE,invalid:NC Grinding,invalid:NC Grinding Machines
+PDF,invalid:NC Welding M,"invalid:e-welding devices, oxyacetylene welding devices, mig"
+PDG,invalid:NC Laser Mac,invalid:NC Laser Machines
+PDH,invalid:NC Nipple Ma,invalid:NC Nipple Machines
+PDI,invalid:NC Folding M,invalid:NC Folding Machines
+PDJ,Autom.InsertionMach.,Automatic Insertion Machines
+PDK,SolderingMach.(soft),Soldering Machines (Softsoldering)
+PDL,Assembly Cell EP,Assembly Cell for Electronic Production
+PDM,Handling Autom. EP,Handlingautomation for Electronic Production
+PDN,Screen Printers,Screen Printers
+PDO,invalid:Stencils for,invalid:incl. spare parts
+PDP,invalid:Underscreen,invalid:Underscreen Cleaning Rolls
+PDQ,invalid:Manual Assem,invalid:Manual Assembly System
+PDR,Laser Marking,Laser Marking
+PDS,invalid:Varnishing M,"invalid:protective lacquer, solder mask, solder resist"
+PDT,invalid:Packaging Ma,invalid:Packaging Machines  (Electronic Production)
+PDU,invalid:Cleaning Uni,"invalid:Cleaning unit, plasma cleaning"
+PE,invalid:Non-NC Machi,invalid:
+PEA,Mech.Prod. Machinery,Mechanical Production Machinery (other)
+PEB,Lathes,Lathes
+PEC,invalid:Drilling Mac,"invalid:horizontal boring, drilling machines (stationary) ,"
+PED,"Mill., Mach. Cent.","Milling Machines, stationary Machining Centers"
+PEE,"Grinding Mach.,stat.","Grinding Machines, stationary"
+PEF,Welding Machines,Welding Machines
+PEG,Sheet Metal Machines,Sheet Metal Processing Machines (mechanical)
+PEH,invalid:Mixing Machi,"invalid:stirring device, agitator, kneading machine"
+PEI,Assembly Autom. MP,Assembly Automation for Mechanical Production
+PEJ,invalid:Foundry Mach,invalid:Foundry Machines (Metal)
+PEK,invalid:Coating Unit,"invalid:pickling plants, varnishing, galvanization, powder c"
+PEL,Inject.Molding Mach.,Injection Molding Machines (Plastic)
+PEM,invalid:Cable Assemb,invalid:wire cutter machines
+PEN,Coiling Machines,Coiling Machines
+PEO,Heat Treatment,Heat Treatment
+PEP,"3D, AM, 3D-Print","3D, AM, 3D-Print"
+PEQ,invalid:Balancing Eq,invalid:Balancing Equipment (high speed)
+PER,invalid:Packaging Ma,invalid:Packaging Machines (Mechanical Production)
+PES,invalid:Lamp Product,invalid:bulb production
+PET,invalid:Machining Ce,invalid:Machining Centers
+PEU,Laser Proc. Machines,Laser Processing Machines
+PEV,invalid:Spark Machin,invalid:Spark Machining
+PEW,SurfaceTreat.(Mech.),Surface Treatment (Mechanical)
+PEX,invalid:Impregnating,invalid:Impregnating Unit
+PEY,invalid:Cleaning Uni,invalid:Cleaning Unit
+PF,invalid:Construction,invalid:
+PFA,Constr Eng. CustProj,"Construction Engineering, Other (Customer Project)"
+PFB,FirePrevEqu CustProj,Fire Prevention Equipment (Customer Project)
+PFC,Grounding Equipment,Grounding Equipment
+PFD,Elect Inst. CustProj,Electrical Installations (Customer Project)
+PFE,Heating System (Ext),Heating Systems (Customer Project)
+PFF,AC System (Ext),Air Conditioning Systems (Customer Project)
+PFG,Water Cond Sys (ext),Water Conditioning Systems (Ext. Demand)
+PFH,"Passenger Lift,(ext)",Passenger Lifts (Ext. Demand)
+PFI,invalid:Crane Equipm,invalid:
+PFJ,invalid:Transporting,invalid:
+PFK,Concrete Substation,Concrete-Type Substations
+PFL,"invalid:Tools, Machi",invalid:Construction Engineering
+PFM,Chiller (ext),"Chillers (water, air, or evaporatively cooled) (ext)"
+PG,invalid:Frontend Equ,invalid:
+PGA,Frontend SemiCond.,"Frontend Equipment for Semiconductor Production, Other"
+PGB,invalid:Lithographic,invalid:stepper equipment
+PGC,invalid:Furnace Equi,invalid:oven equipment
+PGD,invalid:CVD/PVD Equi,invalid:CVD/PVD Equipment
+PGE,invalid:Plasma Etchi,invalid:Plasma Etching Equipment
+PGF,invalid:Implanting E,invalid:Implanting Equipment
+PGG,invalid:Dry Etching,invalid:Dry Etching Equipment
+PGH,invalid:Wet Chemistr,invalid:Wet Chemistry Equipment
+PGI,invalid:CMP Equipmen,"invalid:slurry, pads"
+PGJ,invalid:CIM Equipmen,invalid:automation
+PGK,invalid:Special Equi,"invalid:for discrete components, power, opto, chip cards, ma"
+PGL,invalid:Semiconducto,"invalid:Semiconductor Equipment Spare Parts, Wearing Parts"
+PGM,invalid:MOVPE Equipm,"invalid:Epi Reactors, Abatement, other MOVCD related equipme"
+PGN,invalid:FOL Semicond,"invalid:Litho, Deposition, Etching, Wet Chemistry, other"
+PGO,invalid:EOL Semicond,"invalid:Dicing, Grinding, Optical Inspection, Probers, Frame"
+PGP,OEM Spare Parts,OEM Spare Parts/Wearing Parts
+PGQ,invalid:Metrology,"invalid:Particle Counter, Thickness Measurement, USM, Proces"
+PGR,invalid:Semiconducto,"invalid:Dicing Blades. Grinding Wheels, Dicing Foil, etc."
+PH,invalid:Backend Equi,invalid:
+PHA,SemiCond Backend EQ,"Backend Equipment for Semiconductor Production, Other"
+PHB,Pre-Assembly Equipm.,Pre-Assembly Equipment
+PHC,invalid:Grinding Equ,invalid:Grinding Equipment
+PHD,invalid:Sawing Equip,invalid:Sawing Equipment
+PHE,Assembly Equipment,Assembly Equipment
+PHF,invalid:Bonding Equi,invalid:Bonding Equipment
+PHG,invalid:Molding Equi,invalid:Molding Equipment
+PHH,"invalid:Marking, Sca","invalid:Marking, Scanning, Packing Equipment"
+PHI,invalid:Burn-In Equi,invalid:Burn-In Equipment
+PHJ,Spare Parts Backend,Spare Parts / Wearing Parts Backend
+PI,invalid:Special Equi,invalid:
+PIA,invalid:Special Equi,"invalid:Special Equipment for Semiconductor Production, Othe"
+PIB,invalid:Special Equi,invalid:Special Equipment for Discrete Components
+PIC,invalid:Special Equi,invalid:Special Equipment for Power
+PID,invalid:Special Equi,invalid:Special Equipment for Opto
+PIE,invalid:Special Equi,invalid:Special Equipment for Chip Cards
+PIF,invalid:Special Equi,invalid:Special Equipment for Masks
+PJ,invalid:Semiconducto,invalid:
+PJA,invalid:Semiconducto,"invalid:Semiconductor Equipment Spare Parts, Wearing Parts"
+PJB,"invalid:Tools, Machi","invalid:Semiconductor Equipment Spare Parts, Wearing Parts"
+PKA,Material Handling EQ,"Material Handling Equipment (Distrib / WH / External), other"
+PKB,"invalid:Chutes, Fibe","invalid:spiral, straight fibreglass chutes"
+PKC,"Chutes, Metal","Chutes, Metal"
+PKD,Vertical Lift Units,Vertical Lift Units
+PKE,Conveyors,Conveyors
+PKF,invalid:Picking Syst,invalid:Picking Systems
+PKG,Warehouse Racking,Warehouse Racking
+PKH,Conveyor Belts,Conveyor Belts
+PKI,Floor Based Hdl-Syst,Floor Based (Fixed) Handling Systems
+PKJ,CeilingBased Hdl-Sys,Ceiling Based (Fixed) Handling Systems
+PKK,invalid:Motorized Pu,invalid:for conveyors
+PKL,invalid:Motorized Ro,invalid:for conveyors
+PMA,"Lifting, stat. other","Lifting Devices stationary, other"
+PMB,Rope/lift.equip stat,Rope- and lifting equipment stationary
+PMC,invalid:Lifting Devi,"invalid:Hand hoists, winches"
+PMD,invalid:Lifting Acce,"invalid:Slings, jacks, blocks, pulleys"
+PME,Warehousing Equipm.,Warehousing Equipment
+PMF,Crane Equip stat,Crane Equipment stationary
+PMG,Forklifts purchased,Purchased forklifts incl rental/maintenance/repair/AfterSale
+PMH,"Lifting, lash.equip.","Lifting, rope, suspension & lashing equipment"
+PMI,Lease auto hoist,auto hoist - rental/lease only
+PML,Forklifts leased,Leased forklifts only
+Q,invalid:Goods and Se,invalid:
+QAA,"Innovation(R&D),oth.","Innovation (R&D), Others"
+QAB,Motion Control,Motion Control
+QAC,Customer Technology,Customer Technology
+QAD,Automat. & Control,Automation and Control
+QAE,HumanMach.Interface,Human Machine Interface
+QAF,Micro-/Indust.Electr,"Microelectronics, Industrial Electronics"
+QAG,Field Techn./Sensors,Field Technology and Sensors
+QAH,Syst./EQ Diagnostics,System and Equipment Diagnostics
+QAI,Communication,Communication
+QAJ,invalid:Switching Te,invalid:Switching Technology
+QAK,Cybersec TK Systems,Cybersecurity Turn-Key Integrated Systems
+QAR,University Collabor.,University Collaborations
+QB,invalid:Real Estate,invalid:
+QBA,Custom. site service,Customer site services
+QBB,invalid:Heat treatme,"invalid:Heat treatment of components, preparation of weld ar"
+QBC,Repair/Maint.OEM(os),Repair / maintenance of OEM products (customer site)
+QBD,Blasting (os),Blasting/Abrasive cleaning (customer site)
+QBE,Welding Services(os),Welding services (customer site)
+QBF,Repair/Maint. (os),Repair / maintenance in workshops
+QBG,Machining (os),Machining (customer site)
+QBH,Insulation (os),Insulation (on site)
+QBI,Compressor Coat.(os),Compressor Coating (on site)
+QBJ,Cleaning Serv. (os),Cleaning Hervices (on site)
+QBK,Protection Serv. Ext,Protection Services (Customer Project)
+QBL,Personal Security,Personal Security Siemens personnel
+QC,invalid:Motor Pool,invalid:
+QCA,"invalid:Motor Pool,","invalid:Motor Pool, Other"
+QCB,invalid:Trucks,invalid:Trucks
+QCC,invalid:Passenger Ca,invalid:Passenger Cars
+QCD,invalid:Lifting and,invalid:
+QCE,invalid:Accessories,invalid:tires
+QCF,"Fleet fuel,oil,lubr.","Fleet fuel, -oil and -lubricants"
+QCI,Fleet Insurance,Fleet Insurance
+QCL,Fleet Leasing,Fleet Leasing
+QCM,invalid:Rental Cars,invalid:Rental Cars
+QCR,"Fleet Repair, Maint.","Fleet Repair, Maintenance and Parts"
+QCT,Fleet tyres&services,Fleet tyres and tyre services
+QCX,"Fleet, other service","Fleet, other services"
+QD,invalid:Facilities,invalid:
+QDA,Facilty Oth CustProj,"Facilities, Other (Customer Project)"
+QDB,Laboratory Houseware,Laboratory Housewares
+QDC,"Worksh.,labor.facili",Workshop and laboratory facilities
+QDD,invalid:Cafeteria Fa,invalid:Cafeteria Facilities
+QDE,Sanit.Facility (ext),Sanitation Facilities (Ext. Demand)
+QDF,invalid:Social Facil,invalid:Social Facilities
+QDG,Warehouse facilities,Warehouse facilities
+QDH,Site Facil. CustPro,Construction Site Facilities (Customer Project)
+QDI,"Room Equipm., (ext)",Room equipment (Ext. Demand)
+QDJ,Crew Transfer Vessel,Crew Transfer Vessel
+QDK,invalid:Indoor Plant,"invalid:hydroponics, office furnishings"
+QDL,Office Machines,Office Machines
+QDM,Hotel Vessel,Hotel Vessel
+QDN,invalid:Jack up - In,invalid:Jack up - Installation Vessel
+QDO,Service OP Vessel,Service Operation Vessel
+QE,"invalid:Fees, Freigh",invalid:
+QEA,"Fees,& Duties misc.","Fees,& Duties miscelleanous"
+QEB,invalid:Inward Freig,invalid:Inward Freight
+QEC,invalid:Outward Frei,invalid:Outward Freight
+QED,Duties,Duties
+QEE,Employee Expenses HR,"Employee expenses, general nature, HR"
+QEF,Travel Costs,Travel Costs
+QEG,Financial Srvc (ext),Financial Services (Ext. Demand)
+QEH,Data Collection,Data Collection
+QEI,Contractual Penalty,Contractual Penalties
+QEJ,Cancellation Fees,Cancellation Fees
+QEK,Compensation Damages,Compensation for Damages
+QEL,Insurance,Insurance
+QEM,Commissions,Commissions
+QEN,Royalties Know-How,"Royalties f. licenses, intellectual prop., trademark, patent"
+QEO,Payments Local Auth.,Payments to Local Authorities
+QEP,Contributions,Contributions
+QEQ,Non IT BO Services,"Non IT Back Office Services / First Level, Call Center"
+QER,IT Wired - Carrier S,IT Wired - Carrier Services - Communication - Internal Deman
+QES,IT Mobile-cost,IT Mobile Carrier Servicecosts - Internal Demand
+QET,Communic. Fees (ext),"Com. Fees for land line, mobile, internet, M2M (Ext. Demand)"
+QEU,invalid:Communicatio,invalid:Communication Costs for Data - Mobile
+QEV,Bonus for Deliveries,Bonus for deliveries
+QEW,Bonus for Services,Bonus for Services
+QEX,Bonus - oth.,Bonus - Others
+QEY,Taxes,Taxes
+QEZ,Fee Protective Right,"Registration, extension of protective rights"
+QF,invalid:Restoration,invalid:
+QFA,Products:Maint./Rep.,Products: Maintenance and Repair Service
+QFB,Prod. EQ:Maint./Rep.,Production Equipment: Maintenance and Repair Service
+QFC,"invalid:Fleet Fuel,","invalid:Petrol, Diesel, LPG, CNG, Autogas"
+QFD,Prod. EQ:Spare Parts,Production Equipment Spare Parts (other)
+QFE,Maint.Crane/Conveyor,Maintenance Of Crane Systems and Conveyor Equipment
+QFF,Fluid Management,Fluid Management
+QFG,Maint.Test/Measur.EQ,Maintenance of Test- and Measuring Equipment
+QFH,RepairProducts/Tools,Repair and Maintenance Products/Tools
+QFI,Repair Products (os),Repair and Maintenance Products/Machines on-site
+QG,invalid:Maintenance,invalid:
+QGA,Maint. Building(ext),"Maintenance of Building, Other (Ext. Demand)"
+QGB,invalid:EDP Hardware,invalid:maintenance of communication systems
+QGC,invalid:Testing and,invalid:
+QGD,Maint. Elevator(ext),Elevator / Lift Maintenance (Ext. Demand)
+QGE,invalid:Machine and,invalid:
+QGF,invalid:System Maint,invalid:
+QGG,invalid:Goods & Serv,invalid:Maintenance
+QGH,invalid:Mainframe Sy,invalid:Mainframe System Maintenance
+QGI,Maint. Fireprot(ext),Maintenance of Fire Protection Systems (Ext. Demand)
+QGJ,invalid:Maintenance,invalid:Maintenance of Heating Systems (Ext. Demand)
+QGK,Maint. AC (ext),Maintenance of Air Conditioning Systems (Ext. Demand)
+QGL,Maint. AC (H2O)(ext),"Maintenance of Air Cond. Systems, Water-Cooled (Ext. Demand)"
+QGM,invalid:Maintenance,invalid:
+QGN,Maint. PipeSys.Gases,Maintenance of Pipe Systems for Technical Gases
+QGO,"Maint.MSRTech.,(ext)",Maintenance MSR Technology (Ext. Demand)
+QGP,invalid:Maintenance,invalid:Maintenance of Automatic Blind Systems (Ext. Demand)
+QGQ,invalid:Hardware  Ma,invalid:Hardware  Maintenance Telecommunications/LAN
+QGR,invalid:Hardware Mai,invalid:Hardware Maintenance Workplace Systems
+QGS,"IT serv, maint (ext)","IT service, maint. [w/o network eq.] (endcustomer business)"
+QGT,"invalid:Spare Parts,","invalid:Spare Parts, IT / Telecommunications"
+QGU,IT HW Maintenance -,IT HW Maintenance - Internal Demand
+QGV,Rent./Lease IT HW,IT HW rental / lease only - Internal Demand
+QGW,Lease IT OfficeEquip,Leasing IT Office Equipment
+QH,invalid:Outsourcing,invalid:
+QH1,SWP Direct Sourcing,SWP Administrative costs for directed sourcing
+QH2,"Subcontracting, oth.","Subcontracting, other"
+QH3,External Analysis,External Analysis
+QH4,Settlem. Consortium,"Settlement Consortium, working partnership"
+QH5,Sales/Market. (Corp),Sales and Marketing Services (corporate transactions)
+QH6,Joint Vent. Refurb.,Joint Venture for refurbishing of systems
+QHA,Outsource Prod.Serv.,"Outsourcing of Production Services, Other"
+QHB,Surface Treatment,Surface treatment (customer site)
+QHC,Component Work,Component Work
+QHD,Backend Service,Backend Service
+QHE,Test Services,Test Services
+QHF,Packing services,Packing services for the production of appropriate packaging
+QHG,Decontaminat. Serv.,Decontamination Services
+QHH,Outsorce Product.PPC,Outsourced Production in Power Plant Construction (PPC)
+QHI,Coiling,Coiling
+QHJ,"Rolling, Drawing","Rolling, Drawing"
+QHK,invalid:Extrusion,invalid:Extrusion
+QHL,Insulation,Insulation
+QHM,Surface Coating,Surface Coating
+QHN,Punching,Punching
+QHO,Refurbishing Systems,Refurbishing of Systems
+QHP,Works.Serv. Drv.Cube,Workshop Services for Switchgear Driving Cubicle
+QHQ,Workshop ServicesPMC,Workshop Services for Switchgear Automation and Control Tech
+QHR,"R&D Service, oth.","R&D Services, Other"
+QHS,Prod. PackingService,Product packing services (customerspecific)
+QHT,Treatment Carousel,Mechanical Treatment - Large Mechanics (Carousel and Lathe)
+QHU,TreatmMilling/Boring,"Mech. Treatment - Large Mechanics (Milling, Boring Machines)"
+QHV,invalid:Datacenter B,invalid:Datacenter Business Recovery Services (BRS)
+QHW,EDM Guide Blade Ring,EDM Guide Blade Rings
+QHX,Precision Milling,Precision Milling
+QHY,CBV - surface,Cold Blades & Vanes - surface treatment
+QHZ,Tool Coating,Tool Coating
+QI,invalid:Installation,invalid:
+QI1,Signal. Installation,Signaling Installations
+QI2,Onboard Installation,Onboard Installations
+QIA,"Install. Servcs.,oth",Installation Services (Customer Site)
+QIB,Gen.Electr.Inst(ext),Electrical Installation (Customer site)
+QIC,"Gen.Electr.Inst,Lite","General Electrical Installation, Light Current"
+QID,"Network Inst., (ext)",Installation of Networks (Ext. Demand)
+QIE,invalid:Fiber Optic,invalid:
+QIF,Installation HV-EQ,Installation of high voltage equipment (customer site)
+QIG,Cable Laying,Cable Laying
+QIH,Industrial Install.,Industrial Installation
+QII,Process Measur.Syst.,Process Measuring and Control Systems
+QIJ,Mining Abv/Blw Grnd,"Mining, Above/Below Ground"
+QIK,Mechanics,"Mechanics (Motors, Pumps, Hydraulics)"
+QIL,Welding Services,Welding Services
+QIM,invalid:Installation,invalid:Installation Hardware / Software (Internal Demand)
+QIN,Engineer.Build.Autom,Engineering for Building Automation
+QIO,AssemblyBuild.Autom.,Assembly for Building Automation
+QIP,InstallationServ.Med,Installation & Deinstallation Services for Medical Systems
+QIQ,Instal.Refurb.MedSys,Install and De-install of Refurbished Medical Systems
+QIR,invalid:IT IMAC (Ins,"invalid:IMAC (Installation Move; Add, Change)"
+QIS,invalid:IT HW/SW Ref,"invalid:Refurbishing, Data wiping, Remarketing, Scrapping of"
+QIU,Mainframe Install.,Mainframe and Midrange Installation
+QIV,DataMigrationService,Data Migration Services
+QIW,Inst. Datacenter EQ,Installation Datacenter Equipment
+QIX,Solar Installations,Installation of Solar Arrays and Accessories (External)
+QJ,invalid:Industrial S,invalid:
+QJA,invalid:Industrial S,"invalid:Safety equipment, netting etc"
+QJB,Fire Extinguis.(ext),Fire Extinguishers (Ext. Demand)
+QJC,Rent & Buy Workwear,Workwear (rental/purchase)
+QJD,invalid:Clean-Room C,"invalid:smocks, shoes"
+QJE,Med.equip.doc. -Int.,"Medical equipment for company doctors, Internal"
+QJF,invalid:Clean-room A,invalid:Clean-room Articles
+QJG,Hygien.Sanit.article,Hygienic and Sanitary articles
+QJH,Medical Services,"Medical service-checks, ambulance, doctor visits prov. by HR"
+QJI,PersonalProtEq,Personal Protection Equipment (PPE)
+QJP,Electr. devicesCheck,Check of electrical devices
+QJY,invalid:Middleware l,invalid:
+QK,invalid:Construction,invalid:Construction Work
+QKA,Constr Oth CustProj,"Construction Work, Other (Customer Project)"
+QKB,BelowG.ConstrCustPro,Below Grade Construction (Customer Project)
+QKC,Demolit.Wrk CustProj,Demolition Work (Customer Project)
+QKD,invalid:Carpentry Wo,invalid:joinery work
+QKE,Locksm.Work CustProj,Locksmith Work (Customer Project)
+QKF,invalid:Waterproofin,invalid:Waterproofing
+QKG,invalid:Glazing,invalid:windows/sun protection
+QKH,PaintWork CustProj,Painting/Lacquering Work (Customer Project)
+QKI,FloorSurfWrk CustPro,Floor Surfacing Work (Customer Project)
+QKJ,invalid:Landscaping,"invalid:outdoor equipment, gardening, landscape design, Snow"
+QKK,invalid:Roofing Cust,invalid:Roofing (Customer Project)
+QKL,Scaffold.WrkCustProj,Scaffolding Work (Customer site)
+QKM,invalid:Facade Work,invalid:Facade Work (Customer Project)
+QKN,invalid:Water Supply,invalid:Water Supply Construction
+QKO,ConcrConstr.CustProj,Concrete Construction (Customer Project)
+QKP,invalid:Masonry Work,"invalid:shell work, bricklaying"
+QKQ,SteelConstr CustProj,Steel Construction (Customer Project)
+QKR,Hydraulic Steelwork,Hydraulic Steelwork
+QKS,Intern Wrk CustProj,Internal Work (Customer Project)
+QKT,Structural Fireproof,Structural Fireproofing (Customer Project)
+QKU,ArchCivilEngCustProj,Architecture- And Civil Engineer Services (CustProj)
+QKV,TurnkeyConstr Med EQ,Turnkey Construction for Medical Equipment Installations
+QL,invalid:Temporary St,invalid:
+QLA,invalid:Temporary St,invalid:Temporary labor
+QLB,Technical Pers.Temp.,Technical Personnel Temporary Labor
+QLC,Business Pers. Temp.,Business Personnel Temporary Labor
+QLD,Industr. Pers.Temp.,Industrial Personnel Temporary Labor
+QLE,ITR&D PersAueG ITECS,"IT Personnel for R&D for SWE (acc., AueG) acc. ITECS³"
+QLF,IT Temp Labor,IT Temp Labor - Consulting & Services - Internal Demand
+QLG,IT Con&Serv AUeG ext,IT Personnel for Con & Serv temp labor (external demand)
+QM,invalid:Engineering,invalid:
+QMA,Eng-Serv oth. n. TFA,Engineering Services others (non TFA)
+QMB,Eng-Serv. Mechanical,Engineering Services Mechanical Design
+QMC,Eng-Serv. Electrical,Engineering Services Electrical Design
+QMD,Eng-Service Mgmt.,Engineering Services Project Management
+QME,Eng-Service Systems,Engineering Services Systems
+QMF,invalid:Engineering,invalid:R&D projects
+QMG,invalid:Engineering,invalid:R&D projects
+QMH,invalid:Development,invalid:
+QMI,invalid:Engineering,invalid:R&D projects
+QMJ,invalid:Engineering,invalid:R&D projects
+QMK,invalid:Engineering,invalid:R&D projects
+QML,invalid:Commisioning,invalid:
+QMM,invalid:Commisioning,invalid:
+QMN,invalid:Project Plan,"invalid:Electromagnetic compatibility (EMC), planning servic"
+QMO,invalid:Construction,"invalid:Power circuit plans, CAD constructions, systems of d"
+QMP,Eng-Serv. R&D non IT,Engineering Services Research & Development (non IT)
+QMR,invalid:Commissionin,"invalid:Commissioning of components, systems and projects"
+QMS,invalid:Claim Manage,invalid:Claim Management
+QMT,invalid:Documentatio,"invalid:Documentation of projects, documentation for end cus"
+QMU,Eng-Serv. Prod.Test,"Engineering Services, Product Verification, Product Testing"
+QMV,invalid:Engineering,invalid:R&D projects
+QMW,Tech.Field Adv.(TFA),Field Engineer TFA (Technical Field Advisor)
+QMX,Safety assess. Prod.,Safety assessments (Product Certification)
+QN,invalid:Software and,invalid:
+QN1,IT SW as a Service,IT SW as a Service - Internal Demand
+QN2,"Cloud, SaaS (extern)","IT Cloud Services, Software as a Service (External Demand)"
+QNA,"IT SWE SOW, no hours","IT SWE (Customer / Project Development) SOW, no hourly rates"
+QNB,IT SWE ITECS3 T&M,IT SWE Customer and/or Project acc ITECS3 time and material
+QNC,invalid:Software Eng,"invalid:Software Engineering, Internal Demand as per ITECS?"
+QND,IBS SWE  ITECS3,Commissioning of SW incl adjustments at site acc ITECS3 T&M
+QNE,invalid:Software Lic,invalid:
+QNF,invalid:Software Lic,invalid:
+QNG,invalid:Software Lic,invalid:
+QNH,invalid:Software Lic,invalid:
+QNI,invalid:Software Mai,invalid:
+QNJ,invalid:Software Mai,invalid:
+QNK,invalid:Goods & Serv,invalid:Software and Software Services
+QNL,IT OS EUC - Operatio,IT OS EUC - Operational Services for End User Computing - In
+QNM,invalid:IT Service D,"invalid:IT Operational Services f. DataCenter, LAN etc (Ext."
+QNN,invalid:Commissionin,invalid:
+QNO,invalid:Commissionin,invalid:
+QNR,invalid:Operational,"invalid:ITECS? Category S (Operational Services), e.g. Call"
+QNS,IT Managed Communica,IT Managed Communication (None Carrier Services) - Internal
+QNT,IT OS DC - Operation,IT OS DC - Operational Services for Data Center - Internal D
+QNU,SWE Maintenance,"Maintenance SWE, Customer- and/or Project demand per ITECS"
+QNV,invalid:Software Mai,"invalid:Software Maintenance for Order Development, Internal"
+QNW,IT OS LAN - Operatio,IT OS LAN - Operational Services for Local Area Network - In
+QNX,IT WAN Carrier Servi,IT WAN Carrier Services - Wide Area Network - Internal Deman
+QNY,invalid:Cloud SaaS (,invalid:Cloud as a Service/Solutions (Ext. Demand)
+QNZ,invalid:IT Project R,"invalid:for both Internal and External (Customer) demand, eg"
+QO,invalid:Consulting a,invalid:
+QO1,invalid:Consulting (,invalid:Consulting (not IT) - Internal demand
+QO2,Special Training,Mobile Ext. Demands: special training
+QO3,Corporate audit,Corporate audit
+QO4,invalid:IT Infrastru,invalid:ITECS? Category C (Consult/ Design)
+QO5,invalid:IT Terminati,invalid:Assistance regarding transition or ramp-down of IT s
+QO6,invalid:IT Procureme,"invalid:Handling fees, Mark-ups for the pass-through of IT a"
+QOA,"Freelance,Lobbying","Freelancing and Special Advice, others"
+QOB,invalid:Consulting (,invalid:Consulting for Customer
+QOC,Prod.Learn.n.IT-Int.,Product Learning (not IT) - Internal
+QOD,IT Con Customer need,IT Consulting for Customers and Projects (external demand)
+QOE,IT App Maintenance,IT Application Maintenance - Internal Demand
+QOF,IT App Dev 3 PartySW,IT Application Develop&Maint 3rd Party SW (external demand)
+QOG,invalid:Application,invalid:ITECS? Category C (Consult/ Design)
+QOH,Busin.Learn.n.IT-Int,Business Learning (not IT) - Internal
+QOI,IT App Development,IT Application Development - Internal Demand
+QOJ,invalid:IT training,invalid:Standard IT product training (external demand)
+QOK,Voc.&Acad. Education,Vocational and Academic Education
+QOL,HR-Services,HR (Human Resources) Services
+QOM,Market Research,Market Research
+QON,IT Product Training,IT Product Training standard - Internal Demand
+QOO,"invalid:IT Training,","invalid:IT Training, External Demand"
+QOP,PatentLaw,Patent Law Legal Services
+QOQ,ManagementConsulting,Management Consulting
+QOR,Legal Services,Legal Services
+QOS,IT Strat.-Consulting,IT Consulting (strategic) - Internal Demand
+QOT,Proces Audit&Certifi,Process Audit & Certification
+QOU,Ext.Serv.Privat(ext),Services external intermediaries private sector
+QOV,Sales rel. BCA-Serv.,Sales related Business Consulting (BCA-Services)
+QOW,Ext.Serv. Government,Services external government-related intermediaries
+QOX,Finance Consulting,Finance Consulting
+QOY,Tax Consulting,Tax Consulting
+QOZ,Headhunt. Recruiting,Headhunting and Recruiting
+QP,invalid:Renting/Leas,invalid:
+QPA,"Rent./Lease,oth(ext)",Other Renting and Leasing (Ext. Demand)
+QPB,invalid:Rent/Lease o,invalid:leases
+QPC,Rent/Lease Systems,Systems - rental/lease only
+QPD,Rent/Lease Machines,Machines - rental/lease only
+QPE,invalid:Rental/Leasi,invalid:incl. spares and together with the systems purchased
+QPF,invalid:Rent/Lease o,invalid:Rent/Lease of Vehicles
+QPG,invalid:Fleet Others,"invalid:Fuel Expense, Licenses, Maintenance, Repair, Collisi"
+QPH,Rent/Lease PortBldng,Portable Buildings - rental/lease only
+QPI,Rent./Lease Cranes,Crane Hire - rental/lease only
+QPJ,Rent/Hire Testing EQ,Testin& Measuring Equipment Hire - rental/lease only
+QPK,invalid:Renting / Le,"invalid:Rent/Lease of office Furniture & chaurs, cafeteria e"
+QPM,Rent/Lease Packaging,Packaging - rental/lease only
+QPN,Lease Oth. Vehicles,other vehicles (excluding fleet) - rental/lease only
+QQ,invalid:Advertising,invalid:
+QQA,invalid:Advertising,invalid:All other advertising costs
+QQB,Media Placement,Media Placement
+QQC,Offset print-advert.,Offset & Digital print - advertising related
+QQD,AudioVideo creation,Audio and Video creation
+QQE,Online creation,Online creation
+QQF,"Events, Meetings","Events, Meetings"
+QQG,"Fairs,congr.,trades","Fairs, congresses, trade shows"
+QQH,Merchandising prod.,Merchandising products
+QQI,Virtual Events,"Virtual Events,Meetings,Fairs,Hybrid Ev.,Webcasts,Webinars"
+QQJ,CD/DVD production,CD/DVD production
+QQK,Full service agency,Full service agencies
+QQL,Public-Media service,Public and Media relation services
+QQM,invalid:Siemens-Even,"invalid:Events/Congresses in responsibility of Siemens, i.e."
+QQN,invalid:Siemens Part,invalid:Payments for advertising related participation of Si
+QQO,Sponsoring/-ship Fee,Sponsoring and Sponsorship Fees
+QQP,DigitalLargeFormat,Digital-Large-Format print - advertising related
+QQQ,Dialogue marketing,"Dialogue marketing (trade, customer)"
+QQR,Demand Gen. (Marcom),Demand Generation (Subject Marketing and Communication)
+QQS,invalid:Marketing Re,"invalid:Marketing research, communication research"
+QQT,invalid:Pre-press,invalid:Pre-press
+QQU,Photo creation,Photo creation
+QQV,Product design,Product design
+QQW,Corporate design,Corporate design
+QQX,Communication strat.,Communication strategy / concepts
+QQY,Graphic design serv.,Graphic design services
+QQZ,invalid:Advertising,invalid:Advertising database
+QR,invalid:Cafeteria Su,invalid:
+QRA,"invalid:Canteen, Oth",invalid:Smokers Cabinet
+QRB,invalid:Food - local,invalid:Food - local suppliers
+QRC,invalid:Food - Whole,invalid:Food - Wholesaler
+QRD,invalid:Service (Mee,invalid:Service (Meeting room and conference location)
+QRE,invalid:Caterer / Es,invalid:External service provider
+QRF,invalid:Equipment Ki,invalid:Equipment Kitchen/Canteen
+QRG,invalid:Automates,invalid:Automates
+QS,invalid:Logistical S,invalid:
+QS1,invalid:Relocation (,invalid:Administrative relocation support (national/internat
+QS2,Internal Transport,Internal Transport
+QS3,invalid:Mail Service,invalid:Mail Services internal
+QS4,invalid:Barge cargo,"invalid:Barge cargo, barge container, barge break bulk"
+QS5,Rail freight,"Rail cargo, -groupage, rail LCL/FCL,container,silo,tank,bulk"
+QSA,Log-Serv. w/o transp,"Log-Serv. w/o transport cost, add. transportation expenses"
+QSB,invalid:Cleaning of,invalid:winter service / glass cleaning
+QSC,invalid:Protection S,invalid:security
+QSD,invalid:Transport,invalid:shipping services
+QSE,Warehouse management,"Warehouse management, -business and addition. warehouse cost"
+QSF,invalid:Courier Serv,invalid:Courier Services
+QSG,invalid:Departments-,invalid:Moving of department or office inside within one loc
+QSH,invalid:Mail Service,invalid:Mail Services external
+QSI,invalid:Archiving Wo,invalid:Archiving Work
+QSJ,invalid:Translations,invalid:Translations
+QSK,invalid:Information,invalid:Information
+QSL,Publications / Books,Publications/Books
+QSM,Tool Shop,Tool Shop
+QSN,RelocationServices,Relocation Services
+QSO,invalid:Winter Servi,invalid:Winter Services
+QSP,invalid:Facility Man,"invalid:Winter services, landscape gardening"
+QSQ,Air freight,"Airfreight, Single, Full-, Split-Charter, for Projects"
+QSR,Sea freight,"Seafreight, barge, container, break-bulk, stuff. operators"
+QSS,Road transportation,"Road transportation, (Groupage, LTL, FTL)"
+QST,"CEP-Cur, Exp, Parcel","CEP-Cur, Express, Parcel, express, parcel, courier transport"
+QSU,invalid:Inbound Frei,"invalid:shipment, carriage, cargo, logistics, transport, tra"
+QSV,invalid:Internationa,invalid:International Airfreight
+QSW,invalid:Internationa,invalid:International Seafreight
+QSX,invalid:Internationa,invalid:International General Cargo - Ground
+QSY,invalid:Internationa,invalid:International Freight Parcel / Express
+QSZ,invalid:Outbound Fre,"invalid:shipment, carriage, cargo, logistics, transport,"
+QT,invalid:Data Process,invalid:
+QTA,invalid:Data Process,"invalid:Data Processing Supplies, Other"
+QTB,invalid:Diskettes,"invalid:not office supplies, but oem or sales requirements"
+QTC,invalid:Magnetic Tap,"invalid:Cartridges, Cassettes"
+QTD,invalid:Recordable C,"invalid:not office supplies, but oem or sales requirements"
+QTE,invalid:Cartridges,invalid:
+QTF,invalid:Toner/Ink,invalid:
+QTG,invalid:Goods & Serv,"invalid:Data Processing Supplies, OEM"
+QU,invalid:Office Suppl,invalid:Office Supplies
+QUA,Office Supplies,Office Supplies
+QUB,invalid:Office Suppl,invalid:incl. printer supplies
+QUC,invalid:Copying Pape,"invalid:copier, tablet and plotting paper"
+QUD,invalid:Forms,invalid:LZF orders
+QUE,"In-Plants,Serv.-Int.",Indoor Plants incl. service - Internal
+QUF,Coffee / Water disp,Coffee machine (small) and Water dispenser - Internal Demand
+QUG,invalid:Check of ele,invalid:Check of movable electric devices
+QV,invalid:Printing-off,invalid:
+QVA,"Documentation, Print","Print technical documentation, Offset"
+QVB,Techn. Documentation,Technical Documentation
+QVC,Print & ScanServ.,"Print and Scanning Services, Reproduction"
+QVD,Archive Service-Int.,Archive Service - Internal
+QVE,"BusinessPaper, Cards",Business Paper / Business Cards
+QVF,invalid:Standard Pri,invalid:Standard Prints
+QVH,Translations,Translations
+QVI,invalid:Interpreters,invalid:Interpreters
+QW,"invalid:Energy, Wate",invalid:
+QWA,"invalid:Energy, Wate",invalid:including waste water
+QWB,invalid:Electricity,invalid:power
+QWC,"invalid:Steam, Distr",invalid:heating
+QWD,invalid:Heating Gase,"invalid:natural gas, city gas"
+QWE,invalid:Heating Oil,invalid:Heating Oil
+QWF,Fuels (excl.4Fleet),Fuels (excl. Fuels for Fleet)
+QWG,Fresh / Waste Water,Fresh Water / Waste Water
+QWH,PowerConstr.Site/Ext,Power for construction site and Ext. Demands
+QWI,"invalid:Electricity,","invalid:Electricity, gas for private homes"
+QX,invalid:Disposal,invalid:
+QXA,Dispos./Recy. - Int.,Disposal / Recycling non hazardous waste - Internal
+QXB,Disp.Recy.hazar-Int.,Disposal / Recycling  hazardous waste - Internal
+QXC,invalid:Waste dispos,"invalid:Dsk, CD, documents"
+QXD,invalid:Disposal of,invalid:Disposal of Construction Waste
+QXE,invalid:Recycling Of,invalid:Recycling Of Non-Dangerous Waste
+QXF,Recycle Danger.Waste,Recycling of dangerous waste
+QXG,invalid:Shredding/De,invalid:electronic/tape/paper  Cintas
+QXH,Recycl.electr.equip.,Recycling of electrical and electronic equipment
+QXI,Recycl. metal scrap,Recycling of non ferrous and ferrous metal scrap
+QY1,IT SW Licence rented,IT SW Licence rented/leased - Internal Demand
+QYA,IT SW Licence asset,IT SW Licence asset - Internal Demand
+QYB,invalid:Database Man,invalid:Database Software
+QYC,invalid:Database Man,invalid:Database Management Systems Maintenance - Internal D
+QYD,invalid:Networking E,"invalid:Network- and Infrastructure-SW, Server SW, Applicati"
+QYE,invalid:Networking E,invalid:Networking Environments Maintenance - Internal Deman
+QYF,invalid:Security Sof,"invalid:Firewalls, VPN, Encryption, Virus Protection, Digita"
+QYG,invalid:Security Sof,invalid:Security Software Maintenance - Internal Demand
+QYH,invalid:Business Tra,"invalid:ERP (eg SAP R3) licences, Analysis- and Reportingtoo"
+QYI,IT SW Maintenance,IT SW Maintenance - Internal Demand
+QYJ,invalid:Middleware L,invalid:Enterprise Application Integration
+QYK,invalid:Middleware M,invalid:Middleware Maintenance - Internal Demand
+QYL,invalid:Desktop Util,"invalid:Standard Desktop Software, Graphics, Publishing, Voi"
+QYM,invalid:Desktop Util,invalid:Desktop Utilities Maintenance - Internal Demand
+QYN,invalid:Operating Sy,"invalid:Operating Systems for Servers, Mainframes and Deskto"
+QYO,invalid:Operating Sy,invalid:Operating Systems Maintenance  - Internal Demand
+QYP,invalid:CAX and Deve,"invalid:Design- and Developmentsoftware (CAD, CAE, EDA), Pro"
+QYQ,invalid:CAX and Deve,invalid:CAX and Development Tools Maintenance  - Internal De
+QYR,invalid:Operating Sy,invalid:Operating Systems (SW) for Mainframes and Midrange
+QYS,invalid:IT SW for El,invalid:Software for electronic Storage Devices
+QYT,invalid:IT SW for Ma,invalid:IT Software for Mainframes and Midrange Environment
+QZ1,invalid:IT SW Licenc,invalid:IT SW Licences rented/leased (External Demand)
+QZA,IT SW License (ext.),IT Software Licenses (external Demand)
+QZB,invalid:DBMgmt Licen,invalid:Databasemgmt Syst. Licenses - External Demand
+QZC,invalid:DBMgmt Syst.,invalid:Databasemgmt Syst. Maintenance - External Demand
+QZD,invalid:Networking E,"invalid:Network- and Infrastructure-SW, Server SW, Applicati"
+QZE,invalid:Networking E,invalid:Networking Environments Maintenance - External Deman
+QZF,invalid:Security Sof,"invalid:Firewalls, VPN, Encryption, Virus Protection, Digita"
+QZG,invalid:Security Sof,invalid:Security Software Maintenance - External Demand
+QZH,invalid:Business Tra,"invalid:ERP (eg SAP R3) licences, Analysis- and Reportingtoo"
+QZI,SW Maint. (ext.),"Software Maintenance, Databasemgmt Syst. Maintenance ext."
+QZJ,invalid:Middleware L,invalid:Enterprise Application Integration
+QZK,invalid:Middleware M,invalid:Middleware Maintenance - External Demand
+QZL,invalid:Desktop Util,"invalid:Standard Desktop Software, Graphics, Publishing, Voi"
+QZM,invalid:Desktop Util,invalid:Desktop Utilities Maintenance - External Demand
+QZN,invalid:Operating Sy,"invalid:Operating Systems for Servers, Mainframes and Deskto"
+QZO,invalid:Operating Sy,invalid:Operating Systems Maintenance - External Demand
+QZP,invalid:CAX and Deve,"invalid:Design- and Developmentsoftware (CAD, CAE, EDA), Pro"
+QZQ,invalid:CAX and Deve,invalid:CAX and Development Tools Maintenance - External Dem
+QZR,Access Ctrl SW (ext),Access Control Software (External Demand)
+QZS,Video Mgmt SW (ext),Video Management Software (External Demand)
+QZT,Vid Analytics SW ext,Video Analytics Software (External Demand)
+QZU,Vehicle LPR SW (ext),Vehicle License Plate Recognition Software (External Demand)
+QZV,Traffic SW (ext),Traffic & Parking Solution Software (External Demand)
+RAA,Shared Services,Shared Services
+RBA,"Finan.Services, oth.","Finance Services, Other"
+RBB,"Accounting, external","Accounting (external, financial services)"
+RBC,Interest management,Interest management (financial service)
+RBD,Foreign-exchange tra,"Foreign-exchange trading, currency management (service)"
+RBE,"Account, exchange","Account, exchange (financial service)"
+RBF,Interest loan,Interest loan
+RBG,Portfolio management,Portfolio management (financial services)
+RBH,Interest mon. Invest,Interest money investment
+RBI,Reduction f factorin,Reduction / discount for factoring
+RBJ,Guarantee / Surety,"Guarantee and Surety (financing, service, supply)"
+RBK,Interest hedging,Interest hedging
+RBL,Interest bank acct.,Interest bank account
+RBM,Insurance Services,Insurance services(unclassified)
+RBN,Dividends,Dividends
+RBO,Profit transfer,Profit transfer
+RBP,Transit.Posi. (Acc.),Transitory Position (Accounting)
+RBQ,Transit.Posi. (Fin.),Transitory Position (Financing)
+RBR,Regul. insured loss,Regulation of insured loss
+RBS,Income f investments,Income from investments
+RBT,"Income/Procses, oth",Other Income / expense / cost transfer / year end transactio
+RBU,Interest accr invest,Interest accruals on investments
+RBV,Interest accr credit,Interest accruals on credits
+RBW,Bill. current asset,Billing of current assets
+RBX,Billing of liability,Billing of liabilities
+RBY,balance sheet item,Transfer of balance sheet items
+RBZ,Transfer withho. Tax,Transfer of Withholding Tax
+RCA,"invalid:Information,","invalid:Information, communication service, Other"
+RCB,invalid:Operating se,"invalid:Operating service (IT, unclassified)"
+RCC,software4development,Own software for purpose of further development
+RDA,"Personnelmgmt., oth.","Personnelmanagement, Others"
+RDB,Personnel delegation,Personnel delegation
+RDC,Wage / Salary admin.,Wage and salary administration
+RDD,HR Allocations,HR Allocations (transitory positions HR)
+RDE,Personnel support,Personnel support
+REB,Billing Tangib.Assts,Billing of Tangible Assets
+REC,Billing Intang Asset,Billing of Intangible Assets
+RED,Transfer of capital,Transfer of capital not affecting net income (acc. 32632)
+REE,Reass.trans.acc.ent.,Reassignment/high-def. of transit account entries (acc. 481)
+REF,Balance-rel. carve o,Balance-related carve out transactions
+REG,Advance pay requ PoC,Advance payment request (PoC endCustomer term or consortium)
+REH,Transit item cost tr,Transit items - cost allocation
+REI,Oth. expense reduct.,Other expense reductions
+REJ,Claims cost,Claims cost
+REK,Bonus travel costs,Bonus for travel costs
+REL,Sales Type Lease SFS,Sales Type Lease with SFS
+REM,Interest TradeAccRec,Interest Income on Trade Accounts Receivable
+REN,reserved,reserved
+REO,Raw Material Hedging,Raw Material Hedging
+REP,Anniversary shares,Anniversary shares
+REQ,BuyBack,BuyBack
+RER,Miscall. Oth. Income,Miscellaneous Other Income
+RES,Guarantee Letter Sup,"Guarantee and Letters of Support  (financing, service - guar"
+RET,Reserved for Carve o,Reserved for Carve out/Merger - further activities
+REU,Reserved for Carve o,Reserved for Carve out/Merger - further activities
+REV,Reserved for Carve o,Reserved for Carve out/Merger - further activities
+REW,Reserved for Carve o,Reserved for Carve out/Merger - further activities
+REX,Reserved for Carve o,Reserved for Carve out/Merger - further activities
+REY,Reserved for Carve o,Reserved for Carve out/Merger - further activities
+REZ,Reserved for Carve o,Reserved for Carve out/Merger - further activities
+RFA,Financial transactio,"Financial transactions of SFS, other"
+RFB,Currency hedging - p,Currency hedging - positive book value
+RFC,Currency hedging - n,Currency hedging - negative book value
+RFD,Currency hedging,Currency hedging
+RFE,Cost transfers from,Cost transfers from bank charges
+RFF,Interest hedging - p,Interest hedging - positive book value
+RFG,Interest hedging - n,Interest hedging - negative book value
+RFH,Interest hedging,Interest hedging
+RFJ,Credit hedging - pos,Credit hedging - positive book value
+RFK,Credit hedging - neg,Credit hedging - negative book value
+RFL,Credit hedging,Credit hedging
+RFM,Transfer of Finance,Transfer of Finance and Insurance Services
+RFN,Currency hedging (ex,Currency hedging (expense data provider)
+RFO,Interest hedging (ex,Interest hedging (expense data provider)
+RFP,Credit hedging (expe,Credit hedging (expense data provider)
+RFQ,Commodity hedging,Commodity hedging
+RFR,Commodity hedging (e,Commodity hedging (expense data provider)
+RFS,Book Value SCW,Book Value SCW
+RFT,Risk Margin SCW,Risk Margin SCW
+RFU,Expected Loss SCW,Expected Loss SCW
+RFV,Gains from oth deriv,Gains from other derivates
+RFW,Loss from oth deriv,Loss from other derivates
+RFX,Carve out/Merger - f,Carve out/Merger - further activities
+RFY,Carve out/Merger - f,Carve out/Merger - further activities
+RFZ,Carve out/Merger - f,Carve out/Merger - further activities
+RGA,"Finan.Services, oth.","Finance Services, Other"
+RGB,neg Interest Asset,negative interest financial assets
+RGC,neg Interest  Liabil,negative interest financial liabilities
+RGD,Carve out/Merger - f,Carve out/Merger - further activities
+RGE,Delegation TransItm,Delegation Transitory Item
+RGF,Finetrading Discount,Finetrading Head Discount
+RGG,Trademark lic. Fee,Trademark license fee Siemens
+RGH,Carve out/Merger - f,Carve out/Merger - further activities
+RGI,Carve out/Merger - f,Carve out/Merger - further activities
+RGJ,Carve out/Merger - f,Carve out/Merger - further activities
+RGK,Carve out/Merger - f,Carve out/Merger - further activities
+RGL,Carve out/Merger - f,Carve out/Merger - further activities
+RGM,Carve out/Merger - f,Carve out/Merger - further activities
+RGN,Carve out/Merger - f,Carve out/Merger - further activities
+RGO,Carve out/Merger - f,Carve out/Merger - further activities
+RGP,Carve out/Merger - f,Carve out/Merger - further activities
+RGQ,Carve out/Merger - f,Carve out/Merger - further activities
+RGR,Carve out/Merger - f,Carve out/Merger - further activities
+RGS,Carve out/Merger - f,Carve out/Merger - further activities
+RGT,Carve out/Merger - f,Carve out/Merger - further activities
+RGU,Carve out/Merger - f,Carve out/Merger - further activities
+RGV,Carve out/Merger - f,Carve out/Merger - further activities
+RGW,Carve out/Merger - f,Carve out/Merger - further activities
+RGX,Carve out/Merger - f,Carve out/Merger - further activities
+RGY,Carve out/Merger - f,Carve out/Merger - further activities
+RGZ,Carve out/Merger - f,Carve out/Merger - further activities
+UAB,Installa.-Commission,Installation and Commissioning Services (new apparatus)
+UAC,invalid:Eng. Serv. C,invalid:Eng. Serv. Commission. Telecom Equip. MV/HV
+UAD,invalid:Eng. Serv. I,"invalid:Eng. Serv. IT-HW, Front End/GPS Data f. SCADA"
+UAE,Inst. MV/HV Switchg.,Install./Commissioning MV/HV Switchgears
+UAF,Serv/Maint. Customer,Service & maintenance on behalf of customer
+UAG,Inst. Process Contr.,Installation work for Process Control System
+UAH,Site Management(ext),Site and Ext. Demand Management (Ext. Demand)
+UAI,Engin. Switchg.(ext),Engineering MV/HV-Switchgears (Ext. Demand)
+UB1,invalid:Project-Grou,"invalid:Project-Ground-Trans, Transport Ground - Project Bus"
+UB2,invalid:Project-Seaf,"invalid:Project-Seafreight, Transport Sea Freight - Project"
+UB3,invalid:Project-Airf,"invalid:Project-Airfreight, Transport Air Freight - Project"
+UBB,Project:log Serv oth,"Project: multi-modal transportation, log. Services, other"
+UBC,Project-Warehousing,"Project-Warehousing business, additional warehouse costs"
+UBD,invalid:Project-Log-,"invalid:Project-Log-Service, addit. logist. costs w/o transp"
+WAA,Constr. Work Other,"Construction Work, Other (Siemens location)"
+WAB,Turnkey Construc./GC,"Turnkey Construction Work, GC (Siemens location)"
+WAC,Piling,"Piling, Below Grade Construction (Siemens location)"
+WAD,Clearance/Demolation,"Site clearance, demolition of holistic properties"
+WAE,Concrete Constr.,Concrete Construction (Siemens location)
+WAF,invalid:Plaster work,invalid:internal and external plaster works
+WAG,Steel Constr.,Steel Construction (Siemens location)
+WAH,"Cladding, Facade","Cladding, Facade. Glazing (Siemens location)"
+WAI,invalid:Locksmith Wo,invalid:Locksmith Work (Siemens location)
+WAJ,invalid:Glazing (Int,"invalid:windows, sun protection glass"
+WAK,Roofing,Roofing (Siemens location)
+WAL,invalid:Scaffolding,invalid:Scaffolding Work (Internal Demand)
+WAM,Landscaping Work,"Landscaping Work, Outdoor Plants (Siemens location)"
+WAN,"Designer, Engineer",Architecture- and Civil Engineer Services (Siemens location)
+WAO,"PM, Consultancy","Project Management, -Consultant (Siemens location)"
+WAP,Structural work,Structural work
+WAQ,invalid:Excavation,invalid:Excavation (Siemens location)
+WAR,invalid:Road/Path/St,"invalid:Roads, paths, parking, storage areas (Siemens locati"
+WAS,invalid:Outdoor Faci,invalid:Outdoor Facilities/-Infrastructure (Siemens location
+WBA,Interior fitout,"Interior works  /Fit out, other (Siemens location)"
+WBB,Mortarless construc.,Dry Mortarless Construct./Carpentry Work (Siemens location)
+WBC,Flooring,Flooring (Siemens location)
+WBD,Fire Alarm Systems,Fire Alarm Systems (Siemens location)
+WBE,invalid:Carpentry Wo,invalid:joinery work
+WBF,"Sewage, water, gas",Sanitation Facilities (Siemens location)
+WBG,invalid:Painting/Lac,invalid:Painting/Lacquering (Siemens location)
+WCA,Building Automation,"Building Automation System, Other (Siemens location)"
+WCB,Electrical Install.,Electrical Installations (Siemens location)
+WCC,IT Network,IT Network (Siemens location)
+WCD,Heating,Heating Systems (Siemens location)
+WCE,HVAC,"Heating, ventilation, air conditioning (Siemens location)"
+WCF,invalid:Process Meas,invalid:automatization of building equipment
+WCG,"Lifts, elevators","Lifts, elevators (Siemens location)"
+WCH,invalid:Crane Equipm,"invalid:cranes, craneways, contact lines, bridge-, track-, t"
+WCI,invalid:Fire Prevent,"invalid:sprinklers, fire extinguishers, inspection"
+WCJ,invalid:Fire Alarm C,"invalid:fire alarm systems, fire monitoring"
+WCK,Security Systems,Security Systems (Siemens location)
+WCL,invalid:Intrusion Ce,"invalid:intrusion control, perimeter systems, CCTV"
+WCM,Lighting,"Installation of lights, change lighting (Siemens location)"
+WCN,"invalid:Fences, Gate","invalid:Fences, Gate Systems"
+WCO,invalid:Building Doc,invalid:Data Rooms
+WDA,"Techn. FM, Other","Technical Facility Management, Other (Siemens Location)"
+WDB,Infrastructural FM,Infrastructural Facility Management (Siemens location)
+WDC,invalid:OpEx Mainten,"invalid:OpEx Maintenance, Techn. Facility Manage. (Siemens l"
+WDD,invalid:Maintenance,invalid:Inspection of heating systems
+WDE,invalid:Maintenance,invalid:Inspection of condition systems
+WDF,invalid:Maintenance,invalid:Maintenance of Process Measuring and Control Systems
+WDG,Cleaning,"Cleaning, Gardening, Winter Services (Siemens location)"
+WDH,invalid:Glass Cleani,invalid:Glass Cleaning (Internal Demand)
+WDI,invalid:Winter Servi,"invalid:winter services, street cleaning, green area care"
+WDJ,Security/Reception,Security/Reception (Siemens location)
+WDK,invalid:Internal Tra,"invalid:Handling of parcel receipt, parcel distribution, par"
+WDL,Mail Services,Mail Services (Siemens location)
+WDM,invalid:Archiving Wo,invalid:Archiving Work (Internal Demand)
+WDN,"Furniture, Equipment","Siemens Office, furniture, panels (Siemens location)"
+WDO,invalid:Waste dispos,"invalid:Non specifying waste, service waste separation, cont"
+WDP,invalid:Waste dispos,"invalid:Residuel waste, commericial waste, wood, styrofoam,"
+WDQ,invalid:Waste dispos,"invalid:Paint waste, mud"
+WDR,invalid:Check of ele,invalid:Check of morable electric devices
+WDS,invalid:Waste dispos,"invalid:Dsk, CD, documents"
+WDT,Moves,Departments-/Office Movings (Siemens location)
+WDU,"Facility serv., oth.","Facility service, others"
+WDV,Integr. Facility man,Integrated Facility Managemenet
+WDW,invalid:Pest control,invalid:Pest control
+WDX,invalid:Waste dispos,"invalid:Paper, paperboard, foil, waste oil of production, wi"
+WEA,"Canteen,  Other","Canteen, Food, Non-Food, Other (Siemens Location)"
+WEB,invalid:Food - Whole,invalid:Food - Wholesaler (Internal Demand)
+WEC,"invalid:Canteen, Foo","invalid:Canteen, Food (Siemens location)"
+WED,invalid:Service Meet,invalid:Service meeting room/conference zone (own requiremen
+WEE,Catering Siemens,Catering at Siemens location
+WEF,Food & Beverage,"Food & Beverage - Canteen, Catering, Canteen interior, other"
+WEG,"invalid:Automates, W",invalid:Coffee Vending Machines
+WEH,invalid:Maintenance,invalid:Maintenance in Canteens
+WFA,Rent Real Estate,Buy / Rent of Siemens locations and land
+WFB,Broker fees,Broker fees
+WFC,invalid:Buildings (I,invalid:No Travel Costs
+WFD,invalid:Rent/Lease o,invalid:Rent /Leases of Siemens office / factory buildings -
+WFE,invalid:Rent / Lease,"invalid:Rent/Lease of office Furniture & chaurs, cafeteria e"
+WG,"invalid:Electricity,","invalid:Electricity, District heating, Natural gases (Intern"
+WGA,Electricity,Electricity (Siemens location)
+WGB,Steam/District Heat.,"Steam, District Heating (Siemens location)"
+WGC,Natural gases,Natural Gases (Siemens location)
+WGD,Utility,"Utility - Electricity, district heating, natural gas"
+WHA,Real Estate consult.,Real Estate specific consultancy (Siemens location)
+Z99,invalid:Used for fea,invalid:
+ZZA,invalid:Reserved (In,invalid:Reserved (Internal N
+ZZZ,invalid:Collective,invalid:Collective Number

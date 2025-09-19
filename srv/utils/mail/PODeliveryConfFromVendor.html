@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+  <head>
+    <style type="text/css">
+      body {
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+      }
+
+      #line1 {
+        background-color: rgb(153, 204, 255);
+      }
+
+      #sequence,
+      #name,
+      #status,
+      #fucntion,
+      #gid,
+      #on {
+        padding-right: 30px;
+      }
+
+      #item {
+        width: 200px;
+        padding-right: 80px;
+      }
+
+      th,
+      td {
+        border-bottom: 2px solid black;
+        padding: 4px;
+      }
+
+      table {
+        border-collapse: collapse;
+      }
+
+      #t5,
+      #t4,
+      #t3,
+      #t2,
+      #t1 {
+        width: 100%;
+        border-right: 1px solid black;
+        border-left: 1px solid black;
+      }
+
+      #t1 {
+        border-top: 1px solid black;
+      }
+
+      p {
+        margin: 0px;
+        padding: 0px;
+        font-size: 13px;
+      }
+
+      /* #headers {text-align: left;}
+            #line1 {text-align: left;} */
+    </style>
+  </head>
+
+  <body>
+    <br />
+    <p>Dear {{data.buyer_name}},<br /><br /></p>
+    <p>
+      You have received Order Acknowledgement from vendor
+      {{data.supplier_name}}.
+    </p>
+    <p>PO No: #{{data.template_name}}</p>
+    <p>Item#</p>
+    <br /><br />
+
+    <table>
+      <thead>
+        <tr>
+          <th>Indicator</th>
+          <th>Material</th>
+          <th>HSN/SAC</th>
+          <th>Confirmed Delivery Date</th>
+          <th>Confirmed Quantity</th>
+          <th>Price</th>
+          <th>Unit of Meassure</th>
+          <th>Currency</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for item in data.materials %}
+        <tr>
+          <td>{{ item.indicator }}</td>
+          <td>{{ item.material_code }}</td>
+          <td>{{ item.hsn_sac }}</td>
+          <td>{{ item.confirmed_deli_date }}</td>
+          <td>{{ item.confirmed_quantity }}</td>
+          <td>{{ item.price }}</td>
+          <td>{{ item.uom }}</td>
+          <td>{{ item.currency }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p>
+      <br />
+      Application link: <a href="{{data.application_link}}">Click here.</a>
+    </p>
+    <br />
+    <br />
+    <p>
+      <b><i>Kind regards</i></b
+      >,<br />
+      <i>Siemens India</i><br />
+      <i>Procurement Services<br /></i>
+    </p>
+  </body>
+</html>
